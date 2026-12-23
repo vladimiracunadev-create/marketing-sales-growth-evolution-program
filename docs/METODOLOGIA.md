@@ -26,7 +26,7 @@ permite a dos personas distintas clasificar el mismo caso de la misma forma. Cua
 predicciones observables, sigue siendo demasiado vaga para dirigir.
 
 Verificación: cada clase tiene una tabla de conceptos donde cada fila declara qué observar para demostrar
-comprensión. El [glosario](GLOSARIO.md) conserva 1.417 fichas contextuales a partir de esas definiciones,
+comprensión. El [glosario](GLOSARIO.md) conserva 1.480 fichas contextuales a partir de esas definiciones,
 sin ocultar variantes operacionales distintas que comparten etiqueta.
 
 ### Regla 2 — Toda métrica declara su ficha
@@ -35,7 +35,7 @@ Ninguna métrica aparece como nombre suelto. Cada señal del programa indica num
 temporal y fuente. El motivo es práctico: la mayor parte de las discusiones comerciales improductivas ocurren
 porque dos áreas usan la misma palabra para cosas distintas.
 
-Verificación: [`FORMULAS-Y-METRICAS.md`](FORMULAS-Y-METRICAS.md) conserva 1.031 fichas contextuales con su
+Verificación: [`FORMULAS-Y-METRICAS.md`](FORMULAS-Y-METRICAS.md) conserva 1.046 fichas contextuales con su
 definición; sólo deduplica definiciones realmente idénticas.
 
 ### Regla 3 — Todo método declara su frontera

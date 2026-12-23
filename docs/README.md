@@ -17,16 +17,19 @@
 | [Proyecto transversal Ruta Andina](PROYECTO-TRANSVERSAL-RUTA-ANDINA.md) | 30 entregables acumulativos con clase, reutilización y evidencia |
 | [Auditoría de reputación y crisis](AUDITORIA-AMPLIACION-REPUTACION.md) | Matriz EXISTE / PARCIAL / FALTA antes y después, entregables y límites |
 | [Matriz de competencias de reputación](MATRIZ-COMPETENCIAS-REPUTACION.md) | Competencias, clases, laboratorios, escenarios y niveles de dominio |
+| [Auditoría de intermediación comercial](AUDITORIA-AMPLIACION-INTERMEDIACION.md) | Matriz EXISTENTE / PARCIAL / FALTANTE, verificación de fuentes y límites |
+| [Matriz de competencias de intermediación](MATRIZ-COMPETENCIAS-INTERMEDIACION.md) | Competencias, clases, laboratorios, casos y niveles de dominio |
+| [Integración con los programas hermanos](INTEGRACION-PROGRAMAS-HERMANOS.md) | Qué se enseña aquí y qué se remite a cada programa del ecosistema |
 
 ## Referencia de contenido
 
 | Documento | Contenido |
 |---|---|
 | [Mapa del currículo](MAPA-DEL-CURRICULO.md) | 24 partes y 336 clases con conceptos y señales · **generado** |
-| [Glosario](GLOSARIO.md) | 1.417 fichas conceptuales con contexto y definición operacional · **generado** |
-| [Fórmulas y métricas](FORMULAS-Y-METRICAS.md) | 1.031 fichas de señal contextuales · **generado** |
+| [Glosario](GLOSARIO.md) | 1.480 fichas conceptuales con contexto y definición operacional · **generado** |
+| [Fórmulas y métricas](FORMULAS-Y-METRICAS.md) | 1.046 fichas de señal contextuales · **generado** |
 | [Fuentes](FUENTES.md) | Las obras y enlaces que sostienen el programa, con su dirección · **generado** |
-| [Bibliografía](BIBLIOGRAFIA.md) | 103 obras con el lente que aporta cada una · **generado** |
+| [Bibliografía](BIBLIOGRAFIA.md) | 119 obras con el lente que aporta cada una · **generado** |
 | [Mapa de competencias](MAPA-DE-COMPETENCIAS.md) | Competencias, roles y artefactos por parte · **generado** |
 | [Caso avanzado MEDVi](../cases/case-24-empresa-real-regulacion-y-capstone.md) | Growth AI-native, amplificación del error, publicidad sanitaria, claims, afiliados y compliance |
 

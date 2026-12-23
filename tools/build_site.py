@@ -485,8 +485,8 @@ def main():
         paginas += 1
 
     # portada
-    cifras = [("336", "clases"), ("24", "partes"), ("48", "laboratorios"), ("1.356", "conceptos"),
-              ("1.012", "métricas"), ("103", "obras citadas")]
+    cifras = [("336", "clases"), ("24", "partes"), ("48", "laboratorios"), ("1.482", "conceptos"),
+              ("1.053", "métricas"), ("119", "obras citadas")]
     tarjetas = "".join(
         '<a class="tarjeta" href="{}/index.html"><strong>{}</strong>'
         '<span>{}</span></a>'.format(slug, nombre, descripcion)

@@ -99,8 +99,8 @@ Citar una obra no fundamenta nada. El estándar exige tres niveles y verifica el
 | **Lente** | Para qué sirve esa obra en general | `spec/bibliografia.py` |
 | **Anclaje** | Qué idea concreta de esa obra sostiene **esta** clase y dónde buscarla | `spec/aportes.py` + `spec/anclajes.py` |
 
-`aportes.py` cataloga 402 ideas identificables repartidas entre las 103 obras. `anclajes.py` asigna, para
-cada una de las 336 clases, cuál de esas ideas sostiene cada cita: 1.345 anclajes.
+`aportes.py` cataloga 419 ideas identificables repartidas entre las 119 obras. `anclajes.py` asigna, para
+cada una de las 336 clases, cuál de esas ideas sostiene cada cita: 1.361 anclajes.
 
 El validador rechaza tres situaciones: una obra citada sin anclaje, un identificador que no existe en el
 catálogo de aportes, y un anclaje cuyo texto coincide con el lente general de la obra —porque si sirve para

@@ -21,8 +21,8 @@
 [📚 Índice de las 336 clases](curriculum/README.md) ·
 [🧭 Rutas por rol](rutas/README.md) ·
 [📅 Syllabus](SYLLABUS.md) ·
-[📖 Glosario (1.417 fichas contextuales)](docs/GLOSARIO.md) ·
-[📐 Métricas (1.031 fichas contextuales)](docs/FORMULAS-Y-METRICAS.md) ·
+[📖 Glosario (1.480 fichas contextuales)](docs/GLOSARIO.md) ·
+[📐 Métricas (1.046 fichas contextuales)](docs/FORMULAS-Y-METRICAS.md) ·
 [🗺️ Roadmap](ROADMAP.md) ·
 [🤝 Contribuir](CONTRIBUTING.md) ·
 [🔐 Seguridad](SECURITY.md)
@@ -123,16 +123,16 @@ supera las 4.800 palabras, está **redactado clase a clase** —no generado por 
 
 | Superficie | Cobertura |
 |---|---|
-| 📚 Currículo | 336/336 clases en 24 partes · 1.819.556 palabras · estándar `clase-profunda-v2` |
-| 🧩 Conceptos | 1.419 definiciones de clase, consolidadas en 1.417 fichas contextuales del [glosario](docs/GLOSARIO.md) |
-| 📐 Medición | 1.038 señales de clase, consolidadas en 1.031 fichas contextuales de [fórmulas y métricas](docs/FORMULAS-Y-METRICAS.md) |
-| 📖 Bibliografía | 103 obras · 402 ideas catalogadas · **1.345 anclajes** clase a clase, auditados |
+| 📚 Currículo | 336/336 clases en 24 partes · 1.853.224 palabras · estándar `clase-profunda-v2` |
+| 🧩 Conceptos | 1.482 definiciones de clase, consolidadas en 1.480 fichas contextuales del [glosario](docs/GLOSARIO.md) |
+| 📐 Medición | 1.053 señales de clase, consolidadas en 1.046 fichas contextuales de [fórmulas y métricas](docs/FORMULAS-Y-METRICAS.md) |
+| 📖 Bibliografía | 119 obras · 419 ideas catalogadas · **1.361 anclajes** clase a clase, auditados |
 | 🧪 Práctica | 48 laboratorios con rúbrica de 100 puntos y escenario adverso obligatorio |
 | 🏆 Evaluación | 24 evaluaciones de cuatro bloques ponderados + 12 proyectos + Capstone eliminatorio |
 | 🧭 Rutas por rol | 22 guías de carrera con día a día, artefactos, progresión y rangos |
-| 🖥️ Portal | 641 páginas HTML autocontenidas, buscador, modo oscuro y hoja de impresión |
+| 🖥️ Portal | 756 páginas HTML autocontenidas, buscador, modo oscuro y hoja de impresión |
 | 🇨🇱 Regulación | Consumo, comercio electrónico, datos personales, marcas, tributación y libre competencia |
-| 🔧 Calidad | 96 pruebas, 4 validadores, registro de fuentes con localizador comprobable, CI multi-OS/Python, CodeQL y verificación de reproducibilidad |
+| 🔧 Calidad | 173 pruebas, 4 validadores, registro de fuentes con localizador comprobable, CI multi-OS/Python, CodeQL y verificación de reproducibilidad |
 
 ## 🗺️ El recorrido en 8 niveles
 
@@ -370,7 +370,7 @@ python tools/validate_depth.py        # profundidad mínima por clase, lab, eval
 python tools/check_links.py           # enlaces internos
 python tools/validate_site.py         # artefacto del portal completo
 python scripts/verify_sources.py      # registro de fuentes: ISBN, DOI, cobertura y cifras del README
-python -m pytest -q                   # 96 pruebas
+python -m pytest -q                   # 173 pruebas
 ```
 
 ## 👩‍🏫 Para instructores

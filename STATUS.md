@@ -21,7 +21,7 @@
 
 **Palabras de contenido curricular:** 1.853.224
 
-**Páginas HTML generadas:** 703 · **Módulos de prueba:** 13 · **Plantillas:** 27
+**Páginas HTML generadas:** 756 · **Módulos de prueba:** 13 · **Plantillas:** 27
 
 ## Verificaciones automatizadas
 

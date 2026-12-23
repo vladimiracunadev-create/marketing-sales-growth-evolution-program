@@ -939,6 +939,59 @@ LOCALIZADORES = {
         "estado": "verificada",
     },
 
+    # --- Intermediación comercial, representación y venta especializada -------
+    "jensen-meckling": {
+        "acceso": "restringida", "tipo": "paper", "autores": ["Jensen, Michael C.", "Meckling, William H."], "publicado": "1976",
+        "doi": "10.1016/0304-405X(76)90026-X", "autoridad": "Journal of Financial Economics / Elsevier", "estado": "verificada",
+    },
+    "eisenhardt-agency": {
+        "acceso": "restringida", "tipo": "paper", "autores": ["Eisenhardt, Kathleen M."], "publicado": "1989",
+        "doi": "10.2307/258191", "autoridad": "Academy of Management Review", "estado": "verificada",
+    },
+    "williamson": {
+        "tipo": "book", "autores": ["Williamson, Oliver E."], "publicado": "1985",
+        "isbn13": "9780029348208", "autoridad": "Free Press", "estado": "verificada",
+    },
+    "coughlan-channels": {
+        "tipo": "book", "autores": ["Coughlan, Anne T.", "Anderson, Erin", "Stern, Louis W.", "El-Ansary, Adel I."], "publicado": "2001",
+        "isbn13": "9780130338426", "autoridad": "Prentice Hall", "estado": "verificada",
+    },
+    "ec-agentes-86-653": {
+        "acceso": "abierta", "tipo": "reference", "autores": ["Consejo de las Comunidades Europeas"], "publicado": "1986",
+        "url": "https://eur-lex.europa.eu/eli/dir/1986/653/oj",
+        "autoridad": "Oficina de Publicaciones de la Unión Europea (EUR-Lex)", "consultado": "2026-12-23",
+        "nota": "Directiva del 18-12-1986, DO L 382 de 31-12-1986. EUR-Lex bloquea a clientes automatizados: el contenido (definición del agente, extinción e indemnización) se contrastó con la copia de legislation.gov.uk del mismo texto. Es derecho europeo, no chileno: se usa como marco comparado de la relación agente-mandante.",
+        "estado": "verificada",
+    },
+    "icc-incoterms": {
+        "acceso": "de-pago", "tipo": "standard", "autores": ["Cámara de Comercio Internacional (ICC)"], "publicado": "2020",
+        "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+        "autoridad": "Cámara de Comercio Internacional (ICC)", "consultado": "2026-12-23",
+        "nota": "Página oficial de las reglas Incoterms 2020: once términos, siete para cualquier modo de transporte y cuatro para transporte marítimo y fluvial. El texto de las reglas se vende; la página describe qué reparten y qué no cubren. Uso: reparto de riesgos, no cláusula de pago ni de propiedad.",
+        "estado": "verificada",
+    },
+    "uncitral-cisg": {
+        "acceso": "abierta", "tipo": "reference", "autores": ["Naciones Unidas (CNUDMI/UNCITRAL)"], "publicado": "1980",
+        "url": "https://uncitral.un.org/en/texts/salegoods/conventions/sale_of_goods/cisg",
+        "autoridad": "Comisión de las Naciones Unidas para el Derecho Mercantil Internacional (UNCITRAL)", "consultado": "2026-12-23",
+        "nota": "Ficha oficial: adoptada el 11-04-1980, en vigor desde el 01-01-1988. Su aplicación depende de que los Estados de las partes sean contratantes: contrastar el estado vigente de ratificaciones antes de afirmar que rige un contrato.",
+        "estado": "verificada",
+    },
+    "oecd-fcp": {
+        "acceso": "abierta", "tipo": "reference", "autores": ["G20", "OCDE"], "publicado": "2022",
+        "url": "https://www.oecd.org/en/publications/g20-oecd-high-level-principles-on-financial-consumer-protection-2022_48cc3df0-en.html",
+        "autoridad": "Organización para la Cooperación y el Desarrollo Económicos (OCDE)", "consultado": "2026-12-23",
+        "nota": "Versión actualizada de 2022 (respaldada por el G20 en noviembre de 2022 y adoptada por la OCDE en diciembre de 2022). oecd.org responde 403 a clientes automatizados: el texto de los principios se contrastó en una copia del PDF. Es un estándar internacional, no una norma chilena.",
+        "estado": "verificada",
+    },
+    "cfpb-wells-2016": {
+        "acceso": "abierta", "tipo": "reference", "autores": ["Consumer Financial Protection Bureau (CFPB)"], "publicado": "2016",
+        "url": "https://www.consumerfinance.gov/policy-compliance/enforcement/actions/wells-fargo-bank-2016/",
+        "autoridad": "Consumer Financial Protection Bureau, Estados Unidos", "consultado": "2026-12-23",
+        "nota": "Jurisdicción: Estados Unidos. Acción de cumplimiento del 08-09-2016, expediente 2016-CFPB-0015: más de dos millones de cuentas de depósito y tarjetas de crédito posiblemente no autorizadas; multa de 100 millones de dólares de la CFPB dentro de 185 millones en total. Uso: relación entre metas de venta, incentivos y supervisión; no se usa para atribuir intención a personas concretas.",
+        "estado": "verificada",
+    },
+
     # --- Precio y monetización -----------------------------------------------
     "nagle": {
         "tipo": "book",

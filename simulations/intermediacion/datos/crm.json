@@ -1,0 +1,25 @@
+{
+  "aviso": "Datos sinteticos de Ruta Andina SpA; no representan personas ni empresas reales.",
+  "proveedores": [
+    {"id": "P1", "nombre": "Terminales Pago Alfa", "pais": "Chile"},
+    {"id": "P2", "nombre": "Lectores Beta Ltda", "pais": "China"}
+  ],
+  "representados": [
+    {"id": "RP1", "proveedor_id": "P1", "exclusividad": true, "comision_pct": 0.08},
+    {"id": "RP2", "proveedor_id": "P2", "exclusividad": false, "comision_pct": 0.05}
+  ],
+  "clientes": [
+    {"id": "C1", "nombre": "Taller Los Aromos", "sector": "taller"},
+    {"id": "C2", "nombre": "Centro Medico Alerce", "sector": "salud"},
+    {"id": "C3", "nombre": "Estudio Contable Sur", "sector": "contable"}
+  ],
+  "oportunidades": [
+    {"id": "O1", "cliente_id": "C1", "representado_id": "RP1", "etapa": "propuesta", "monto": 2000000},
+    {"id": "O2", "cliente_id": "C2", "representado_id": "RP1", "etapa": "negociacion", "monto": 5000000},
+    {"id": "O3", "cliente_id": "C3", "representado_id": "RP2", "etapa": "calificada", "monto": 1000000},
+    {"id": "O4", "cliente_id": "C1", "representado_id": "RP2", "etapa": "ganada", "monto": 800000}
+  ],
+  "comisiones": [
+    {"id": "K1", "oportunidad_id": "O4", "monto": 40000, "estado": "devengada"}
+  ]
+}

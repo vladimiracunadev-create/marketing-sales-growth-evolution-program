@@ -243,7 +243,7 @@ CLASES = [
             "El canal indirecto reduce el margen unitario y aleja la relación con el cliente final. Su "
             "conveniencia depende del costo de acceso directo a ese segmento."
         ),
-        libros=["moore", "weinberg-traction", "porter", "doj-onecoin-greenwood"],
+        libros=["moore", "weinberg-traction", "porter", "doj-onecoin-greenwood", "ec-agentes-86-653"],
         error=("Firmar acuerdos sin programa de habilitación",
                "Mide socios activos y concentra formación e incentivos en los que producen negocio."),
     ),
@@ -284,7 +284,7 @@ CLASES = [
             "Reglas de conflicto muy restrictivas pueden desincentivar al canal. El equilibrio requiere "
             "registro de cuentas y protección temporal, no exclusividad permanente."
         ),
-        libros=["moore", "porter", "nagle", "weinberg-traction"],
+        libros=["moore", "porter", "nagle", "weinberg-traction", "coughlan-channels"],
         error=("Operar canales mixtos sin reglas de conflicto",
                "Escribe el criterio de asignación de cuentas y el mecanismo de registro antes de activar el canal indirecto."),
     ),
@@ -404,7 +404,7 @@ CLASES = [
             "La cercanía cultural o idiomática no reduce los requisitos de cumplimiento ni la necesidad de "
             "referencias locales. Son frentes independientes."
         ),
-        libros=["moore", "porter", "rumelt", "blank"],
+        libros=["moore", "porter", "rumelt", "blank", "uncitral-cisg"],
         error=("Tratar la nueva geografía como extensión del mercado actual",
                "Valida demanda, acceso y cumplimiento como si fuera un mercado nuevo, con criterio de abandono definido."),
     ),
@@ -484,7 +484,7 @@ CLASES = [
             "La internacionalización suele consumir más atención de la dirección de lo previsto, y esa "
             "atención se resta del mercado principal."
         ),
-        libros=["porter", "moore", "rumelt", "iso-31000"],
+        libros=["porter", "moore", "rumelt", "iso-31000", "icc-incoterms"],
         error=("Internacionalizar sin definir hitos ni criterio de continuidad",
                "Establece hitos verificables y la condición que gatillaría el abandono antes de invertir."),
     ),

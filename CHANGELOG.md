@@ -6,6 +6,27 @@ nuevo, **parche** = correcciones.
 
 ## [Sin publicar]
 
+- Añadida la especialización «Intermediación comercial, representación, distribución y venta especializada»,
+  sin alterar la grilla de 24 partes y 336 clases: doce clases de más de 5.000 palabras (con dos ejemplos
+  resueltos, código ejecutable, glosario bilingüe y referencias ancladas), diez laboratorios, ocho casos de
+  decisión (seis sintéticos y dos reales verificados: Wells Fargo/CFPB 2016 y La Polar 2011), evaluación
+  integradora, dieciséis rutas por profesión y cinco niveles de dominio, generados desde
+  `curriculum/spec/intermediacion*.py` con `tools/build_intermediacion.py`.
+- Incorporadas ocho ampliaciones (ejes V–AC) en las clases 23.02, 10.09, 22.07, 15.11, 23.05, 22.12, 16.07 y
+  24.12, y un enlace a la especialización desde cada una.
+- Añadidos cinco roles (de 17 a 22 rutas): agente comercial independiente, distribuidor y mayorista, comercio
+  internacional, productos financieros y bancarios, y alianzas y partnerships, más variantes para Account
+  Executive, Key Account Manager, Business Development Manager y consultor comercial.
+- Añadidos simuladores reproducibles en `simulations/intermediacion/` (comisiones, rentabilidad, CRM,
+  proveedores, venta financiera, comercio internacional) con 41 pruebas, y diez plantillas en
+  `templates/intermediation/`.
+- Registradas nueve obras (Jensen y Meckling, Eisenhardt, Williamson, Coughlan et al., Directiva 86/653/CEE,
+  Incoterms 2020, CISG, Principios G20/OCDE de protección al consumidor financiero y la orden de la CFPB a Wells
+  Fargo) y cinco normas chilenas (Código de Comercio, DFL 251, Leyes 21.521, 18.045 y 20.009), con DOI, ISBN o URL
+  verificados; se descartó la sentencia Ingmar por no poder verificarla en fuente primaria.
+- Añadidos la matriz de competencias, la auditoría de cobertura y la integración con los siete programas hermanos;
+  `validate_depth.py` valida los casos de la especialización por separado.
+
 - Añadida la especialización «Reputación, relaciones públicas y comunicación de crisis», sin alterar la
   grilla de 24 partes y 336 clases: diez clases de más de 2.500 palabras, seis laboratorios, ocho escenarios de
   crisis con decisiones alternativas, evaluación integradora, ocho rutas por rol y cinco niveles de dominio,

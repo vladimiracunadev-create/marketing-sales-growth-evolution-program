@@ -22,16 +22,16 @@ Esta sesión distingue lo que se sabe, lo que se supone y lo que todavía no se 
 
 > **Pregunta rectora de la parte:** ¿Qué movimiento comercial corresponde al valor del contrato, al ciclo y al comprador?
 
-Los conceptos que estructuran la sesión son **canal directo**, **canal indirecto**, **regla de conflicto** y **visibilidad del cliente final**. No se estudian como lista de vocabulario: cada uno debe producir una predicción distinta sobre lo que ocurriría en la operación.
+Los conceptos que estructuran la sesión son **canal directo**, **canal indirecto**, **regla de conflicto**, **visibilidad del cliente final**, **conflicto de canal**, **registro de oportunidad**, **canalización de ventas** y **margen de canal**. No se estudian como lista de vocabulario: cada uno debe producir una predicción distinta sobre lo que ocurriría en la operación.
 
 ## 📚 Resultados de aprendizaje
 
 Al terminar esta clase serás capaz de:
 
-1. **Distinguir** `canal directo`, `canal indirecto`, `regla de conflicto` y `visibilidad del cliente final` por sus observables y no por su definición memorizada.
+1. **Distinguir** `canal directo`, `canal indirecto`, `regla de conflicto`, `visibilidad del cliente final`, `conflicto de canal`, `registro de oportunidad`, `canalización de ventas` y `margen de canal` por sus observables y no por su definición memorizada.
 2. **Explicar** por qué esas distinciones cambian una decisión concreta dentro de **Go-to-market, canales y expansión**.
 3. **Aplicar** la secuencia **definir qué segmentos corresponden a cada canal → escribir las reglas de conflicto y de registro de cuentas → comparar margen y costo por canal → medir la visibilidad del cliente final en cada uno → revisar la asignación anualmente con datos** conservando supuestos, alternativas descartadas y trazabilidad.
-4. **Operacionalizar** **margen por canal**, **conflictos registrados** y **visibilidad del cliente final** indicando numerador, denominador, ventana, fuente y uso permitido.
+4. **Operacionalizar** **margen por canal**, **conflictos registrados**, **visibilidad del cliente final** y **oportunidades en disputa entre canales** indicando numerador, denominador, ventana, fuente y uso permitido.
 5. **Resolver** el caso con al menos dos opciones defendibles y un criterio explícito de detención.
 6. **Contrastar** dos obras de la lectura comparada y señalar dónde entregan recomendaciones distintas.
 
@@ -54,6 +54,10 @@ Al terminar esta clase serás capaz de:
 | **canal indirecto** | venta realizada por un tercero que se queda con parte del margen | Construye un caso límite donde el concepto se confunde con el anterior. |
 | **regla de conflicto** | criterio escrito que asigna cuentas y evita competencia interna | Indica qué dato tendrías que ver para afirmarlo en una reunión de comité. |
 | **visibilidad del cliente final** | acceso a información y relación con quien usa el producto | Traduce el concepto en una pregunta que puedas hacerle a un cliente real. |
+| **conflicto de canal** | tensión entre canales que compiten por el mismo cliente, territorio o precio | Da un hecho compatible con la definición y otro que la refute. |
+| **registro de oportunidad** | regla que reconoce a un socio la propiedad temporal de una oportunidad que declaró primero | Explica qué decisión cambiaría si el concepto estuviera ausente. |
+| **canalización de ventas** | decisión de qué segmentos atiende cada canal según costo de servir y capacidad | Construye un caso límite donde el concepto se confunde con el anterior. |
+| **margen de canal** | diferencia entre el precio al que el fabricante vende al canal y el precio al cliente final | Indica qué dato tendrías que ver para afirmarlo en una reunión de comité. |
 
 Una definición que no produce predicciones observables sigue siendo demasiado vaga para dirigir. Si dos personas del equipo aplican la misma definición a un caso y clasifican distinto, la definición todavía no es operacional.
 
@@ -113,7 +117,7 @@ Ficha de medición obligatoria para **margen por canal**: `margen de contribuci�
 
 Operar ambos canales simultáneamente amplía la cobertura y genera conflicto de precios y de cuentas. La regla de conflicto debe ser explícita y aplicarse de forma consistente, incluso cuando perjudica al equipo directo. Una regla que se incumple cuando conviene destruye la confianza del socio de forma definitiva.
 
-**Lo que aporta la fuente.** Gabriel Weinberg y Justin Mares — *Traction* (2015) aporta el criterio para pesar el intercambio: el método bullseye para elegir canal entre diecinueve opciones (los capítulos sobre el marco bullseye). Úsalo para construir una matriz `beneficio esperado / costo / reversibilidad / afectado / señal temprana`. La evidencia **visibilidad del cliente final** ayuda a detectar si el intercambio está ocurriendo como se esperaba, pero no elimina la obligación de observar efectos laterales fuera del indicador principal.
+**Lo que aporta la fuente.** Gabriel Weinberg y Justin Mares — *Traction* (2015) aporta el criterio para pesar el intercambio: el método bullseye para elegir canal entre diecinueve opciones (los capítulos sobre el marco bullseye). Úsalo para construir una matriz `beneficio esperado / costo / reversibilidad / afectado / señal temprana`. La evidencia **oportunidades en disputa entre canales** ayuda a detectar si el intercambio está ocurriendo como se esperaba, pero no elimina la obligación de observar efectos laterales fuera del indicador principal.
 
 Haz un *pre-mortem*: supón que la opción recomendada fracasó a los seis meses y enumera tres mecanismos que lo expliquen. Al menos uno debe provenir de un efecto de segundo orden asociado a **visibilidad del cliente final** y otro de un supuesto del caso que nunca fue validado.
 
@@ -133,6 +137,70 @@ Sintetizar canales directos e indirectos no consiste en sumar definiciones. Empi
 
 Esa disciplina permite que una revisión posterior distinga una mala decisión de un mal resultado. Sin ella, el equipo reescribe la historia después de conocer el desenlace y no aprende nada transferible. Una síntesis correcta indica qué evidencia falta y qué decisión se posterga hasta obtenerla.
 
+## 🧠 Ampliación integral
+
+Esta subsección profundiza una brecha transversal sin crear una clase nueva ni repetir el desarrollo completo en otras partes. Sus referencias cruzadas indican dónde se reutiliza.
+
+### Eje X — Agentes, distribuidores y conflicto de canal
+
+La clase 07 compara canales directos e indirectos; la ampliación añade una regla operativa para convivir con agentes y distribuidores. Cada canal cumple flujos distintos (físico, de propiedad, de pago, de información, de promoción), y el conflicto aparece cuando dos canales reclaman la misma cuenta o venden a precios incompatibles. La solución rara vez es eliminar uno: se define quién atiende qué cuentas, qué precio rige y cómo se compensa a quien aportó la oportunidad.
+
+El registro de oportunidad es el mecanismo central. Reconoce al socio que declaró primero una oportunidad y fija una ventana, por ejemplo noventa días, tras la cual caduca si no hay avance. Debe acompañarse de criterios objetivos (cliente identificado, contacto, necesidad y fecha) y de una vía de apelación. Sin esas reglas, el registro se vuelve una herramienta para bloquear competidores, y el principal queda sin información sobre su propio pipeline.
+
+El análisis económico de canal exige comparar el margen que deja cada vía después de comisión, descuento y costo de servicio. La especialización de intermediación desarrolla los modelos de distribución, consignación, franquicia y licenciamiento; aquí interesa decidir con cifras, y documentar las reglas de conflicto antes de abrir el segundo canal. La teoría de canales y de contratos corresponde a commerce-operating-system y a integral-legal-studies-program.
+
+#### Marco de decisión
+
+| Dimensión | Definición aplicada | Decisión o prueba |
+|---|---|---|
+| **Asignación de cuentas** | quién atiende qué segmento o territorio | definir por criterio objetivo y publicar |
+| **Registro de oportunidad** | propiedad temporal de una oportunidad declarada | fijar ventana, evidencia mínima y apelación |
+| **Política de precios** | precio de lista, descuento y precio al cliente final | evitar que un canal compita con el precio del otro |
+| **Compensación cruzada** | pago por oportunidad aportada pero cerrada por otro canal | decidir antes del conflicto y con regla explícita |
+| **Evaluación del canal** | margen, cumplimiento y calidad de servicio | revisar trimestralmente con datos compartidos |
+
+#### Actividad aplicada y solución razonada
+
+**Consigna.** Ruta Andina vende por canal directo a CLP 95.000 con costo de servir CLP 15.000, y vía distribuidor al que vende a CLP 70.000. El costo del producto es CLP 40.000. En un trimestre hay 20 cuentas disputadas: 12 fueron registradas por el distribuidor antes de que el equipo directo las contactara y 8 no. Define la regla y calcula el margen total según se respete o no el registro.
+
+**Secuencia.** calcular margen por unidad en cada canal → asignar las cuentas según la regla de registro → calcular el margen total y compararlo con la alternativa sin regla → definir la compensación y la apelación.
+
+**Solución orientadora.** Margen directo: 95.000 − 40.000 − 15.000 = CLP 40.000. Margen vía distribuidor: 70.000 − 40.000 = CLP 30.000. Respetando el registro, 12 cuentas van al distribuidor (12 × 30.000 = 360.000) y 8 al canal directo (8 × 40.000 = 320.000), total CLP 680.000. Si todas fueran directas el margen sería 800.000, pero se perdería el apoyo del distribuidor y se rompería la confianza del canal, con costo futuro. La regla recomendada reconoce el registro con evidencia, fija ventana de noventa días y define una compensación acordada si la cuenta se cierra por otra vía. Lo decide el principal con datos, no con presión del socio más grande.
+
+**Evidencia de aprendizaje.** cálculo de márgenes por canal, regla de registro redactada y política de conflicto publicada.
+
+**Rúbrica.** 30 % cálculo de márgenes; 30 % diseño de la regla; 25 % análisis del costo de ruptura; 15 % criterio de equidad.
+
+#### Fichas de medición
+
+**oportunidades en disputa entre canales**
+
+| Numerador | Denominador | Ventana | Fuente | Responsable |
+|---|---|---|---|---|
+| oportunidades reclamadas por dos canales en el período | oportunidades registradas en total | trimestral | CRM con registro de oportunidades | Channel Manager |
+
+- **Lectura permitida:** revela la salud de las reglas de asignación.
+- **Limitación:** no mide la calidad de las oportunidades ni el valor de la relación con cada socio.
+
+#### IA como apoyo, con control humano
+
+- **Objetivo:** detectar solapamientos de cuentas entre canales.
+- **Datos necesarios:** extracto anonimizado de CRM con cuenta, canal, fecha de registro y etapa.
+- **Prompt reproducible:** `Identifica cuentas registradas por más de un canal y ordénalas por fecha de registro. No decidas la propiedad; lista la evidencia que falta para cada caso.`
+- **Resultado esperado:** lista de solapamientos con evidencia faltante.
+- **Validación humana:** el Channel Manager verifica cada caso con los registros originales.
+- **Riesgos:** propiedad atribuida por error y sesgo hacia el socio con más registros.
+- **Límites:** La salida es una hipótesis de trabajo; no constituye investigación, predicción ni decisión validada por sí sola.
+- **Alternativa sin IA:** consulta directa en CRM y revisión de comité.
+
+#### Transferencia y continuidad
+
+**Contextos de transferencia:** distribuidor regional frente a venta directa; agente frente a marketplace; franquiciado frente a canal online; socio tecnológico frente a equipo propio.
+
+**Conocimientos previos y referencias cruzadas:** [22.08 · Economía de canales](../part-22-go-to-market-canales-y-expansion/class-08-channel-economics.md) · [22.09 · Lanzamientos](../part-22-go-to-market-canales-y-expansion/class-09-lanzamientos.md) · [10.09 · Términos y condiciones](../part-10-negociacion-comercial/class-09-terminos-y-condiciones.md) · [23.05 · Compensación e incentivos](../part-23-direccion-comercial-cmo-vp-sales-y-cro/class-05-compensacion-e-incentivos.md).
+
+**Especialización que desarrolla este eje:** [Intermediación comercial, representación, distribución y venta especializada](../specializations/intermediacion-comercial-y-venta-especializada/README.md).
+
 ## 📚 Lectura comparada
 
 No se pide leer las obras completas. Para cada una se indica **qué idea concreta** sostiene esta clase, **dónde buscarla** y **qué pregunta** esa idea le hace a tu propio diagnóstico. La lectura termina cuando puedes responder esa pregunta con evidencia del caso.
@@ -143,6 +211,7 @@ No se pide leer las obras completas. Para cada una se indica **qué idea concret
 | Michael E. Porter — *Competitive Strategy* (1980) | Los grupos estratégicos y las barreras de movilidad entre ellos | El capítulo sobre mapas de grupos estratégicos | ¿Qué debería observarse en **canal indirecto** si aquí opera «los grupos estratégicos y las barreras de movilidad entre ellos»? ¿Y qué observación lo desmentiría en este caso? |
 | Thomas T. Nagle y Georg Müller — *The Strategy and Tactics of Pricing* (2018, 6.ª ed.) | Las barreras de segmentación de precio y su legitimidad ante el cliente | El capítulo sobre estructura de precios | ¿Qué debería observarse en **regla de conflicto** si aquí opera «las barreras de segmentación de precio y su legitimidad ante el cliente»? ¿Y qué observación lo desmentiría en este caso? |
 | Gabriel Weinberg y Justin Mares — *Traction* (2015) | El método bullseye para elegir canal entre diecinueve opciones | Los capítulos sobre el marco bullseye | ¿Qué debería observarse en **visibilidad del cliente final** si aquí opera «el método bullseye para elegir canal entre diecinueve opciones»? ¿Y qué observación lo desmentiría en este caso? |
+| Anne T. Coughlan, Erin Anderson, Louis W. Stern y Adel I. El-Ansary — *Marketing Channels* (2001, 6.ª ed.) | Un canal de marketing es un conjunto de flujos —posesión física, propiedad, promoción, negociación, financiamiento, riesgo y pago— que se reparten entre fabricante, intermediarios y cliente | Los capítulos sobre diseño de canales, flujos de servicio, poder y conflicto entre miembros del canal | ¿Qué debería observarse en **conflicto de canal** si aquí opera «un canal de marketing es un conjunto de flujos —posesión física, propiedad, promoción, negociación, financiamiento, riesgo y pago— que se reparten entre fabricante, intermediarios y cliente»? ¿Y qué observación lo desmentiría en este caso? |
 
 **Después de leer, escribe una discrepancia real.** Al menos dos de estas obras entregan recomendaciones que no coinciden cuando se aplican al mismo caso; identifica cuáles y qué condición del caso decide a favor de una. Si no encuentras la discrepancia, es señal de que leíste buscando confirmación.
 
@@ -158,9 +227,9 @@ La lectura se evalúa por **uso**, no por cantidad de páginas. La nota de lectu
 
 **Paso 3 — Comparar margen y costo por canal.** El riesgo de este paso es cerrar demasiado rápido alrededor de **regla de conflicto**. Antes de concluir, el equipo enumera dos explicaciones alternativas del mismo patrón y revisa si **visibilidad del cliente final** logra distinguirlas. Si no lo logra, hace falta otra evidencia y así debe quedar registrado.
 
-**Paso 4 — Medir la visibilidad del cliente final en cada uno.** Con **visibilidad del cliente final** ya delimitado, la pregunta pasa a ser de consecuencia: qué cambia en la operación, en la caja y en la carga del equipo. **margen por canal** entrega la lectura cuantitativa; el juicio sobre el costo de oportunidad sigue siendo humano y debe quedar firmado.
+**Paso 4 — Medir la visibilidad del cliente final en cada uno.** Con **visibilidad del cliente final** ya delimitado, la pregunta pasa a ser de consecuencia: qué cambia en la operación, en la caja y en la carga del equipo. **oportunidades en disputa entre canales** entrega la lectura cuantitativa; el juicio sobre el costo de oportunidad sigue siendo humano y debe quedar firmado.
 
-**Paso 5 — Revisar la asignación anualmente con datos.** El cierre exige compromiso: responsable, fecha, umbral de éxito y condición de detención asociados a **canal directo**. **conflictos registrados** se convierte en la señal de seguimiento y se acuerda con qué frecuencia se revisa y quién puede declarar el fracaso sin costo político.
+**Paso 5 — Revisar la asignación anualmente con datos.** El cierre exige compromiso: responsable, fecha, umbral de éxito y condición de detención asociados a **conflicto de canal**. **margen por canal** se convierte en la señal de seguimiento y se acuerda con qué frecuencia se revisa y quién puede declarar el fracaso sin costo político.
 
 **Síntesis.** La recomendación termina con responsable, fecha, evidencia de éxito y señal de detención. Omitir cualquiera de esas cuatro piezas convierte el análisis en opinión difícil de auditar.
 
@@ -214,7 +283,7 @@ Cada paso indica qué hacer, con qué material y cómo saber que está terminado
 |---|---|---|
 | Usar **canal directo** y **canal indirecto** como sinónimos | Se perdió la distinción entre «venta realizada por el equipo propio con relación directa con el cliente» y «venta realizada por un tercero que se queda con parte del margen» | Vuelve a los observables y exige una señal distinta para cada concepto. |
 | Empezar por «revisar la asignación anualmente con datos» | Se saltó «definir qué segmentos corresponden a cada canal»: la solución llegó antes que el diagnóstico | Reconstruye la cadena completa y marca el primer supuesto no demostrado. |
-| Optimizar sólo **margen por canal** | La métrica local reemplazó al resultado del sistema | Contrástala con **visibilidad del cliente final** y explicita el costo de oportunidad. |
+| Optimizar sólo **margen por canal** | La métrica local reemplazó al resultado del sistema | Contrástala con **oportunidades en disputa entre canales** y explicita el costo de oportunidad. |
 | Operar canales mixtos sin reglas de conflicto | Error específico de esta clase | Escribe el criterio de asignación de cuentas y el mecanismo de registro antes de activar el canal indirecto. |
 | No fijar revisión | La decisión se vuelve permanente por inercia | Define responsable, fecha, señal de éxito y condición de detención. |
 
@@ -237,7 +306,7 @@ No encontrarás aquí las respuestas: encontrarás **qué tiene que contener** u
 | 2 | Dos observaciones concretas: una que confirmaría **regla de conflicto** y otra que te obligaría a abandonarlo. Una respuesta sin condición de refutación no es suficiente. |
 | 3 | El dato faltante debe ser nombrable y obtenible: qué se mide, quién lo tiene y en cuánto tiempo. «Faltan datos» no cuenta como respuesta. |
 | 4 | Debes distinguir asociación de causa y proponer al menos una explicación alternativa del mismo movimiento de **margen por canal**. |
-| 5 | Identifica la condición del caso que decide entre ambas obras. Basta con que sea una: la respuesta correcta no es «depende», sino «depende de esto, y aquí ocurre así». Ancla el contraste en *Crossing the Chasm* y *Traction*. |
+| 5 | Identifica la condición del caso que decide entre ambas obras. Basta con que sea una: la respuesta correcta no es «depende», sino «depende de esto, y aquí ocurre así». Ancla el contraste en *Crossing the Chasm* y *Marketing Channels*. |
 | 6 | Describe la decisión equivocada concreta —qué se haría de más o de menos— y quién pagaría el costo. Un límite que no produce una decisión distinta no está operando como límite. |
 
 Si tres o más respuestas no alcanzan el criterio, no sigas a la clase siguiente: repite el desarrollo con el caso en la mano. Avanzar con la definición floja es lo que produce, más adelante, decisiones que nadie puede auditar.
@@ -259,7 +328,7 @@ La regla del programa es simple: **la fuente oficial manda sobre el material ped
 Guarda en `evidence/P22-C07-canales-directos-e-indirectos/`:
 
 - `decision-brief.md` — problema, evidencia, alternativas, recomendación y gobierno.
-- `ficha-metricas.md` — definición operacional de **margen por canal**, **conflictos registrados** y **visibilidad del cliente final** con fuente, ventana y lectura prohibida.
+- `ficha-metricas.md` — definición operacional de **margen por canal**, **conflictos registrados**, **visibilidad del cliente final** y **oportunidades en disputa entre canales** con fuente, ventana y lectura prohibida.
 - `nota-de-lectura.md` — dos fuentes contrastadas con edición y páginas consultadas.
 - `red-team.md` — la objeción más fuerte a tu recomendación y el dato que la invalidaría.
 
@@ -288,6 +357,7 @@ Aquí conviene separar dos cosas que suelen ir juntas y no son lo mismo.
 - Michael E. Porter — [*Competitive Strategy*](https://openlibrary.org/isbn/9780029253601) (1980) · ISBN 9780029253601 — **aporta a esta clase:** los grupos estratégicos y las barreras de movilidad entre ellos. **Dónde buscarlo:** el capítulo sobre mapas de grupos estratégicos. **Acceso:** comprar o biblioteca. Registra edición y páginas consultadas en tu nota de lectura.
 - Thomas T. Nagle y Georg Müller — [*The Strategy and Tactics of Pricing*](https://openlibrary.org/isbn/9781138737501) (2018, 6.ª ed.) · ISBN 9781138737501 — **aporta a esta clase:** las barreras de segmentación de precio y su legitimidad ante el cliente. **Dónde buscarlo:** el capítulo sobre estructura de precios. **Acceso:** comprar o biblioteca. Registra edición y páginas consultadas en tu nota de lectura.
 - Gabriel Weinberg y Justin Mares — [*Traction*](https://openlibrary.org/isbn/9780241242551) (2015) · ISBN 9780241242551 — **aporta a esta clase:** el método bullseye para elegir canal entre diecinueve opciones. **Dónde buscarlo:** los capítulos sobre el marco bullseye. **Acceso:** comprar o biblioteca. Registra edición y páginas consultadas en tu nota de lectura.
+- Anne T. Coughlan, Erin Anderson, Louis W. Stern y Adel I. El-Ansary — [*Marketing Channels*](https://openlibrary.org/isbn/9780130338426) (2001, 6.ª ed.) · ISBN 9780130338426 — **aporta a esta clase:** un canal de marketing es un conjunto de flujos —posesión física, propiedad, promoción, negociación, financiamiento, riesgo y pago— que se reparten entre fabricante, intermediarios y cliente. **Dónde buscarlo:** los capítulos sobre diseño de canales, flujos de servicio, poder y conflicto entre miembros del canal. **Acceso:** comprar o biblioteca. Registra edición y páginas consultadas en tu nota de lectura.
 
 **Estándar pedagógico del programa:** Susan A. Ambrose et al. — [*How Learning Works*](https://openlibrary.org/isbn/9780470484104) (2010); Peter C. Brown, Henry L. Roediger III y Mark A. McDaniel — [*Make It Stick*](https://openlibrary.org/isbn/9780674419377) (2014); Grant Wiggins y Jay McTighe — [*Understanding by Design*](https://openlibrary.org/isbn/9781416600350) (2005, 2.ª ed.); Anders Ericsson y Robert Pool — [*Peak*](https://openlibrary.org/isbn/9781473513143) (2016); William Ellet — [*The Case Study Handbook*](https://openlibrary.org/isbn/9781633696150) (2018, ed. revisada).
 

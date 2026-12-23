@@ -34,7 +34,7 @@ def test_cada_clase_enlaza_su_diagrama_con_texto_alternativo():
 
 def test_los_svg_son_xml_valido_y_accesibles():
     todos = svgs_del_curriculo() + list((ROOT / "curriculum" / "specializations").rglob("modelo-*.svg"))
-    assert len(todos) == 346
+    assert len(todos) == 358
     for ruta in todos:
         raiz = ET.fromstring(ruta.read_text(encoding="utf-8"))
         assert raiz.tag.endswith("svg"), ruta

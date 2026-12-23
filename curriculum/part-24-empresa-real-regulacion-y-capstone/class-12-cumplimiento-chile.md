@@ -22,16 +22,16 @@ La clase trata el tema como un problema de evidencia y de consecuencia, no como 
 
 > **Pregunta rectora de la parte:** ¿Esta operación resiste una revisión comercial, financiera, legal y ética al mismo tiempo?
 
-Los conceptos que estructuran la sesión son **obligación aplicable**, **requisito de diseño**, **verificación en fuente primaria**, **registro de cumplimiento**, **claim no sustentado**, **publicidad engañosa**, **falsa autoridad**, **información clínica** y **estado de la fuente**. No se estudian como lista de vocabulario: cada uno debe producir una predicción distinta sobre lo que ocurriría en la operación.
+Los conceptos que estructuran la sesión son **obligación aplicable**, **requisito de diseño**, **verificación en fuente primaria**, **registro de cumplimiento**, **claim no sustentado**, **publicidad engañosa**, **falsa autoridad**, **información clínica**, **estado de la fuente**, **comunicación clara de costos**, **técnica de venta**, **asesoría autorizada** y **conflicto de interés**. No se estudian como lista de vocabulario: cada uno debe producir una predicción distinta sobre lo que ocurriría en la operación.
 
 ## 📚 Resultados de aprendizaje
 
 Al terminar esta clase serás capaz de:
 
-1. **Distinguir** `obligación aplicable`, `requisito de diseño`, `verificación en fuente primaria`, `registro de cumplimiento`, `claim no sustentado`, `publicidad engañosa`, `falsa autoridad`, `información clínica` y `estado de la fuente` por sus observables y no por su definición memorizada.
+1. **Distinguir** `obligación aplicable`, `requisito de diseño`, `verificación en fuente primaria`, `registro de cumplimiento`, `claim no sustentado`, `publicidad engañosa`, `falsa autoridad`, `información clínica`, `estado de la fuente`, `comunicación clara de costos`, `técnica de venta`, `asesoría autorizada` y `conflicto de interés` por sus observables y no por su definición memorizada.
 2. **Explicar** por qué esas distinciones cambian una decisión concreta dentro de **Empresa real, regulación y Capstone**.
 3. **Aplicar** la secuencia **identificar las obligaciones aplicables a la operación → traducir cada una en requisitos de diseño concretos → verificar la vigencia en fuente primaria → documentar el cumplimiento con evidencia → separar hechos, alegaciones, posición regulatoria, respuesta y análisis → clasificar claims, testimonios, comparaciones e identidades antes de publicar → documentar fecha de hechos, publicación, consulta, jurisdicción y estado procesal → declarar los frentes que requieren asesoría especializada → declarar límites, alternativas y criterio de término** conservando supuestos, alternativas descartadas y trazabilidad.
-4. **Operacionalizar** **obligaciones identificadas y cubiertas**, **verificaciones en fuente primaria**, **brechas con responsable**, **claim rejection rate** y **regulatory incident rate** indicando numerador, denominador, ventana, fuente y uso permitido.
+4. **Operacionalizar** **obligaciones identificadas y cubiertas**, **verificaciones en fuente primaria**, **brechas con responsable**, **claim rejection rate**, **regulatory incident rate** y **ventas financieras con constancia de información de costos** indicando numerador, denominador, ventana, fuente y uso permitido.
 5. **Resolver** el caso con al menos dos opciones defendibles y un criterio explícito de detención.
 6. **Contrastar** dos obras de la lectura comparada y señalar dónde entregan recomendaciones distintas.
 
@@ -59,6 +59,10 @@ Al terminar esta clase serás capaz de:
 | **falsa autoridad** | identidad o representación que aparenta una credencial profesional no verificable | Construye un caso límite donde el concepto se confunde con el anterior. |
 | **información clínica** | contenido sobre condición, tratamiento, seguridad, eficacia o uso que exige control especializado | Indica qué dato tendrías que ver para afirmarlo en una reunión de comité. |
 | **estado de la fuente** | distinción explícita entre alegación, hecho acreditado, condena y recurso | Traduce el concepto en una pregunta que puedas hacerle a un cliente real. |
+| **comunicación clara de costos** | presentación de precio, tasas, cargos, seguros y costo total en términos que el cliente pueda comparar | Da un hecho compatible con la definición y otro que la refute. |
+| **técnica de venta** | método para entender necesidades y presentar una oferta; no equivale a recomendación personalizada autorizada | Explica qué decisión cambiaría si el concepto estuviera ausente. |
+| **asesoría autorizada** | recomendación personalizada sobre inversión o seguros que exige habilitación y deberes específicos conforme a la regulación | Construye un caso límite donde el concepto se confunde con el anterior. |
+| **conflicto de interés** | situación en que el incentivo de quien vende puede influir en lo que recomienda | Indica qué dato tendrías que ver para afirmarlo en una reunión de comité. |
 
 Una definición que no produce predicciones observables sigue siendo demasiado vaga para dirigir. Si dos personas del equipo aplican la misma definición a un caso y clasifican distinto, la definición todavía no es operacional.
 
@@ -122,7 +126,7 @@ Ficha de medición obligatoria para **obligaciones identificadas y cubiertas**: 
 
 Un enfoque conservador reduce el riesgo y puede limitar prácticas legítimas; uno permisivo amplía el margen y expone. La decisión debe documentarse con el criterio usado, porque lo que se evalúa es el razonamiento y la capacidad de identificar dónde hace falta asesoría especializada.
 
-**Lo que aporta la fuente.** Comisión de Bolsa y Valores de Estados Unidos (SEC) — *Terraform y Kwon pagarán 4.500 millones de dólares tras veredicto por fraude* (2024) aporta el criterio para pesar el intercambio: una etiqueta de estabilidad no reemplaza la explicación verificable del mecanismo, sus límites y las intervenciones que lo sostienen (los apartados sobre UST, el veredicto civil y el acuerdo final). Úsalo para construir una matriz `beneficio esperado / costo / reversibilidad / afectado / señal temprana`. La evidencia **regulatory incident rate** ayuda a detectar si el intercambio está ocurriendo como se esperaba, pero no elimina la obligación de observar efectos laterales fuera del indicador principal.
+**Lo que aporta la fuente.** Comisión de Bolsa y Valores de Estados Unidos (SEC) — *Terraform y Kwon pagarán 4.500 millones de dólares tras veredicto por fraude* (2024) aporta el criterio para pesar el intercambio: una etiqueta de estabilidad no reemplaza la explicación verificable del mecanismo, sus límites y las intervenciones que lo sostienen (los apartados sobre UST, el veredicto civil y el acuerdo final). Úsalo para construir una matriz `beneficio esperado / costo / reversibilidad / afectado / señal temprana`. La evidencia **ventas financieras con constancia de información de costos** ayuda a detectar si el intercambio está ocurriendo como se esperaba, pero no elimina la obligación de observar efectos laterales fuera del indicador principal.
 
 Haz un *pre-mortem*: supón que la opción recomendada fracasó a los seis meses y enumera tres mecanismos que lo expliquen. Al menos uno debe provenir de un efecto de segundo orden asociado a **registro de cumplimiento** y otro de un supuesto del caso que nunca fue validado.
 
@@ -151,6 +155,70 @@ El Claim Gate detiene automáticamente una campaña cuando falta la fuente, no c
 Sintetizar cumplimiento normativo en Chile no consiste en sumar definiciones. Empieza por **obligación aplicable**, contrasta **requisito de diseño** con **verificación en fuente primaria**, incorpora **registro de cumplimiento** como restricción y cierra con la medición. Aplica entonces la secuencia completa conservando tres columnas por paso: evidencia utilizada, alternativa descartada y razón del descarte.
 
 Esa disciplina permite que una revisión posterior distinga una mala decisión de un mal resultado. Sin ella, el equipo reescribe la historia después de conocer el desenlace y no aprende nada transferible. Una síntesis correcta indica qué evidencia falta y qué decisión se posterga hasta obtenerla.
+
+## 🧠 Ampliación integral
+
+Esta subsección profundiza una brecha transversal sin crear una clase nueva ni repetir el desarrollo completo en otras partes. Sus referencias cruzadas indican dónde se reutiliza.
+
+### Eje AC — Venta de productos financieros: comunicación clara y límites con la asesoría
+
+La clase 12 revisa el cumplimiento normativo del Capstone; esta ampliación aplica ese criterio a un caso sensible: la venta de productos bancarios, de seguros, de pagos e inversión. Una técnica de venta ordena la conversación, identifica necesidades y presenta la oferta; la asesoría autorizada es otra cosa, porque implica una recomendación personalizada con deberes y habilitación específicos. La frontera depende del producto, del país y de la regulación vigente, y debe contrastarse con el texto oficial y con un especialista antes de operar.
+
+La comunicación clara exige mostrar precio y costo total, condiciones, plazos, restricciones, riesgos y consecuencias del incumplimiento, y dejar constancia de lo informado. Sobre el crédito, por ejemplo, el cliente debe poder ver la cuota, el número de cuotas, los seguros asociados y el total que pagará. Las normas de protección al consumidor, de fraudes con tarjetas, de corredores de seguros, del mercado de valores y de servicios financieros tecnológicos fijan reglas que se estudian en integral-legal-studies-program; la teoría de productos financieros corresponde a finance-and-banking-evolution-program.
+
+Lo que no se enseña es presión indebida, ocultamiento de comisiones, venta de productos sin ajuste a la necesidad ni uso de incentivos que contradicen el interés del cliente. La especialización de intermediación dedica las clases 10 y 11 a la comunicación clara y a la venta consultiva financiera, y el laboratorio de rechazo responsable de una venta enseña cuándo no vender. El principio operativo es simple: si el producto no calza con la necesidad declarada, se dice y se renuncia a la venta.
+
+#### Marco de decisión
+
+| Dimensión | Definición aplicada | Decisión o prueba |
+|---|---|---|
+| **Qué se informa** | costo total, condiciones, plazos, restricciones y riesgos | mostrar en lenguaje simple y dejar constancia |
+| **Qué no se hace** | presionar, ocultar comisiones o recomendar fuera de habilitación | prohibir por política y supervisar |
+| **Frontera con asesoría** | recomendación personalizada autorizada | derivar cuando exceda el rol o la habilitación |
+| **Incentivos** | comisión y metas del vendedor | alinear con el interés del cliente y divulgar cuando corresponda |
+| **Datos del cliente** | información personal y financiera | minimizar, proteger y usar sólo para el fin informado |
+
+#### Actividad aplicada y solución razonada
+
+**Consigna.** Un ejecutivo de una entidad ficticia ofrece a un cliente un crédito de consumo de CLP 3.000.000 a 24 cuotas de CLP 160.000, con un seguro de desgravamen de CLP 4.500 mensuales. El ejecutivo recibe una comisión interna de 1,5 % del monto. Redacta la comunicación de costo y decide qué debe informar y qué no puede hacer.
+
+**Secuencia.** calcular el total pagado y el costo del crédito → sumar el seguro y expresar el costo total → decidir qué se informa y qué se deriva → revisar el incentivo del vendedor.
+
+**Solución orientadora.** Total de cuotas: 24 × 160.000 = CLP 3.840.000; costo del crédito frente al capital: 840.000. Seguro: 24 × 4.500 = CLP 108.000; costo total con seguro: 948.000, es decir 31,6 % del capital en dos años. Debe informarse cuota, número de cuotas, seguro, total a pagar, posibles cargos y consecuencias de la mora, y verificar que el cliente pueda sostener la cuota. No se puede ocultar el seguro ni presentarlo como obligatorio si no lo es, ni presionar con plazos inventados. La comisión de 1,5 % (CLP 45.000) genera conflicto si empuja a vender más crédito del necesario; la política debe exigir ajuste a la necesidad y revisión de calidad antes de pagar. Las cifras son ilustrativas y no equivalen a una tasa oficial.
+
+**Evidencia de aprendizaje.** texto de comunicación de costo, checklist de informado, análisis del incentivo y decisión de derivar o rechazar.
+
+**Rúbrica.** 30 % cálculo de costo total; 30 % claridad de la comunicación; 25 % límite con asesoría e incentivos; 15 % referencia a fuente vigente.
+
+#### Fichas de medición
+
+**ventas financieras con constancia de información de costos**
+
+| Numerador | Denominador | Ventana | Fuente | Responsable |
+|---|---|---|---|---|
+| ventas con ficha de costos y condiciones entregada y registrada | ventas financieras cerradas | mensual | CRM y registro de ventas | Cumplimiento comercial |
+
+- **Lectura permitida:** controla que la información clave se entregue antes del cierre.
+- **Limitación:** no garantiza que el cliente la haya comprendido ni mide reclamos posteriores.
+
+#### IA como apoyo, con control humano
+
+- **Objetivo:** revisar guiones de venta financiera y detectar frases de presión o omisión.
+- **Datos necesarios:** guiones anonimizados y política interna, sin datos de clientes.
+- **Prompt reproducible:** `Revisa este guion e identifica frases que presionen, que omitan costos o que se parezcan a una recomendación personalizada. No des opinión legal; lista qué debe revisar Cumplimiento.`
+- **Resultado esperado:** lista de frases y observaciones.
+- **Validación humana:** Cumplimiento y Legal revisan cada observación contra la norma vigente.
+- **Riesgos:** falsa seguridad normativa y pasar por alto riesgos propios del producto.
+- **Límites:** La salida es una hipótesis de trabajo; no constituye investigación, predicción ni decisión validada por sí sola.
+- **Alternativa sin IA:** revisión de guiones con checklist de comunicación clara.
+
+#### Transferencia y continuidad
+
+**Contextos de transferencia:** crédito de consumo; seguros; tarjetas y servicios de pago; productos de inversión y fintech.
+
+**Conocimientos previos y referencias cruzadas:** [23.12 · Ética y cultura comercial](../part-23-direccion-comercial-cmo-vp-sales-y-cro/class-12-etica-y-cultura.md) · [11.02 · Construcción ética de listas](../part-11-prospeccion-y-generacion-de-demanda/class-02-list-building-etico.md) · [10.09 · Términos y condiciones](../part-10-negociacion-comercial/class-09-terminos-y-condiciones.md) · [09.01 · Venta consultiva](../part-09-venta-consultiva-y-b2b-compleja/class-01-venta-consultiva.md).
+
+**Especialización que desarrolla este eje:** [Intermediación comercial, representación, distribución y venta especializada](../specializations/intermediacion-comercial-y-venta-especializada/README.md).
 
 ## 📚 Lectura comparada
 
@@ -181,13 +249,13 @@ La lectura se evalúa por **uso**, no por cantidad de páginas. La nota de lectu
 
 **Paso 5 — Separar hechos, alegaciones, posición regulatoria, respuesta y análisis.** El cierre exige compromiso: responsable, fecha, umbral de éxito y condición de detención asociados a **claim no sustentado**. **regulatory incident rate** se convierte en la señal de seguimiento y se acuerda con qué frecuencia se revisa y quién puede declarar el fracaso sin costo político.
 
-**Paso 6 — Clasificar claims, testimonios, comparaciones e identidades antes de publicar.** El equipo escribe primero el supuesto asociado a **publicidad engañosa** y se prohíbe tratarlo como hecho. Contrasta ese supuesto con **obligaciones identificadas y cubiertas** y anota qué parte del dato todavía no existe. Del paso sale un artefacto revisable y una frase explícita: «cambiaríamos de rumbo si…».
+**Paso 6 — Clasificar claims, testimonios, comparaciones e identidades antes de publicar.** El equipo escribe primero el supuesto asociado a **publicidad engañosa** y se prohíbe tratarlo como hecho. Contrasta ese supuesto con **ventas financieras con constancia de información de costos** y anota qué parte del dato todavía no existe. Del paso sale un artefacto revisable y una frase explícita: «cambiaríamos de rumbo si…».
 
-**Paso 7 — Documentar fecha de hechos, publicación, consulta, jurisdicción y estado procesal.** El trabajo aquí es separar lo observado de lo inferido sobre **falsa autoridad**. La evidencia que ordena la discusión es **verificaciones en fuente primaria**; si su definición no está escrita, escribirla es parte del paso. Nada avanza mientras el equipo no acuerde qué contaría como refutación.
+**Paso 7 — Documentar fecha de hechos, publicación, consulta, jurisdicción y estado procesal.** El trabajo aquí es separar lo observado de lo inferido sobre **falsa autoridad**. La evidencia que ordena la discusión es **obligaciones identificadas y cubiertas**; si su definición no está escrita, escribirla es parte del paso. Nada avanza mientras el equipo no acuerde qué contaría como refutación.
 
-**Paso 8 — Declarar los frentes que requieren asesoría especializada.** El riesgo de este paso es cerrar demasiado rápido alrededor de **información clínica**. Antes de concluir, el equipo enumera dos explicaciones alternativas del mismo patrón y revisa si **brechas con responsable** logra distinguirlas. Si no lo logra, hace falta otra evidencia y así debe quedar registrado.
+**Paso 8 — Declarar los frentes que requieren asesoría especializada.** El riesgo de este paso es cerrar demasiado rápido alrededor de **información clínica**. Antes de concluir, el equipo enumera dos explicaciones alternativas del mismo patrón y revisa si **verificaciones en fuente primaria** logra distinguirlas. Si no lo logra, hace falta otra evidencia y así debe quedar registrado.
 
-**Paso 9 — Declarar límites, alternativas y criterio de término.** Con **estado de la fuente** ya delimitado, la pregunta pasa a ser de consecuencia: qué cambia en la operación, en la caja y en la carga del equipo. **claim rejection rate** entrega la lectura cuantitativa; el juicio sobre el costo de oportunidad sigue siendo humano y debe quedar firmado.
+**Paso 9 — Declarar límites, alternativas y criterio de término.** Con **estado de la fuente** ya delimitado, la pregunta pasa a ser de consecuencia: qué cambia en la operación, en la caja y en la carga del equipo. **brechas con responsable** entrega la lectura cuantitativa; el juicio sobre el costo de oportunidad sigue siendo humano y debe quedar firmado.
 
 **Síntesis.** La recomendación termina con responsable, fecha, evidencia de éxito y señal de detención. Omitir cualquiera de esas cuatro piezas convierte el análisis en opinión difícil de auditar.
 
@@ -241,7 +309,7 @@ Cada paso indica qué hacer, con qué material y cómo saber que está terminado
 |---|---|---|
 | Usar **obligación aplicable** y **requisito de diseño** como sinónimos | Se perdió la distinción entre «requisito normativo que rige la operación propuesta» y «consecuencia concreta de la norma sobre un proceso o material» | Vuelve a los observables y exige una señal distinta para cada concepto. |
 | Empezar por «declarar límites, alternativas y criterio de término» | Se saltó «identificar las obligaciones aplicables a la operación»: la solución llegó antes que el diagnóstico | Reconstruye la cadena completa y marca el primer supuesto no demostrado. |
-| Optimizar sólo **obligaciones identificadas y cubiertas** | La métrica local reemplazó al resultado del sistema | Contrástala con **regulatory incident rate** y explicita el costo de oportunidad. |
+| Optimizar sólo **obligaciones identificadas y cubiertas** | La métrica local reemplazó al resultado del sistema | Contrástala con **ventas financieras con constancia de información de costos** y explicita el costo de oportunidad. |
 | Tratar el cumplimiento como anexo final | Error específico de esta clase | Traduce cada obligación en requisitos de diseño e incorpóralos a procesos y materiales. |
 | No fijar revisión | La decisión se vuelve permanente por inercia | Define responsable, fecha, señal de éxito y condición de detención. |
 
@@ -286,7 +354,7 @@ La regla del programa es simple: **la fuente oficial manda sobre el material ped
 Guarda en `evidence/P24-C12-cumplimiento-chile/`:
 
 - `decision-brief.md` — problema, evidencia, alternativas, recomendación y gobierno.
-- `ficha-metricas.md` — definición operacional de **obligaciones identificadas y cubiertas**, **verificaciones en fuente primaria**, **brechas con responsable**, **claim rejection rate** y **regulatory incident rate** con fuente, ventana y lectura prohibida.
+- `ficha-metricas.md` — definición operacional de **obligaciones identificadas y cubiertas**, **verificaciones en fuente primaria**, **brechas con responsable**, **claim rejection rate**, **regulatory incident rate** y **ventas financieras con constancia de información de costos** con fuente, ventana y lectura prohibida.
 - `nota-de-lectura.md` — dos fuentes contrastadas con edición y páginas consultadas.
 - `red-team.md` — la objeción más fuerte a tu recomendación y el dato que la invalidaría.
 

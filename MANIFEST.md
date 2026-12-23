@@ -8,17 +8,17 @@ Inventario cuantitativo verificable. Los números se calculan contando archivos 
 |---|---:|
 | Partes del currículo | 24 |
 | Clases | 336 |
-| Palabras en las clases | 1.842.792 |
-| Conceptos con definición operacional | 1448 |
-| Señales y métricas definidas | 1045 |
-| Obras en la bibliografía | 110 |
+| Palabras en las clases | 1.853.224 |
+| Conceptos con definición operacional | 1482 |
+| Señales y métricas definidas | 1053 |
+| Obras en la bibliografía | 119 |
 | Laboratorios | 48 |
 | Evaluaciones de parte | 24 |
 | Casos extendidos | 24 |
 | Proyectos integradores | 12 |
 | Notebooks de analítica | 8 |
 | Conjuntos de datos | 5 |
-| Plantillas | 21 |
+| Plantillas | 27 |
 
 ## Verificación
 

@@ -1,0 +1,9 @@
+cliente,canal,ingreso,costo_directo,comision,gasto_comercial,cac,meses_vida
+Taller Los Aromos,representante,2400000,900000,192000,150000,600000,12
+Centro Medico Alerce,representante,3600000,1200000,288000,200000,900000,12
+Peluqueria Bella Vista,referidos,1200000,500000,60000,40000,150000,12
+Estudio Contable Sur,referidos,1800000,700000,90000,60000,200000,12
+Clinica Dental Norte,directo,3000000,1000000,0,500000,1500000,12
+Autoservicio Cordillera,directo,1500000,800000,0,450000,1200000,12
+Marketplace Hardware Q1,marketplace,900000,600000,135000,30000,0,12
+Municipalidad Piloto,licitacion,4800000,2400000,0,700000,1000000,12

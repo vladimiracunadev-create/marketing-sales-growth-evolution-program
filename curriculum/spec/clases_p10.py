@@ -362,7 +362,7 @@ CLASES = [
             "Las cláusulas que limitan derechos del consumidor o el tratamiento de datos personales están "
             "sujetas a normas imperativas: no todo lo acordado es exigible."
         ),
-        libros=["fisher-ury", "malhotra-neg", "nagle", "iso-31000"],
+        libros=["fisher-ury", "malhotra-neg", "nagle", "iso-31000", "eisenhardt-agency"],
         error=("Negociar precio ignorando el costo de los términos",
                "Valoriza plazos, niveles de servicio y penalidades antes de ceder en precio."),
     ),

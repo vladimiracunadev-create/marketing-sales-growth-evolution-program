@@ -2,7 +2,7 @@
 
 # Glosario
 
-1446 fichas conceptuales con definición operacional y contexto, cada una vinculada a la clase donde se trabaja. Una definición operacional indica qué observar, no sólo qué significa.
+1480 fichas conceptuales con definición operacional y contexto, cada una vinculada a la clase donde se trabaja. Una definición operacional indica qué observar, no sólo qué significa.
 
 ## A
 
@@ -37,6 +37,7 @@
 | **adyacencia real** | cercanía verificada del problema, del proceso de compra y del contexto | [22.11](../curriculum/part-22-go-to-market-canales-y-expansion/class-11-expansion-por-segmento.md) |
 | **afirmación no verificada** | dato generado que no fue comprobado antes de usarse | [21.06](../curriculum/part-21-ia-aplicada-a-marketing-ventas-y-servicio/class-06-lead-research.md) |
 | **afirmación plausible** | salida que suena correcta y puede no corresponder a ningún hecho | [21.03](../curriculum/part-21-ia-aplicada-a-marketing-ventas-y-servicio/class-03-investigacion-asistida-por-ia.md) |
+| **agente comercial** | persona o empresa independiente que promueve y negocia operaciones en nombre de un principal de forma estable, sin comprar la mercadería | [23.02](../curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-02-roles-y-responsabilidades.md) |
 | **agitación** | desarrollo de las consecuencias reales del problema no resuelto | [13.04](../curriculum/part-13-contenido-copywriting-y-comunicacion-persuasiva/class-04-pas.md) |
 | **ajuste de capacidad** | grado en que la operación actual puede entregar el resultado prometido a ese segmento | [04.05](../curriculum/part-04-segmentacion-targeting-y-posicionamiento/class-05-atractivo-y-accesibilidad-de-segmentos.md) |
 | **ajuste de perfil** | correspondencia entre el lead y el perfil de cliente ideal | [11.12](../curriculum/part-11-prospeccion-y-generacion-de-demanda/class-12-lead-qualification.md) |
@@ -80,6 +81,7 @@
 | **arquitectura de monetización** | sistema completo de decisiones de precio, estructura y política | [07.14](../curriculum/part-07-pricing-y-monetizacion/class-14-arquitectura-de-monetizacion.md) |
 | **arquitectura STP** | documento que conecta segmentación, elección de objetivo y posicionamiento con sus fundamentos | [04.14](../curriculum/part-04-segmentacion-targeting-y-posicionamiento/class-14-arquitectura-stp-completa.md) |
 | **artefacto de portafolio** | entregable seleccionado por su calidad y su capacidad de mostrar competencia | [24.14](../curriculum/part-24-empresa-real-regulacion-y-capstone/class-14-retrospectiva-y-portafolio-profesional.md) |
+| **asesoría autorizada** | recomendación personalizada sobre inversión o seguros que exige habilitación y deberes específicos conforme a la regulación | [24.12](../curriculum/part-24-empresa-real-regulacion-y-capstone/class-12-cumplimiento-chile.md) |
 | **asignación comparable** | distribución de sujetos que hace equivalentes a los grupos | [19.11](../curriculum/part-19-growth-marketing-y-growth-engineering/class-11-experiment-design.md) |
 | **asignación de capacidad** | distribución de personas, desarrollo y presupuesto entre los productos | [05.10](../curriculum/part-05-producto-oferta-y-propuesta-de-valor/class-10-portafolio-y-arquitectura-de-oferta.md) |
 | **asimetría de información** | ventaja de conocimiento del vendedor que el cliente no puede compensar por sí solo | [01.13](../curriculum/part-01-marketing-y-ventas-fundamentos-del-sistema-comercial/class-13-etica-comercial-y-confianza.md) |
@@ -122,6 +124,7 @@
 |---|---|---|
 | **banda de variación esperada** | rango dentro del cual la fluctuación no requiere acción | [20.13](../curriculum/part-20-analitica-comercial-y-marketing-science/class-13-dashboards-ejecutivos.md) |
 | **bandera de funcionalidad** | mecanismo que permite activar o desactivar una variante sin desplegar código | [19.12](../curriculum/part-19-growth-marketing-y-growth-engineering/class-12-growth-engineering.md) |
+| **base de comisión** | monto sobre el cual se calcula la comisión, por ejemplo la venta neta cobrada y no devuelta | [10.09](../curriculum/part-10-negociacion-comercial/class-09-terminos-y-condiciones.md) |
 | **base de licitud** | fundamento jurídico que habilita el tratamiento de los datos personales | [11.02](../curriculum/part-11-prospeccion-y-generacion-de-demanda/class-02-list-building-etico.md) |
 | **base de licitud de la lista** | fundamento jurídico que permite contactar a los prospectos | [24.08](../curriculum/part-24-empresa-real-regulacion-y-capstone/class-08-prospeccion-y-ventas.md) |
 | **base elegible** | venta comercial cobrada y válida que excluye aportes de capital, depósitos o captación financiera | [23.05](../curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-05-compensacion-e-incentivos.md) |
@@ -147,6 +150,7 @@
 | **cabeza de playa** | segmento inicial elegido por su capacidad de generar dominancia y referencia | [22.03](../curriculum/part-22-go-to-market-canales-y-expansion/class-03-beachhead-market.md) |
 | **cadencia** | número, orden y espaciamiento de los contactos de la secuencia | [11.13](../curriculum/part-11-prospeccion-y-generacion-de-demanda/class-13-secuencias-multicanal.md) |
 | **caducidad del perfil** | fecha a partir de la cual el perfil debe revalidarse por cambios de mercado | [02.04](../curriculum/part-02-cliente-y-comportamiento-del-consumidor/class-04-buyer-persona-con-evidencia.md) |
+| **calibración** | ajuste de las probabilidades declaradas según la tasa de cierre histórica observada | [16.07](../curriculum/part-16-crm-pipeline-y-sales-operations/class-07-forecast.md) |
 | **calidad del asistente** | grado en que los asistentes corresponden al perfil de cliente objetivo | [11.09](../curriculum/part-11-prospeccion-y-generacion-de-demanda/class-09-eventos-y-comunidades.md) |
 | **calidad del dato** | grado en que la instrumentación registra correctamente lo que ocurre | [12.10](../curriculum/part-12-marketing-digital-y-adquisicion/class-10-analitica-digital.md) |
 | **calidad del dato de producto** | completitud y exactitud de los atributos que permiten filtrar y comparar | [15.02](../curriculum/part-15-e-commerce-y-marketplaces/class-02-catalogo-y-merchandising-digital.md) |
@@ -162,6 +166,7 @@
 | **canal** | ruta completa por la que la oferta llega al cliente, incluidos información, transacción y servicio | [01.08](../curriculum/part-01-marketing-y-ventas-fundamentos-del-sistema-comercial/class-08-canales-comerciales-y-puntos-de-contacto.md) |
 | **canal directo** | venta realizada por el equipo propio con relación directa con el cliente | [22.07](../curriculum/part-22-go-to-market-canales-y-expansion/class-07-canales-directos-e-indirectos.md) |
 | **canal indirecto** | venta realizada por un tercero que se queda con parte del margen | [22.07](../curriculum/part-22-go-to-market-canales-y-expansion/class-07-canales-directos-e-indirectos.md) |
+| **canalización de ventas** | decisión de qué segmentos atiende cada canal según costo de servir y capacidad | [22.07](../curriculum/part-22-go-to-market-canales-y-expansion/class-07-canales-directos-e-indirectos.md) |
 | **canibalización** | ventas o uso de una oferta nueva que desplazan una oferta propia existente | [05.09](../curriculum/part-05-producto-oferta-y-propuesta-de-valor/class-09-ciclo-de-vida-del-producto.md) |
 | **canibalización de contenido** | competencia entre páginas propias por la misma intención de búsqueda | [12.04](../curriculum/part-12-marketing-digital-y-adquisicion/class-04-seo-tecnico-y-de-contenido.md) |
 | **canibalización de planes** | traslado de clientes desde un plan superior a uno inferior por diseño del paquete | [05.07](../curriculum/part-05-producto-oferta-y-propuesta-de-valor/class-07-packaging-y-bundling.md) |
@@ -236,7 +241,10 @@
 | **cohorte** | grupo de clientes que comparte el periodo de incorporación | [18.09](../curriculum/part-18-customer-experience-success-y-fidelizacion/class-09-cohortes.md) |
 | **cohorte de baja** | grupo de clientes que se dio de baja en el mismo periodo de incorporación | [18.07](../curriculum/part-18-customer-experience-success-y-fidelizacion/class-07-churn.md) |
 | **cohorte de comportamiento** | agrupación por acción realizada y no sólo por fecha de ingreso | [20.07](../curriculum/part-20-analitica-comercial-y-marketing-science/class-07-cohort-analysis.md) |
+| **comisionista** | quien ejecuta operaciones por cuenta de otro, a menudo en nombre propio, y cobra una comisión por el encargo | [23.02](../curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-02-roles-y-responsabilidades.md) |
+| **comisión de marketplace** | porcentaje que la plataforma retiene por venta, con frecuencia más tarifas de pago, logística o publicidad | [15.11](../curriculum/part-15-e-commerce-y-marketplaces/class-11-marketplaces.md) |
 | **comisión efectiva** | porcentaje total retenido incluyendo comisión, publicidad interna y servicios | [15.11](../curriculum/part-15-e-commerce-y-marketplaces/class-11-marketplaces.md) |
+| **comisión escalonada** | esquema donde el porcentaje cambia por tramos de venta; cada tasa se aplica sólo al monto que cae en su tramo | [23.05](../curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-05-compensacion-e-incentivos.md) |
 | **comité de compra** | conjunto de personas cuya aprobación explícita o tácita se requiere para avanzar | [02.06](../curriculum/part-02-cliente-y-comportamiento-del-consumidor/class-06-unidad-de-decision-en-b2b.md) |
 | **comparabilidad** | condición que permite contrastar cifras entre periodos o canales | [20.02](../curriculum/part-20-analitica-comercial-y-marketing-science/class-02-conversion-y-funnels.md) |
 | **comparabilidad forzada** | presión por evaluar ofertas distintas bajo un mismo formato | [10.10](../curriculum/part-10-negociacion-comercial/class-10-compras-y-procurement.md) |
@@ -267,6 +275,7 @@
 | **compromiso no documentado** | promesa verbal del proceso de venta que la operación desconoce | [08.12](../curriculum/part-08-fundamentos-profesionales-de-ventas/class-12-handoff-a-implementacion.md) |
 | **compromiso posterior** | siguiente paso concreto acordado al finalizar la demostración | [08.06](../curriculum/part-08-fundamentos-profesionales-de-ventas/class-06-demostracion-de-valor.md) |
 | **compromiso verificable** | señal costosa —tiempo, dinero, presentación a un jefe— que confirma interés real | [03.03](../curriculum/part-03-investigacion-de-mercados-e-inteligencia-competitiva/class-03-diseno-de-entrevistas.md) |
+| **comunicación clara de costos** | presentación de precio, tasas, cargos, seguros y costo total en términos que el cliente pueda comparar | [24.12](../curriculum/part-24-empresa-real-regulacion-y-capstone/class-12-cumplimiento-chile.md) |
 | **comunidad** | grupo de personas con interés común que interactúa entre sí y no sólo con la marca | [12.07](../curriculum/part-12-marketing-digital-y-adquisicion/class-07-social-media.md) |
 | **concentración de recursos** | proporción del presupuesto y del tiempo asignada a los segmentos prioritarios | [04.06](../curriculum/part-04-segmentacion-targeting-y-posicionamiento/class-06-targeting-y-priorizacion.md) |
 | **concepto creativo** | idea central que organiza el mensaje y lo hace reconocible | [14.04](../curriculum/part-14-publicidad-y-performance-marketing/class-04-creatividades.md) |
@@ -290,6 +299,8 @@
 | **confirmación bilateral** | aceptación explícita de ambas partes sobre el contenido del resumen | [10.13](../curriculum/part-10-negociacion-comercial/class-13-cierre-y-documentacion.md) |
 | **confirmación de resolución** | verificación explícita de que la objeción dejó de ser un obstáculo | [08.09](../curriculum/part-08-fundamentos-profesionales-de-ventas/class-09-manejo-de-objeciones.md) |
 | **conflicto de canal** | competencia entre el equipo propio y el socio por la misma cuenta | [22.06](../curriculum/part-22-go-to-market-canales-y-expansion/class-06-partner-led-growth.md) |
+| **conflicto de canal** | tensión entre canales que compiten por el mismo cliente, territorio o precio | [22.07](../curriculum/part-22-go-to-market-canales-y-expansion/class-07-canales-directos-e-indirectos.md) |
+| **conflicto de interés** | situación en que el incentivo de quien vende puede influir en lo que recomienda | [24.12](../curriculum/part-24-empresa-real-regulacion-y-capstone/class-12-cumplimiento-chile.md) |
 | **confusión meta-indicador** | error de convertir toda métrica en objetivo del periodo | [23.07](../curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-07-okr-y-kpi.md) |
 | **conjunto de evaluación** | casos representativos con resultado esperado que permiten medir el desempeño | [21.12](../curriculum/part-21-ia-aplicada-a-marketing-ventas-y-servicio/class-12-evaluacion-y-guardrails.md) |
 | **consecuencia visible** | acción de la dirección ante un incumplimiento ético, observada por el equipo | [23.12](../curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-12-etica-y-cultura.md) |
@@ -319,6 +330,7 @@
 | **contracción** | reducción del ingreso de un cliente que permanece activo | [07.09](../curriculum/part-07-pricing-y-monetizacion/class-09-suscripcion-y-recurring-revenue.md) |
 | **contrapartida** | concesión del cliente que justifica la reducción de precio | [07.11](../curriculum/part-07-pricing-y-monetizacion/class-11-descuentos-sin-destruir-valor.md) |
 | **contrapeso** | componente que penaliza el resultado obtenido a costa de otro objetivo | [23.05](../curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-05-compensacion-e-incentivos.md) |
+| **contrato de agencia** | acuerdo por el cual un agente promueve operaciones por cuenta de un principal durante un plazo, a cambio de una remuneración | [10.09](../curriculum/part-10-negociacion-comercial/class-09-terminos-y-condiciones.md) |
 | **contribución por canal** | margen que aporta cada canal después de sus costos | [22.13](../curriculum/part-22-go-to-market-canales-y-expansion/class-13-gtm-metrics.md) |
 | **contribución por pedido** | ingreso menos todos los costos variables del pedido | [15.13](../curriculum/part-15-e-commerce-y-marketplaces/class-13-economia-del-e-commerce.md) |
 | **control constructivo** | capacidad de conducir la conversación de precio y proceso sin ceder ni imponer | [09.03](../curriculum/part-09-venta-consultiva-y-b2b-compleja/class-03-challenger-sale.md) |
@@ -370,6 +382,7 @@
 | **costo del equipo comercial** | gasto total de remuneraciones, herramientas y gestión por vendedor | [22.04](../curriculum/part-22-go-to-market-canales-y-expansion/class-04-sales-led-growth.md) |
 | **costo del experimento** | ingreso resignado durante la prueba para obtener la información | [20.09](../curriculum/part-20-analitica-comercial-y-marketing-science/class-09-incrementalidad.md) |
 | **costo del no acuerdo** | consecuencia para el cliente de no tomar ninguna decisión | [09.07](../curriculum/part-09-venta-consultiva-y-b2b-compleja/class-07-buying-committee.md) |
+| **costo desembarcado** | costo total de dejar un producto en el mercado de destino: precio, flete, seguro, gastos de internación y gravámenes | [22.12](../curriculum/part-22-go-to-market-canales-y-expansion/class-12-internacionalizacion.md) |
 | **costo escalonado** | gasto que se comporta como fijo en tramos y salta al superar un umbral | [20.06](../curriculum/part-20-analitica-comercial-y-marketing-science/class-06-contribution-margin.md) |
 | **costo esperado de la garantía** | probabilidad de ejecución multiplicada por su costo unitario | [05.08](../curriculum/part-05-producto-oferta-y-propuesta-de-valor/class-08-garantias-y-reduccion-de-riesgo.md) |
 | **costo financiero del plazo** | valor del dinero durante el periodo entre entrega y cobro | [10.09](../curriculum/part-10-negociacion-comercial/class-09-terminos-y-condiciones.md) |
@@ -508,7 +521,9 @@
 | **distancia percibida** | grado en que el mercado distingue una marca de otra | [04.10](../curriculum/part-04-segmentacion-targeting-y-posicionamiento/class-10-mapas-perceptuales.md) |
 | **distintividad** | capacidad del nombre de identificar el origen comercial y de ser registrable | [06.04](../curriculum/part-06-marca-branding-y-comunicacion-estrategica/class-04-naming.md) |
 | **distribución de disposición a pagar** | rango de montos que distintos clientes del segmento pagarían | [07.05](../curriculum/part-07-pricing-y-monetizacion/class-05-willingness-to-pay.md) |
+| **distribuidor** | empresa que compra para revender, asume inventario y riesgo de crédito y fija su propio precio de venta | [23.02](../curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-02-roles-y-responsabilidades.md) |
 | **divergencia de memoria** | diferencia progresiva entre lo que cada parte recuerda haber acordado | [10.13](../curriculum/part-10-negociacion-comercial/class-13-cierre-y-documentacion.md) |
+| **divulgación de la relación comercial** | aviso claro de que quien recomienda recibe un pago o beneficio | [15.11](../curriculum/part-15-e-commerce-y-marketplaces/class-11-marketplaces.md) |
 | **documentación del contexto** | explicación del problema, del método y de las decisiones tomadas | [24.14](../curriculum/part-24-empresa-real-regulacion-y-capstone/class-14-retrospectiva-y-portafolio-profesional.md) |
 | **documentación del flujo** | registro de propósito, condiciones, responsable y fecha de revisión | [17.06](../curriculum/part-17-marketing-automation-y-revenue-operations/class-06-workflows.md) |
 | **documentación viva** | registro que se mantiene actualizado con responsable y versión | [16.14](../curriculum/part-16-crm-pipeline-y-sales-operations/class-14-diseno-de-sales-operations.md) |
@@ -617,6 +632,7 @@
 | **exageración indebida** | amplificación del riesgo más allá de lo que la evidencia sostiene | [13.04](../curriculum/part-13-contenido-copywriting-y-comunicacion-persuasiva/class-04-pas.md) |
 | **excedente del cliente** | diferencia entre lo que el cliente habría pagado y lo que efectivamente pagó | [01.06](../curriculum/part-01-marketing-y-ventas-fundamentos-del-sistema-comercial/class-06-oferta-demanda-y-captura-de-valor.md) |
 | **excedente para el cliente** | parte del valor diferencial que queda en manos del cliente y sostiene la elección | [07.04](../curriculum/part-07-pricing-y-monetizacion/class-04-value-based-pricing.md) |
+| **exclusividad territorial** | compromiso de no designar a otro agente ni vender directamente en un territorio o segmento acordado | [10.09](../curriculum/part-10-negociacion-comercial/class-09-terminos-y-condiciones.md) |
 | **expansión legítima** | aumento de ingreso en una cuenta que obtuvo el resultado comprometido | [18.11](../curriculum/part-18-customer-experience-success-y-fidelizacion/class-11-expansion-revenue.md) |
 | **expansión legítima** | aumento de ingreso en una cuenta que ya obtuvo el resultado inicial comprometido | [01.11](../curriculum/part-01-marketing-y-ventas-fundamentos-del-sistema-comercial/class-11-customer-success-y-expansion.md) |
 | **expansión por uso** | aumento de ingreso derivado del crecimiento natural del uso | [22.05](../curriculum/part-22-go-to-market-canales-y-expansion/class-05-product-led-growth.md) |
@@ -662,6 +678,7 @@
 | **flujo entre etapas** | volumen de contactos que se mueve entre estados en un periodo | [17.02](../curriculum/part-17-marketing-automation-y-revenue-operations/class-02-lifecycle-stages.md) |
 | **flywheel** | modelo donde el resultado de los clientes actuales alimenta la adquisición de los siguientes | [01.05](../curriculum/part-01-marketing-y-ventas-fundamentos-del-sistema-comercial/class-05-funnel-flywheel-y-ciclo-de-compra.md) |
 | **forecast accionable** | proyección con método, error, sesgo, capacidad y decisiones asociadas | [23.14](../curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-14-operating-system-del-cro.md) |
+| **forecast ponderado** | suma de montos de oportunidades multiplicados por su probabilidad de cierre | [16.07](../curriculum/part-16-crm-pipeline-y-sales-operations/class-07-forecast.md) |
 | **formalidad del proceso** | grado en que la compra está gobernada por bases, reglamentos o políticas escritas | [01.04](../curriculum/part-01-marketing-y-ventas-fundamentos-del-sistema-comercial/class-04-b2c-b2b-b2g-y-modelos-hibridos.md) |
 | **fragmentación excesiva** | división del presupuesto en demasiados conjuntos que impide el aprendizaje | [14.06](../curriculum/part-14-publicidad-y-performance-marketing/class-06-meta-ads-arquitectura-conceptual.md) |
 | **frecuencia de acompañamiento** | regularidad con que ocurre la sesión de desarrollo | [23.10](../curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-10-coaching-comercial.md) |
@@ -758,10 +775,12 @@
 | **incentivo bilateral** | beneficio para quien refiere y para quien es referido | [19.07](../curriculum/part-19-growth-marketing-y-growth-engineering/class-07-referral-loops.md) |
 | **incentivo de compras** | objetivo con que se mide al área, normalmente ahorro y control de riesgo | [09.12](../curriculum/part-09-venta-consultiva-y-b2b-compleja/class-12-procurement-y-compras.md) |
 | **incentivo del socio** | beneficio económico que justifica su esfuerzo comercial | [22.06](../curriculum/part-22-go-to-market-canales-y-expansion/class-06-partner-led-growth.md) |
+| **incentivo perverso** | regla de pago que premia una conducta contraria al interés del cliente o de la empresa | [23.05](../curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-05-compensacion-e-incentivos.md) |
 | **incentivo responsable** | pago trazable condicionado a venta válida, información completa y ausencia de reclamos fundados | [22.06](../curriculum/part-22-go-to-market-canales-y-expansion/class-06-partner-led-growth.md) |
 | **incertidumbre declarada** | rango dentro del cual se espera que esté el valor real | [03.07](../curriculum/part-03-investigacion-de-mercados-e-inteligencia-competitiva/class-07-investigacion-cuantitativa.md) |
 | **incidencia logística** | pedido con problema de entrega que genera contacto y costo adicional | [15.06](../curriculum/part-15-e-commerce-y-marketplaces/class-06-fulfillment.md) |
 | **incoherencia visible** | diferencia entre canales que el cliente puede detectar y que erosiona la confianza | [06.12](../curriculum/part-06-marca-branding-y-comunicacion-estrategica/class-12-coherencia-omnicanal.md) |
+| **Incoterm** | término comercial internacional que reparte costos, riesgos y entrega entre vendedor y comprador | [22.12](../curriculum/part-22-go-to-market-canales-y-expansion/class-12-internacionalizacion.md) |
 | **incrementalidad** | efecto causal real de un canal, estimado con grupo de comparación | [12.11](../curriculum/part-12-marketing-digital-y-adquisicion/class-11-atribucion-basica.md) |
 | **incrementalidad de personalización** | diferencia causal entre resultado con personalización y contrafactual comparable | [21.05](../curriculum/part-21-ia-aplicada-a-marketing-ventas-y-servicio/class-05-personalizacion.md) |
 | **independencia del sistema** | capacidad de operar sin intervención permanente de la dirección | [23.14](../curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-14-operating-system-del-cro.md) |
@@ -854,6 +873,7 @@
 | **marco de referencia** | categoría en la que la marca quiere ser considerada por el cliente | [04.11](../curriculum/part-04-segmentacion-targeting-y-posicionamiento/class-11-declaracion-de-posicionamiento.md) |
 | **marco muestral** | lista o mecanismo desde el cual se seleccionan los participantes | [03.05](../curriculum/part-03-investigacion-de-mercados-e-inteligencia-competitiva/class-05-muestreo-y-sesgos.md) |
 | **marco ágil** | conjunto de roles, eventos y reglas que orienta la gestión del trabajo bajo incertidumbre | [19.09](../curriculum/part-19-growth-marketing-y-growth-engineering/class-09-experiment-backlog.md) |
+| **margen de canal** | diferencia entre el precio al que el fabricante vende al canal y el precio al cliente final | [22.07](../curriculum/part-22-go-to-market-canales-y-expansion/class-07-canales-directos-e-indirectos.md) |
 | **margen de contribución** | ingreso menos costos variables, en monto y en porcentaje | [20.06](../curriculum/part-20-analitica-comercial-y-marketing-science/class-06-contribution-margin.md) |
 | **margen de contribución del cliente** | ingreso menos costos variables de servirlo, por periodo | [20.04](../curriculum/part-20-analitica-comercial-y-marketing-science/class-04-ltv.md) |
 | **margen de contribución por cliente** | ingreso menos costos variables de servir a ese cliente | [07.12](../curriculum/part-07-pricing-y-monetizacion/class-12-unit-economics.md) |
@@ -1045,6 +1065,7 @@
 | **posición percibida** | ubicación que el mercado asigna a una marca, medida con datos y no supuesta | [04.10](../curriculum/part-04-segmentacion-targeting-y-posicionamiento/class-10-mapas-perceptuales.md) |
 | **potencia estadística** | capacidad del test de detectar el efecto mínimo relevante con la muestra disponible | [12.09](../curriculum/part-12-marketing-digital-y-adquisicion/class-09-conversion-web.md) |
 | **potencial de expansión** | capacidad estimada de la cuenta de aumentar su gasto sin nueva venta compleja | [02.05](../curriculum/part-02-cliente-y-comportamiento-del-consumidor/class-05-ideal-customer-profile.md) |
+| **preaviso e indemnización** | plazo mínimo para terminar el vínculo y compensación que la ley o el contrato pueden reconocer al agente por la clientela aportada | [10.09](../curriculum/part-10-negociacion-comercial/class-09-terminos-y-condiciones.md) |
 | **precedente** | efecto de un descuento sobre las expectativas de futuras negociaciones con ese cliente y su gremio | [07.11](../curriculum/part-07-pricing-y-monetizacion/class-11-descuentos-sin-destruir-valor.md) |
 | **precio basado en valor** | precio establecido con evidencia de valor diferencial y disposición a pagar dentro de una arquitectura sostenible | [07.14](../curriculum/part-07-pricing-y-monetizacion/class-14-arquitectura-de-monetizacion.md) |
 | **precio de referencia** | monto que el cliente considera normal para esa categoría y contra el cual juzga cualquier propuesta | [01.03](../curriculum/part-01-marketing-y-ventas-fundamentos-del-sistema-comercial/class-03-mercados-categorias-y-competencia.md) |
@@ -1078,6 +1099,7 @@
 | **prima de precio** | diferencia de precio sostenible frente a alternativas equivalentes | [06.09](../curriculum/part-06-marca-branding-y-comunicacion-estrategica/class-09-brand-equity.md) |
 | **primer resultado** | logro concreto que el cliente obtiene y reconoce como valioso | [18.02](../curriculum/part-18-customer-experience-success-y-fidelizacion/class-02-onboarding.md) |
 | **primer valor** | momento en que el cliente obtiene un beneficio verificable del producto | [18.03](../curriculum/part-18-customer-experience-success-y-fidelizacion/class-03-time-to-value.md) |
+| **principal** | empresa que encarga la comercialización y responde por el producto, el precio y el cumplimiento frente al cliente | [23.02](../curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-02-roles-y-responsabilidades.md) |
 | **prioridad declarada** | objetivo público de la organización con presupuesto asociado | [09.09](../curriculum/part-09-venta-consultiva-y-b2b-compleja/class-09-mapeo-de-cuentas.md) |
 | **priorización de cartera** | ordenamiento de cuentas por riesgo y valor para asignar atención | [21.11](../curriculum/part-21-ia-aplicada-a-marketing-ventas-y-servicio/class-11-ia-en-customer-success.md) |
 | **probabilidad por etapa** | tasa histórica de cierre de las oportunidades que alcanzaron esa etapa | [16.02](../curriculum/part-16-crm-pipeline-y-sales-operations/class-02-diseno-del-pipeline.md) |
@@ -1097,6 +1119,7 @@
 | **productividad por movimiento** | resultado obtenido por unidad de capacidad en cada movimiento comercial | [22.13](../curriculum/part-22-go-to-market-canales-y-expansion/class-13-gtm-metrics.md) |
 | **productividad por vendedor** | ingreso nuevo generado por persona en un periodo | [22.04](../curriculum/part-22-go-to-market-canales-y-expansion/class-04-sales-led-growth.md) |
 | **producto** | capacidad estandarizada que el cliente usa por su cuenta para obtener un resultado | [05.01](../curriculum/part-05-producto-oferta-y-propuesta-de-valor/class-01-producto-servicio-y-solucion.md) |
+| **programa de afiliación** | acuerdo por el cual un tercero recibe comisión por ventas o leads atribuidos a su enlace o código | [15.11](../curriculum/part-15-e-commerce-y-marketplaces/class-11-marketplaces.md) |
 | **promesa de entrega** | plazo comunicado al cliente al momento de la compra | [15.06](../curriculum/part-15-e-commerce-y-marketplaces/class-06-fulfillment.md) |
 | **promesa de marca** | compromiso concreto que el cliente puede exigir y verificar | [06.03](../curriculum/part-06-marca-branding-y-comunicacion-estrategica/class-03-proposito-promesa-y-personalidad.md) |
 | **promesa editorial** | compromiso sobre qué tipo de utilidad entregará el contenido | [13.01](../curriculum/part-13-contenido-copywriting-y-comunicacion-persuasiva/class-01-estrategia-de-contenidos.md) |
@@ -1113,6 +1136,7 @@
 | **protagonista correcto** | elección del cliente y no de la empresa como centro del relato | [06.08](../curriculum/part-06-marca-branding-y-comunicacion-estrategica/class-08-storytelling.md) |
 | **protagonista reconocible** | cliente con el que el lector del segmento puede identificarse | [13.11](../curriculum/part-13-contenido-copywriting-y-comunicacion-persuasiva/class-11-storytelling-comercial.md) |
 | **protocolo de escalamiento** | regla que define qué consulta pública pasa a atención, jurídico o dirección y en qué plazo | [12.07](../curriculum/part-12-marketing-digital-y-adquisicion/class-07-social-media.md) |
+| **provisión de comisión** | estimación de la comisión que se devengará por las ventas previstas | [16.07](../curriculum/part-16-crm-pipeline-y-sales-operations/class-07-forecast.md) |
 | **proyección con supuestos** | estimación futura acompañada de las condiciones que la sostienen | [24.11](../curriculum/part-24-empresa-real-regulacion-y-capstone/class-11-dashboard-financiero-comercial.md) |
 | **proyección de ingreso** | estimación de ingreso futuro basada en la arquitectura y sus supuestos | [07.14](../curriculum/part-07-pricing-y-monetizacion/class-14-arquitectura-de-monetizacion.md) |
 | **prueba** | evidencia que respalda la afirmación de beneficio | [13.05](../curriculum/part-13-contenido-copywriting-y-comunicacion-persuasiva/class-05-features-versus-benefits.md) |
@@ -1199,6 +1223,7 @@
 | **registro de incidentes** | documentación de fallas, su causa y su corrección | [21.14](../curriculum/part-21-ia-aplicada-a-marketing-ventas-y-servicio/class-14-operating-model-humano-ia.md) |
 | **registro de la asistencia** | documentación de qué fue generado y quién lo aprobó | [21.08](../curriculum/part-21-ia-aplicada-a-marketing-ventas-y-servicio/class-08-copilotos-de-ventas.md) |
 | **registro de objeciones** | base estructurada de objeciones por segmento, etapa y resultado del negocio | [02.11](../curriculum/part-02-cliente-y-comportamiento-del-consumidor/class-11-objeciones-antes-de-comprar.md) |
+| **registro de oportunidad** | regla que reconoce a un socio la propiedad temporal de una oportunidad que declaró primero | [22.07](../curriculum/part-22-go-to-market-canales-y-expansion/class-07-canales-directos-e-indirectos.md) |
 | **registro de origen** | documentación de qué contenido fue generado o asistido por un sistema | [21.04](../curriculum/part-21-ia-aplicada-a-marketing-ventas-y-servicio/class-04-generacion-de-contenido-con-controles.md) |
 | **registro de tratamiento** | documentación de qué datos se usaron, con qué finalidad y bajo qué base | [17.13](../curriculum/part-17-marketing-automation-y-revenue-operations/class-13-gobernanza-de-automatizaciones.md) |
 | **registro oportuno** | actualización realizada dentro del plazo definido tras cada interacción | [08.13](../curriculum/part-08-fundamentos-profesionales-de-ventas/class-13-disciplina-crm.md) |
@@ -1225,6 +1250,7 @@
 | **rentabilidad segmentada** | margen atribuible calculado por cliente, segmento o producto con alcance de costos declarado | [07.14](../curriculum/part-07-pricing-y-monetizacion/class-14-arquitectura-de-monetizacion.md) |
 | **reparación verificable** | medida correctiva con responsable, plazo y evidencia que un tercero puede comprobar | [06.10](../curriculum/part-06-marca-branding-y-comunicacion-estrategica/class-10-confianza-y-reputacion.md) |
 | **replicación** | confirmación del resultado al repetir el experimento | [20.10](../curriculum/part-20-analitica-comercial-y-marketing-science/class-10-a-b-testing.md) |
+| **representación de proveedor extranjero** | actividad de promover y vender en un mercado local los productos de un fabricante de otro país | [22.12](../curriculum/part-22-go-to-market-canales-y-expansion/class-12-internacionalizacion.md) |
 | **reputación** | juicio acumulado del mercado basado en el comportamiento observado en el tiempo | [06.10](../curriculum/part-06-marca-branding-y-comunicacion-estrategica/class-10-confianza-y-reputacion.md) |
 | **reputación de dominio** | estado del remitente ante los proveedores de correo, afectado por rebotes y reclamos | [11.02](../curriculum/part-11-prospeccion-y-generacion-de-demanda/class-02-list-building-etico.md) |
 | **requerimiento mal formulado** | petición del cliente que describe una solución en lugar del problema | [09.04](../curriculum/part-09-venta-consultiva-y-b2b-compleja/class-04-solution-selling.md) |
@@ -1272,15 +1298,19 @@
 | **Revenue Management** | asignación de precio y capacidad por segmento, momento o condición con reglas y controles | [07.14](../curriculum/part-07-pricing-y-monetizacion/class-14-arquitectura-de-monetizacion.md) |
 | **reversibilidad** | capacidad de deshacer o corregir el efecto de una automatización errónea | [17.01](../curriculum/part-17-marketing-automation-y-revenue-operations/class-01-automatizacion-con-proposito.md) |
 | **reversibilidad de la decisión** | facilidad y costo de deshacer la compra si el resultado no se cumple | [02.10](../curriculum/part-02-cliente-y-comportamiento-del-consumidor/class-10-riesgo-percibido-y-confianza.md) |
+| **reversión** | ajuste que descuenta comisiones de ventas anuladas, devueltas o no cobradas | [23.05](../curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-05-compensacion-e-incentivos.md) |
+| **reversión de comisión** | devolución o descuento de una comisión ya pagada cuando la venta se anula, se devuelve o no se cobra | [10.09](../curriculum/part-10-negociacion-comercial/class-09-terminos-y-condiciones.md) |
 | **revisión de negocio** | sesión estructurada que evalúa la posición real de una oportunidad con evidencia | [09.14](../curriculum/part-09-venta-consultiva-y-b2b-compleja/class-14-deal-review-completo.md) |
 | **revisión obligatoria** | verificación humana antes de enviar cualquier salida al cliente | [21.08](../curriculum/part-21-ia-aplicada-a-marketing-ventas-y-servicio/class-08-copilotos-de-ventas.md) |
 | **revisión periódica** | auditoría programada de las automatizaciones activas | [17.13](../curriculum/part-17-marketing-automation-y-revenue-operations/class-13-gobernanza-de-automatizaciones.md) |
 | **revisión periódica** | evaluación programada del modelo completo y sus resultados | [21.14](../curriculum/part-21-ia-aplicada-a-marketing-ventas-y-servicio/class-14-operating-model-humano-ia.md) |
+| **riesgo cambiario** | variación del resultado por movimientos del tipo de cambio entre costo y venta | [22.12](../curriculum/part-22-go-to-market-canales-y-expansion/class-12-internacionalizacion.md) |
 | **riesgo cubierto** | contingencia específica que la garantía neutraliza y que frena la decisión | [05.08](../curriculum/part-05-producto-oferta-y-propuesta-de-valor/class-08-garantias-y-reduccion-de-riesgo.md) |
 | **riesgo de canibalización** | posibilidad de perder a clientes actuales al mover la promesa hacia otro segmento | [04.12](../curriculum/part-04-segmentacion-targeting-y-posicionamiento/class-12-reposicionamiento.md) |
 | **riesgo de concentración** | dependencia excesiva del ingreso total en una sola cuenta | [09.13](../curriculum/part-09-venta-consultiva-y-b2b-compleja/class-13-negocios-enterprise.md) |
 | **riesgo de contaminación** | posibilidad de que un problema en una línea afecte a las demás bajo la misma marca | [06.07](../curriculum/part-06-marca-branding-y-comunicacion-estrategica/class-07-arquitectura-de-marca.md) |
 | **riesgo de escala** | amplificación del daño cuando el error se replica en muchas piezas | [21.04](../curriculum/part-21-ia-aplicada-a-marketing-ventas-y-servicio/class-04-generacion-de-contenido-con-controles.md) |
+| **riesgo de la operación** | pérdida posible por impago, devolución, inventario o variación de precio y cambio; define quién es intermediario y quién es revendedor | [23.02](../curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-02-roles-y-responsabilidades.md) |
 | **riesgo de renovación** | probabilidad estimada de no continuidad, detectada con anticipación | [18.10](../curriculum/part-18-customer-experience-success-y-fidelizacion/class-10-renewal.md) |
 | **riesgo detectado** | señal de que una oportunidad no avanzará según lo previsto | [16.12](../curriculum/part-16-crm-pipeline-y-sales-operations/class-12-revision-de-pipeline.md) |
 | **riesgo percibido** | estimación subjetiva del cliente sobre la probabilidad y magnitud de un resultado adverso | [02.10](../curriculum/part-02-cliente-y-comportamiento-del-consumidor/class-10-riesgo-percibido-y-confianza.md) |
@@ -1335,6 +1365,7 @@
 | **sesgo de complacencia** | tendencia del entrevistado a responder lo que cree que el entrevistador quiere oír | [03.03](../curriculum/part-03-investigacion-de-mercados-e-inteligencia-competitiva/class-03-diseno-de-entrevistas.md) |
 | **sesgo de declaración** | diferencia entre lo que el cliente dice que pagaría y lo que efectivamente paga | [07.05](../curriculum/part-07-pricing-y-monetizacion/class-05-willingness-to-pay.md) |
 | **sesgo de entrevista** | influencia de impresiones no predictivas sobre la decisión de contratar | [23.03](../curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-03-contratacion.md) |
+| **sesgo de optimismo** | tendencia sistemática a declarar probabilidades superiores a las que luego se cumplen | [16.07](../curriculum/part-16-crm-pipeline-y-sales-operations/class-07-forecast.md) |
 | **sesgo de optimismo** | tendencia sistemática a proyectar más de lo que se cierra | [16.07](../curriculum/part-16-crm-pipeline-y-sales-operations/class-07-forecast.md) |
 | **sesgo de quienes hablan** | sobrerrepresentación de opiniones intensas en los canales abiertos | [18.13](../curriculum/part-18-customer-experience-success-y-fidelizacion/class-13-voice-of-customer-continuo.md) |
 | **sesgo de selección** | diferencia sistemática entre quienes participan y quienes no, relacionada con la variable estudiada | [03.05](../curriculum/part-03-investigacion-de-mercados-e-inteligencia-competitiva/class-05-muestreo-y-sesgos.md) |
@@ -1409,6 +1440,7 @@
 | **tasa de clic** | clics obtenidos sobre impresiones entregadas | [14.09](../curriculum/part-14-publicidad-y-performance-marketing/class-09-ctr-cpc-y-cpm.md) |
 | **tasa de descuento** | ajuste que refleja el valor temporal del dinero en la proyección | [20.04](../curriculum/part-20-analitica-comercial-y-marketing-science/class-04-ltv.md) |
 | **tasa de respuesta** | proporción de personas invitadas que completaron el instrumento | [03.04](../curriculum/part-03-investigacion-de-mercados-e-inteligencia-competitiva/class-04-diseno-de-encuestas.md) |
+| **tasa efectiva** | comisión total dividida por la venta que la generó | [23.05](../curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-05-compensacion-e-incentivos.md) |
 | **taxonomía de catálogo** | estructura de categorías y atributos que organiza los productos | [15.02](../curriculum/part-15-e-commerce-y-marketplaces/class-02-catalogo-y-merchandising-digital.md) |
 | **taxonomía de temas** | clasificación estable que permite comparar volúmenes en el tiempo | [05.12](../curriculum/part-05-producto-oferta-y-propuesta-de-valor/class-12-voice-of-customer.md) |
 | **tendencia** | dirección sostenida de una serie más allá de la variación aleatoria | [20.11](../curriculum/part-20-analitica-comercial-y-marketing-science/class-11-forecasting.md) |
@@ -1442,6 +1474,7 @@
 | **tráfico no válido** | interacciones generadas por sistemas automatizados que no corresponden a personas | [14.13](../curriculum/part-14-publicidad-y-performance-marketing/class-13-fraude-brand-safety-y-privacidad.md) |
 | **táctica de presión** | maniobra que busca ventaja alterando el estado emocional o el tiempo disponible | [10.11](../curriculum/part-10-negociacion-comercial/class-11-tacticas-dificiles.md) |
 | **técnica de compensación** | método que fuerza elección entre configuraciones para revelar preferencias | [07.07](../curriculum/part-07-pricing-y-monetizacion/class-07-van-westendorp-y-tecnicas-de-investigacion.md) |
+| **técnica de venta** | método para entender necesidades y presentar una oferta; no equivale a recomendación personalizada autorizada | [24.12](../curriculum/part-24-empresa-real-regulacion-y-capstone/class-12-cumplimiento-chile.md) |
 | **término de exclusión** | palabra que impide mostrar el anuncio en búsquedas irrelevantes | [12.05](../curriculum/part-12-marketing-digital-y-adquisicion/class-05-sem.md) |
 
 ## U
@@ -1526,6 +1559,7 @@
 | **ventaja competitiva** | sistema de actividades difícil de replicar que permite costo menor, diferenciación o enfoque sostenible | [03.10](../curriculum/part-03-investigacion-de-mercados-e-inteligencia-competitiva/class-10-analisis-de-competencia.md) |
 | **ventana de activación** | plazo dentro del cual esa acción debe ocurrir para predecir retención | [19.05](../curriculum/part-19-growth-marketing-y-growth-engineering/class-05-activation.md) |
 | **ventana de atribución** | periodo dentro del cual un contacto se considera contribuyente | [12.11](../curriculum/part-12-marketing-digital-y-adquisicion/class-11-atribucion-basica.md) |
+| **ventana de atribución** | período dentro del cual una venta se acredita al afiliado o referente | [15.11](../curriculum/part-15-e-commerce-y-marketplaces/class-11-marketplaces.md) |
 | **ventana de contacto** | periodo dentro del cual se consideran los puntos de contacto | [20.08](../curriculum/part-20-analitica-comercial-y-marketing-science/class-08-attribution-models.md) |
 | **ventana de conversión** | periodo dentro del cual se considera que la conversión ocurrió | [20.02](../curriculum/part-20-analitica-comercial-y-marketing-science/class-02-conversion-y-funnels.md) |
 | **ventana de evaluación** | periodo necesario para juzgar el efecto de un cambio | [14.12](../curriculum/part-14-publicidad-y-performance-marketing/class-12-optimizacion-de-campanas.md) |

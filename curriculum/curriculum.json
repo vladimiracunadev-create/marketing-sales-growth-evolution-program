@@ -4892,24 +4892,32 @@
             "costo financiero del plazo",
             "nivel de servicio comprometido",
             "cláusula de salida",
-            "propiedad y tratamiento de datos"
+            "propiedad y tratamiento de datos",
+            "contrato de agencia",
+            "base de comisión",
+            "exclusividad territorial",
+            "reversión de comisión",
+            "preaviso e indemnización"
           ],
           "senales": [
             "plazo de cobro promedio",
             "cumplimiento de niveles de servicio",
-            "contratos con cláusulas fuera de política"
+            "contratos con cláusulas fuera de política",
+            "comisiones con disputa por base de cálculo"
           ],
           "libros": [
             "fisher-ury",
             "malhotra-neg",
             "nagle",
-            "iso-31000"
+            "iso-31000",
+            "eisenhardt-agency"
           ],
           "anclajes": {
             "fisher-ury": "criterios-objetivos",
             "malhotra-neg": "etica",
             "nagle": "politica",
-            "iso-31000": "riesgo-residual"
+            "iso-31000": "riesgo-residual",
+            "eisenhardt-agency": "contrato-comportamiento-resultado"
           },
           "ruta": "curriculum/part-10-negociacion-comercial/class-09-terminos-y-condiciones.md"
         },
@@ -7475,24 +7483,31 @@
             "comisión efectiva",
             "pérdida de relación",
             "competencia en vitrina",
-            "dependencia del canal"
+            "dependencia del canal",
+            "comisión de marketplace",
+            "programa de afiliación",
+            "ventana de atribución",
+            "divulgación de la relación comercial"
           ],
           "senales": [
             "margen neto por producto en marketplace",
             "dependencia del canal",
-            "diferencial de precio con tienda propia"
+            "diferencial de precio con tienda propia",
+            "contribución por unidad en marketplace"
           ],
           "libros": [
             "flint",
             "chaffey",
             "porter",
-            "nagle"
+            "nagle",
+            "williamson"
           ],
           "anclajes": {
             "flint": "valor-canal",
             "chaffey": "modelo-canal",
             "porter": "cinco-fuerzas",
-            "nagle": "cascada"
+            "nagle": "cascada",
+            "williamson": "costos-de-transaccion"
           },
           "ruta": "curriculum/part-15-e-commerce-y-marketplaces/class-11-marketplaces.md"
         },
@@ -7838,12 +7853,17 @@
             "método de forecast",
             "sesgo de optimismo",
             "precisión del forecast",
-            "confianza del forecast"
+            "confianza del forecast",
+            "forecast ponderado",
+            "calibración",
+            "provisión de comisión",
+            "sesgo de optimismo"
           ],
           "senales": [
             "precisión del forecast",
             "sesgo sistemático",
-            "cobertura del pipeline"
+            "cobertura del pipeline",
+            "error de forecast por intermediario"
           ],
           "libros": [
             "roberge",
@@ -10844,13 +10864,15 @@
             "moore",
             "weinberg-traction",
             "porter",
-            "doj-onecoin-greenwood"
+            "doj-onecoin-greenwood",
+            "ec-agentes-86-653"
           ],
           "anclajes": {
             "moore": "producto-completo",
             "weinberg-traction": "canales",
             "porter": "excedente",
-            "doj-onecoin-greenwood": "incentivos-captacion"
+            "doj-onecoin-greenwood": "incentivos-captacion",
+            "ec-agentes-86-653": "indemnizacion-clientela"
           },
           "ruta": "curriculum/part-22-go-to-market-canales-y-expansion/class-06-partner-led-growth.md"
         },
@@ -10867,24 +10889,31 @@
             "canal directo",
             "canal indirecto",
             "regla de conflicto",
-            "visibilidad del cliente final"
+            "visibilidad del cliente final",
+            "conflicto de canal",
+            "registro de oportunidad",
+            "canalización de ventas",
+            "margen de canal"
           ],
           "senales": [
             "margen por canal",
             "conflictos registrados",
-            "visibilidad del cliente final"
+            "visibilidad del cliente final",
+            "oportunidades en disputa entre canales"
           ],
           "libros": [
             "moore",
             "porter",
             "nagle",
-            "weinberg-traction"
+            "weinberg-traction",
+            "coughlan-channels"
           ],
           "anclajes": {
             "moore": "ciclo-adopcion",
             "porter": "grupos-estrategicos",
             "nagle": "segmentacion-precio",
-            "weinberg-traction": "bullseye"
+            "weinberg-traction": "bullseye",
+            "coughlan-channels": "flujos-de-canal"
           },
           "ruta": "curriculum/part-22-go-to-market-canales-y-expansion/class-07-canales-directos-e-indirectos.md"
         },
@@ -10980,13 +11009,15 @@
             "moore",
             "porter",
             "rumelt",
-            "blank"
+            "blank",
+            "uncitral-cisg"
           ],
           "anclajes": {
             "moore": "referencias",
             "porter": "cinco-fuerzas",
             "rumelt": "foco",
-            "blank": "fuera-del-edificio"
+            "blank": "fuera-del-edificio",
+            "uncitral-cisg": "contrato-compraventa-internacional"
           },
           "ruta": "curriculum/part-22-go-to-market-canales-y-expansion/class-10-expansion-geografica.md"
         },
@@ -11037,24 +11068,31 @@
             "modo de entrada",
             "complejidad regulatoria",
             "costo de coordinación",
-            "criterio de continuidad"
+            "criterio de continuidad",
+            "costo desembarcado",
+            "Incoterm",
+            "representación de proveedor extranjero",
+            "riesgo cambiario"
           ],
           "senales": [
             "costo acumulado de la operación internacional",
             "cumplimiento de hitos",
-            "contribución de la operación"
+            "contribución de la operación",
+            "margen sobre costo desembarcado"
           ],
           "libros": [
             "porter",
             "moore",
             "rumelt",
-            "iso-31000"
+            "iso-31000",
+            "icc-incoterms"
           ],
           "anclajes": {
             "porter": "grupos-estrategicos",
             "moore": "producto-completo",
             "rumelt": "foco",
-            "iso-31000": "proceso"
+            "iso-31000": "proceso",
+            "icc-incoterms": "reparto-de-riesgos"
           },
           "ruta": "curriculum/part-22-go-to-market-canales-y-expansion/class-12-internacionalizacion.md"
         },
@@ -11197,24 +11235,32 @@
             "resultado del rol",
             "derecho de decisión",
             "interfaz de coordinación",
-            "ambigüedad de responsabilidad"
+            "ambigüedad de responsabilidad",
+            "agente comercial",
+            "comisionista",
+            "distribuidor",
+            "principal",
+            "riesgo de la operación"
           ],
           "senales": [
             "resultados con dueño único",
             "decisiones escaladas innecesariamente",
-            "conflictos de responsabilidad"
+            "conflictos de responsabilidad",
+            "ingreso neto retenido por canal de intermediación"
           ],
           "libros": [
             "grove",
             "lencioni",
             "zoltners",
-            "roberge"
+            "roberge",
+            "jensen-meckling"
           ],
           "anclajes": {
             "grove": "delegacion",
             "lencioni": "accountability",
             "zoltners": "incentivos",
-            "roberge": "formacion"
+            "roberge": "formacion",
+            "jensen-meckling": "costos-de-agencia"
           },
           "ruta": "curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-02-roles-y-responsabilidades.md"
         },
@@ -11300,24 +11346,31 @@
             "efecto no deseado",
             "contrapeso",
             "comprensibilidad",
-            "base elegible"
+            "base elegible",
+            "comisión escalonada",
+            "tasa efectiva",
+            "reversión",
+            "incentivo perverso"
           ],
           "senales": [
             "descuento ponderado",
             "retención por vendedor",
-            "comprensión del esquema"
+            "comprensión del esquema",
+            "tasa efectiva de comisión por intermediario"
           ],
           "libros": [
             "zoltners",
             "grove",
             "roberge",
-            "doj-onecoin-greenwood"
+            "doj-onecoin-greenwood",
+            "cfpb-wells-2016"
           ],
           "anclajes": {
             "zoltners": "incentivos",
             "grove": "output-gerencial",
             "roberge": "metricas-coaching",
-            "doj-onecoin-greenwood": "incentivos-captacion"
+            "doj-onecoin-greenwood": "incentivos-captacion",
+            "cfpb-wells-2016": "incentivos-y-cuentas-no-autorizadas"
           },
           "ruta": "curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-05-compensacion-e-incentivos.md"
         },
@@ -11549,13 +11602,15 @@
             "lencioni",
             "collins",
             "cialdini",
-            "oneil"
+            "oneil",
+            "oecd-fcp"
           ],
           "anclajes": {
             "lencioni": "confianza",
             "collins": "disciplina",
             "cialdini": "escasez",
-            "oneil": "armas"
+            "oneil": "armas",
+            "oecd-fcp": "principios-proteccion-consumidor-financiero"
           },
           "ruta": "curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-12-etica-y-cultura.md"
         },
@@ -12055,14 +12110,19 @@
             "publicidad engañosa",
             "falsa autoridad",
             "información clínica",
-            "estado de la fuente"
+            "estado de la fuente",
+            "comunicación clara de costos",
+            "técnica de venta",
+            "asesoría autorizada",
+            "conflicto de interés"
           ],
           "senales": [
             "obligaciones identificadas y cubiertas",
             "verificaciones en fuente primaria",
             "brechas con responsable",
             "claim rejection rate",
-            "regulatory incident rate"
+            "regulatory incident rate",
+            "ventas financieras con constancia de información de costos"
           ],
           "libros": [
             "iso-31000",

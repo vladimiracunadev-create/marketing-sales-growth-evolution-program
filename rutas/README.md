@@ -1,6 +1,6 @@
 # 🧭 Rutas profesionales por rol
 
-El programa tiene **336 clases**; no todas son para todos a la vez. Estas 17 rutas ordenan el recorrido según el puesto al que apuntas: qué partes hacer, en qué orden, con qué laboratorios practicar y qué artefactos llevar a una postulación.
+El programa tiene **336 clases**; no todas son para todos a la vez. Estas 22 rutas ordenan el recorrido según el puesto al que apuntas: qué partes hacer, en qué orden, con qué laboratorios practicar y qué artefactos llevar a una postulación.
 
 > Cada ruta asume que empiezas por la [parte 01](../curriculum/part-01-marketing-y-ventas-fundamentos-del-sistema-comercial/README.md): el mapa del sistema comercial es el cimiento común de todos los roles.
 
@@ -25,6 +25,11 @@ El programa tiene **336 clases**; no todas son para todos a la vez. Estas 17 rut
 | Dirigir un equipo comercial | [🏅 VP de ventas](vp-sales.md) |
 | Dirigir el motor de ingresos completo | [👑 CRO](cro.md) |
 | Vender lo que estás construyendo | [🚩 Founder](founder.md) |
+| Vender por cuenta de otros y vivir de comisiones | [🪪 Agente comercial independiente](agente-comercial-independiente.md) |
+| Comprar, almacenar y revender con margen | [📦 Distribuidor y mayorista](distribuidor-y-mayorista.md) |
+| Representar o abrir mercados entre países | [🌎 Comercio internacional](comercio-internacional.md) |
+| Comunicar con claridad productos financieros y bancarios | [🏦 Productos financieros y bancarios](productos-financieros-y-bancarios.md) |
+| Construir canales y socios que vendan contigo | [🔗 Alianzas y partnerships](alianzas-y-partnerships.md) |
 
 ## Analítica
 
@@ -178,6 +183,48 @@ Quien tiene que vender antes de poder contratar a alguien que venda. No necesita
 
 📚 Partes: 01, 02, 03, 05, 07, 08, 11, 12, 24 · 🧪 Labs: 05, 07, 24 · 📖 **[Guía completa del rol →](founder.md)**
 
+## Intermediación y canales
+
+### 🪪 [Agente comercial independiente, representante y comisionista](agente-comercial-independiente.md)
+
+Quien vende por cuenta de otros sin ser su empleado: agente comercial, representante, comisionista, intermediario, agente de ventas independiente o consultor comercial. Su ingreso depende de comisiones, y su activo real es una cartera de clientes y la confianza de los proveedores que representa.
+
+**Nivel:** Intermedio; se llega desde ejecutivo comercial con cartera propia o desde otra industria con red de contactos · **Foco:** Contrato de representación, cartera, comisión, rentabilidad de cada representación y cumplimiento
+
+📚 Partes: 01, 08, 09, 10, 11, 16, 23, 24 · 🧪 Labs: 08, 10, 16 · 📖 **[Guía completa del rol →](agente-comercial-independiente.md)**
+
+### 📦 [Distribuidor, mayorista y agente de compras](distribuidor-y-mayorista.md)
+
+Quien compra, almacena y revende, o consigue productos por cuenta de un comprador: distribuidor, mayorista, corredor de productos, agente de compras y representante de fabricantes. Gana por margen y por rotación, y su riesgo es el inventario, el crédito y la dependencia de un fabricante.
+
+**Nivel:** Intermedio; se llega desde ventas, compras o logística con conocimiento de una categoría · **Foco:** Selección de proveedores, margen y rotación, condiciones comerciales, canal y cumplimiento
+
+📚 Partes: 01, 03, 07, 10, 15, 22, 16 · 🧪 Labs: 22, 10, 15 · 📖 **[Guía completa del rol →](distribuidor-y-mayorista.md)**
+
+### 🌎 [Agente de comercio internacional y representante de proveedores extranjeros](comercio-internacional.md)
+
+Quien acerca compradores y vendedores de países distintos o representa en su mercado a un proveedor extranjero. Su ventaja es el conocimiento del mercado local, el idioma y la capacidad de ordenar riesgos de contrato, pago, transporte y cumplimiento que el proveedor no ve desde lejos.
+
+**Nivel:** Intermedio a avanzado; se llega desde comercio, logística o ventas con experiencia internacional · **Foco:** Prospección internacional, contrato de representación, riesgos de entrega y pago, y cumplimiento transfronterizo
+
+📚 Partes: 01, 03, 07, 10, 11, 22, 24 · 🧪 Labs: 22, 10, 11 · 📖 **[Guía completa del rol →](comercio-internacional.md)**
+
+### 🏦 [Ejecutivo de productos bancarios, comercializador de seguros y distribución de productos financieros](productos-financieros-y-bancarios.md)
+
+Quien comercializa cuentas, créditos, tarjetas, seguros, servicios de pago o soluciones de inversión dentro de un marco regulado. Aquí la venta compite con el deber de informar con claridad: costos, riesgos, restricciones y condiciones, sin confundir venta con asesoría autorizada.
+
+**Nivel:** Entrada a intermedio; la actividad suele exigir autorización, registro o formación específica del regulador · **Foco:** Comunicación clara de costos y riesgos, venta consultiva dentro de límites, incentivos sanos y cumplimiento
+
+📚 Partes: 01, 02, 08, 09, 18, 23, 24 · 🧪 Labs: 09, 18, 24 · 📖 **[Guía completa del rol →](productos-financieros-y-bancarios.md)**
+
+### 🔗 [Especialista en alianzas, partnerships y canales de fabricantes](alianzas-y-partnerships.md)
+
+Quien construye y gestiona la relación con socios que venden, integran o recomiendan la oferta de la empresa: revendedores, integradores, afiliados, marketplaces y canales de fabricantes. Su producto es un canal que genera ingresos incrementales sin canibalizar la venta directa.
+
+**Nivel:** Intermedio a avanzado; se llega desde ventas, desarrollo de negocios o producto · **Foco:** Diseño de programas de socios, economía del canal, conflicto de canal, incentivos y medición
+
+📚 Partes: 01, 05, 09, 16, 18, 22, 23 · 🧪 Labs: 22, 16, 18 · 📖 **[Guía completa del rol →](alianzas-y-partnerships.md)**
+
 ## Cobertura del programa por rol
 
 | Rol | Familia | Partes principales | Artefacto faro |
@@ -199,6 +246,11 @@ Quien tiene que vender antes de poder contratar a alguien que venda. No necesita
 | 🏅 [VP de ventas / Gerente comercial](vp-sales.md) | Dirección | 08, 09, 16, 23 | Diseño de sales operations con forecast y gobierno |
 | 👑 [CRO — dirección de ingresos](cro.md) | Dirección | 01, 16, 17, 18 | Operating system del CRO con estructura, ritmo y gobierno |
 | 🚩 [Founder / dueño de negocio](founder.md) | Dirección | 01, 02, 03, 05 | Expediente de cliente con evidencia de compromiso costoso |
+| 🪪 [Agente comercial independiente, representante y comisionista](agente-comercial-independiente.md) | Intermediación y canales | 01, 08, 09, 10 | Análisis de rentabilidad de una representación (laboratorio 03 de la especialización de intermediación) con comisión, gastos y horas |
+| 📦 [Distribuidor, mayorista y agente de compras](distribuidor-y-mayorista.md) | Intermediación y canales | 01, 03, 07, 10 | Selección comparada de proveedores (laboratorio 05 de la especialización de intermediación) con matriz ponderada y análisis de riesgo |
+| 🌎 [Agente de comercio internacional y representante de proveedores extranjeros](comercio-internacional.md) | Intermediación y canales | 01, 03, 07, 10 | Proyecto de representación comercial internacional (laboratorio 08 de la especialización de intermediación) con selección de mercado y plan de entrada |
+| 🏦 [Ejecutivo de productos bancarios, comercializador de seguros y distribución de productos financieros](productos-financieros-y-bancarios.md) | Intermediación y canales | 01, 02, 08, 09 | Plan de ventas de productos bancarios (laboratorio 06 de la especialización de intermediación) con costos, riesgos y condiciones comunicados |
+| 🔗 [Especialista en alianzas, partnerships y canales de fabricantes](alianzas-y-partnerships.md) | Intermediación y canales | 01, 05, 09, 16 | Evaluación de canales con economía por socio (laboratorio 03 de la especialización de intermediación) y decisión de continuar o dar de baja |
 
 ## Variantes profesionales cubiertas sin duplicar rutas
 
@@ -212,11 +264,15 @@ Estas variantes combinan una ruta existente con clases de especialización. Se c
 | **Key Account Manager / venta consultiva** | [Ejecutivo comercial / Account Executive](ejecutivo-comercial.md) | 09.07–14, 16.07 y 18.10–11 | mapa de cuenta, plan mutuo y renovación rentable |
 | **Especialista CRM** | [RevOps / Sales Operations](revops.md) | 16.01–14 y 17.08–14 | modelo de datos, gobierno y observabilidad |
 | **Consultor de negocios** | [Founder / dueño de negocio](founder.md) | 03.10, 05.11, 07.14 y 23.14 | diagnóstico, business case y sistema de gestión |
+| **Account Executive, Key Account Manager y Business Development Manager (intermediación y cuentas clave)** | [Ejecutivo comercial / Account Executive](ejecutivo-comercial.md) | 09.09–14, 22.06–08 y especialización de intermediación (clases 01, 02, 08 y 12) | mapa de cuentas, plan comercial por cuenta y propuesta con alcance y exclusiones |
+| **Consultor comercial independiente** | [Agente comercial independiente, representante y comisionista](agente-comercial-independiente.md) | 08.08, 10.03 y especialización de intermediación (clases 03, 06, 07 y 08) | propuesta de servicio, contrato anotado y análisis de rentabilidad |
 | **Reputación, relaciones públicas y comunicación corporativa** | [Brand manager](brand-manager.md) | 06.10, 06.11, 23.13 y especialización de reputación (clases 01–10) | plan de gestión reputacional y protocolo de crisis aprobado |
 | **Community y social listening manager** | [Content manager / Copywriter comercial](content-manager.md) | 03.11, 12.07–08 y especialización de reputación (clases 05, 09 y 10) | sistema de escucha con umbrales y bitácora de verificación |
 | **Vocería y marca personal ejecutiva** | [Founder / dueño de negocio](founder.md) | 06.11 y especialización de reputación (clases 02, 06 y 08) | manual de marca personal y guía de vocería ensayada |
 
 La especialización transversal [Reputación, relaciones públicas y comunicación de crisis](../curriculum/specializations/reputacion-relaciones-publicas-y-crisis/README.md) trae ocho rutas por rol y cinco niveles de dominio propios, con sus plantillas en [templates/reputation](../templates/reputation/plan-gestion-reputacional.md).
+
+La especialización transversal [Intermediación comercial, representación y venta especializada](../curriculum/specializations/intermediacion-comercial-y-venta-especializada/README.md) (12 clases y 10 laboratorios) sostiene las cinco rutas de la familia *Intermediación y canales* y las variantes anteriores.
 
 ## Cómo usar una ruta
 

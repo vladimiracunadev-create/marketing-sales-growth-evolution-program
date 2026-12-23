@@ -253,6 +253,26 @@ LIBROS = {
     "mitchell-agle-wood": ("Ronald K. Mitchell, Bradley R. Agle y Donna J. Wood", "Toward a Theory of Stakeholder Identification and Salience (Academy of Management Review)", "1997",
                            "prominencia de cada parte interesada según poder, legitimidad y urgencia", "estrategia"),
 
+    # --- Intermediación comercial, representación y venta especializada -------
+    "jensen-meckling": ("Michael C. Jensen y William H. Meckling", "Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure (Journal of Financial Economics)", "1976",
+                        "relación de agencia y costos de vigilancia, garantía y pérdida residual al delegar la venta", "direccion"),
+    "eisenhardt-agency": ("Kathleen M. Eisenhardt", "Agency Theory: An Assessment and Review (Academy of Management Review)", "1989",
+                          "elección entre contratos por comportamiento y por resultado según información, riesgo e incertidumbre", "direccion"),
+    "williamson": ("Oliver E. Williamson", "The Economic Institutions of Capitalism", "1985",
+                   "costos de transacción para decidir entre mercado, contrato relacional e integración", "estrategia"),
+    "coughlan-channels": ("Anne T. Coughlan, Erin Anderson, Louis W. Stern y Adel I. El-Ansary", "Marketing Channels", "2001, 6.ª ed.",
+                          "diseño de canales por flujos de servicio, reparto de funciones, poder y conflicto", "marketing"),
+    "ec-agentes-86-653": ("Consejo de las Comunidades Europeas", "Directiva 86/653/CEE relativa a los agentes comerciales independientes", "1986",
+                          "marco comparado de la relación entre agente y mandante, incluida la indemnización por clientela", "etica"),
+    "icc-incoterms": ("Cámara de Comercio Internacional (ICC)", "Incoterms 2020: reglas para el uso de términos comerciales internacionales", "2020",
+                      "reparto de tareas, costos y riesgos de la entrega entre vendedor y comprador", "etica"),
+    "uncitral-cisg": ("Naciones Unidas (CNUDMI/UNCITRAL)", "Convención de las Naciones Unidas sobre los Contratos de Compraventa Internacional de Mercaderías (Viena, 1980)", "1980",
+                      "régimen uniforme de la compraventa internacional de mercaderías", "etica"),
+    "oecd-fcp": ("G20 y OCDE", "G20/OECD High-Level Principles on Financial Consumer Protection", "2022",
+                 "estándar internacional de trato justo, transparencia, conflictos de interés e intermediarios financieros", "etica"),
+    "cfpb-wells-2016": ("Consumer Financial Protection Bureau (CFPB)", "Wells Fargo Bank, N.A. (acción de cumplimiento 2016-CFPB-0015)", "2016",
+                        "caso documental de metas de venta, incentivos y cuentas posiblemente no autorizadas", "etica"),
+
     # --- Pedagogía (estándar transversal del programa) ------------------------
     "ambrose": ("Susan A. Ambrose et al.", "How Learning Works", "2010",
                 "principios de aprendizaje: conocimiento previo, práctica y retroalimentación", "pedagogia"),

@@ -135,7 +135,7 @@ jobs:
           echo "clases=$clases labs=$labs rutas=$rutas"
           test "$clases" -eq 336 || { echo "::error::Se esperaban 336 clases y hay $clases"; exit 1; }
           test "$labs" -eq 48   || { echo "::error::Se esperaban 48 laboratorios y hay $labs"; exit 1; }
-          test "$rutas" -eq 17  || { echo "::error::Se esperaban 17 rutas y hay $rutas"; exit 1; }
+          test "$rutas" -eq 22  || { echo "::error::Se esperaban 22 rutas y hay $rutas"; exit 1; }
           grep -q "336" README.md || { echo "::error::El README no declara las 336 clases"; exit 1; }
           grep -q "$rutas" README.md || { echo "::error::El README no declara las rutas"; exit 1; }
 

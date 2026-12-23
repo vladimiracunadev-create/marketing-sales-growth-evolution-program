@@ -14,7 +14,7 @@
 [![Version](https://img.shields.io/badge/versión-1.6.0-e67e22?style=for-the-badge)](CHANGELOG.md)
 [![Clases](https://img.shields.io/badge/clases-336%20·%2024%20partes-7c5cff?style=for-the-badge)](curriculum/README.md)
 [![Contenido](https://img.shields.io/badge/contenido-1,82M%20palabras-007c83?style=for-the-badge)](MANIFEST.md)
-[![Rutas](https://img.shields.io/badge/rutas%20por%20rol-17-0b5c8a?style=for-the-badge)](rutas/README.md)
+[![Rutas](https://img.shields.io/badge/rutas%20por%20rol-22-0b5c8a?style=for-the-badge)](rutas/README.md)
 [![Licencias](https://img.shields.io/badge/licencias-MIT%20%2B%20CC%20BY--NC--SA%204.0-3fb950?style=for-the-badge)](#-licencias)
 
 [🌐 Portal](https://vladimiracunadev-create.github.io/marketing-sales-growth-evolution-program/) ·
@@ -74,6 +74,24 @@ relaciones públicas de publicidad.
 
 ---
 
+## 🤝 Especialización: intermediación comercial, representación, distribución y venta especializada
+
+Segunda ruta transversal; **no altera las 24 partes ni las 336 clases**. Forma a quien representa empresas,
+comercializa por comisión, intermedia negocios o distribuye: doce clases de más de 5.000 palabras, diez
+laboratorios (con simuladores reproducibles en Python), ocho casos de decisión —dos reales y verificados—,
+cinco roles nuevos (22 rutas por rol) y ocho ampliaciones (ejes V–AC) en clases existentes. Distingue
+representar, promover, recomendar, negociar, intermediar de forma regulada y ejecutar el contrato; enseña
+modelos de remuneración con ejercicios y a comunicar productos financieros sin confundir técnica de venta con
+asesoría autorizada. La teoría financiera, jurídica y empresarial se remite a los programas hermanos.
+
+- [🤝 Especialización completa y rutas por profesión](curriculum/specializations/intermediacion-comercial-y-venta-especializada/README.md)
+- [📋 Auditoría EXISTENTE / PARCIAL / FALTANTE](docs/AUDITORIA-AMPLIACION-INTERMEDIACION.md)
+- [🧩 Matriz de competencias profesionales](docs/MATRIZ-COMPETENCIAS-INTERMEDIACION.md)
+- [🔗 Integración con los programas hermanos](docs/INTEGRACION-PROGRAMAS-HERMANOS.md)
+- [🧰 Plantillas de intermediación](templates/intermediation/agente-comercial-plan.md) y [simuladores](simulations/intermediacion/)
+
+---
+
 > [!WARNING]
 > **Cumplimiento y datos personales.** Los ejercicios usan **datos sintéticos** y no requieren clientes ni
 > presupuesto real. Antes de aplicar cualquier contenido a una operación real, verifica la norma vigente en
@@ -111,7 +129,7 @@ supera las 4.800 palabras, está **redactado clase a clase** —no generado por 
 | 📖 Bibliografía | 103 obras · 402 ideas catalogadas · **1.345 anclajes** clase a clase, auditados |
 | 🧪 Práctica | 48 laboratorios con rúbrica de 100 puntos y escenario adverso obligatorio |
 | 🏆 Evaluación | 24 evaluaciones de cuatro bloques ponderados + 12 proyectos + Capstone eliminatorio |
-| 🧭 Rutas por rol | 17 guías de carrera con día a día, artefactos, progresión y rangos |
+| 🧭 Rutas por rol | 22 guías de carrera con día a día, artefactos, progresión y rangos |
 | 🖥️ Portal | 641 páginas HTML autocontenidas, buscador, modo oscuro y hoja de impresión |
 | 🇨🇱 Regulación | Consumo, comercio electrónico, datos personales, marcas, tributación y libre competencia |
 | 🔧 Calidad | 96 pruebas, 4 validadores, registro de fuentes con localizador comprobable, CI multi-OS/Python, CodeQL y verificación de reproducibilidad |
@@ -239,7 +257,7 @@ El portal se genera desde el mismo Markdown del repositorio, así que no puede d
 
 ## 🧭 Rutas por rol
 
-**17 guías de carrera completas.** Cada una explica qué es el puesto, cómo es un día real, qué hay que
+**22 guías de carrera completas.** Cada una explica qué es el puesto, cómo es un día real, qué hay que
 saber, qué partes del programa lo preparan, qué artefactos lo acreditan, cómo progresa y qué mitos lo
 rodean.
 
@@ -262,6 +280,11 @@ rodean.
 | 🏅 **[VP de ventas](rutas/vp-sales.md)** | 08, 09, 16, 23 | Cuotas, territorios y forecast |
 | 👑 **[CRO](rutas/cro.md)** | 16, 17, 18, 23, 24 | Operating system del CRO |
 | 🚩 **[Founder](rutas/founder.md)** | 01–08, 11, 12, 24 | Capstone sobre empresa propia |
+| 🪪 **[Agente comercial independiente](rutas/agente-comercial-independiente.md)** | 01, 08, 09, 10, 11 | Rentabilidad de una representación y sistema de comisiones |
+| 📦 **[Distribuidor y mayorista](rutas/distribuidor-y-mayorista.md)** | 01, 03, 07, 10, 22 | Selección comparada de proveedores y margen por canal |
+| 🌎 **[Comercio internacional](rutas/comercio-internacional.md)** | 01, 03, 07, 10, 22 | Proyecto de representación comercial internacional |
+| 🏦 **[Productos financieros y bancarios](rutas/productos-financieros-y-bancarios.md)** | 01, 02, 08, 09, 18 | Plan de ventas con comunicación clara y rechazo responsable |
+| 🔗 **[Alianzas y partnerships](rutas/alianzas-y-partnerships.md)** | 01, 05, 09, 16, 22 | Evaluación de canales con economía por socio |
 
 ➡️ **[Ver todas las rutas con su guía completa](rutas/README.md)**
 
@@ -313,7 +336,7 @@ python -m http.server 8000 --directory site
 ```bash
 python tools/build_curriculum.py       # 336 clases + índices + curriculum.json
 python tools/build_practica.py         # 48 labs, 24 evaluaciones, 24 casos, 12 proyectos
-python tools/build_rutas.py            # 17 rutas profesionales
+python tools/build_rutas.py            # 22 rutas profesionales
 python tools/build_docs.py             # glosario, métricas, bibliografía, syllabus, manifiesto
 python tools/build_bibliography_json.py # registro de fuentes con ISBN-13, DOI y URL
 python tools/build_fuentes.py          # docs/FUENTES.md, la página de fuentes
@@ -365,7 +388,7 @@ taller intensivo de dos días y programa completo de doce meses.
 
 ## 📚 Fuentes
 
-La redacción del material es original y se apoya en **110 obras** de referencia y en las normas chilenas vigentes. Están todas listadas, con su enlace, en **[`docs/FUENTES.md`](docs/FUENTES.md)**: qué obras sostienen cada parte, los libros agrupados por área y las fuentes primarias.
+La redacción del material es original y se apoya en **119 obras** de referencia y en las normas chilenas vigentes. Están todas listadas, con su enlace, en **[`docs/FUENTES.md`](docs/FUENTES.md)**: qué obras sostienen cada parte, los libros agrupados por área y las fuentes primarias.
 
 Cada clase cierra indicando **qué idea concreta** de cada obra sostiene lo que acabas de leer y **en qué capítulo buscarla**. El identificador de cada obra —ISBN-13, DOI o dirección de la fuente— está en [`sources/bibliography.json`](sources/bibliography.json).
 
@@ -386,6 +409,11 @@ Texto completo y gratuito. **La norma vigente manda sobre el material pedagógic
 | **Decreto 594/1999** | condiciones sanitarias y ambientales y control de riesgos laborales | <https://www.bcn.cl/leychile/navegar?idNorma=167766> |
 | **Ley 19.733** | libertad de información, derecho de aclaración y rectificación y responsabilidad por abusos | <https://www.bcn.cl/leychile/navegar?idNorma=186049> |
 | **Ley 20.393** | modelo de prevención de delitos y responsabilidad penal de la persona jurídica | <https://www.bcn.cl/leychile/navegar?idNorma=1008668> |
+| **Código de Comercio** | mandato comercial, comisión mercantil y actos de comercio | <https://www.bcn.cl/leychile/navegar?idNorma=1974> |
+| **DFL 251/1931** | régimen de las compañías de seguros y de los corredores de seguros | <https://www.bcn.cl/leychile/navegar?idNorma=5201> |
+| **Ley 21.521** | servicios financieros tecnológicos, open finance y sistemas alternativos de transacción | <https://www.bcn.cl/leychile/navegar?idNorma=1187323> |
+| **Ley 18.045** | oferta de valores, intermediarios de valores y deberes de información al mercado | <https://www.bcn.cl/leychile/navegar?idNorma=29472> |
+| **Ley 20.009** | limitación de responsabilidad del titular ante fraudes con tarjetas y transacciones electrónicas | <https://www.bcn.cl/leychile/navegar?idNorma=236736> |
 
 El programa **no distribuye** ninguna de las obras citadas: las cita, las contrasta y enseña a usarlas de forma selectiva. El acceso se obtiene por biblioteca, editorial, librería o suscripción legítima.
 

@@ -1,0 +1,7 @@
+oportunidad_id,cliente,representado,etapa,monto,fecha_cierre_estimada,comision_esperada_pct,ultimo_contacto,proximo_paso
+O1,C1,RP1,propuesta,2000000,2024-07-15,0.08,2024-06-10,Enviar propuesta ajustada
+O2,C2,RP1,negociacion,5000000,2024-07-30,0.08,2024-06-12,Reunion de condiciones finales
+O3,C3,RP2,calificada,1000000,2024-08-20,0.05,2024-06-05,Confirmar presupuesto y decisor
+O4,C1,RP2,ganada,800000,2024-06-01,0.05,2024-06-01,Coordinar posventa
+O5,C2,RP2,perdida,1500000,2024-05-20,0.05,2024-05-20,Registrar motivo de perdida
+O6,C3,RP1,propuesta,2500000,2024-08-05,0.08,2024-06-14,Resolver objecion de precio

@@ -22,16 +22,16 @@ La clase trata el tema como un problema de evidencia y de consecuencia, no como 
 
 > **Pregunta rectora de la parte:** ¿Qué debe existir para que el resultado no dependa de que yo esté en cada reunión?
 
-Los conceptos que estructuran la sesión son **estructura de compensación**, **efecto no deseado**, **contrapeso**, **comprensibilidad** y **base elegible**. No se estudian como lista de vocabulario: cada uno debe producir una predicción distinta sobre lo que ocurriría en la operación.
+Los conceptos que estructuran la sesión son **estructura de compensación**, **efecto no deseado**, **contrapeso**, **comprensibilidad**, **base elegible**, **comisión escalonada**, **tasa efectiva**, **reversión** y **incentivo perverso**. No se estudian como lista de vocabulario: cada uno debe producir una predicción distinta sobre lo que ocurriría en la operación.
 
 ## 📚 Resultados de aprendizaje
 
 Al terminar esta clase serás capaz de:
 
-1. **Distinguir** `estructura de compensación`, `efecto no deseado`, `contrapeso`, `comprensibilidad` y `base elegible` por sus observables y no por su definición memorizada.
+1. **Distinguir** `estructura de compensación`, `efecto no deseado`, `contrapeso`, `comprensibilidad`, `base elegible`, `comisión escalonada`, `tasa efectiva`, `reversión` y `incentivo perverso` por sus observables y no por su definición memorizada.
 2. **Explicar** por qué esas distinciones cambian una decisión concreta dentro de **Dirección comercial: CMO, VP Sales y CRO**.
 3. **Aplicar** la secuencia **declarar qué comportamiento se quiere producir → diseñar el esquema y simular sus efectos → identificar los efectos no deseados posibles → incorporar contrapesos sobre margen, retención, reclamos y transparencia → verificar que base, fórmula, ventana, fuente y suspensión sean comprensibles** conservando supuestos, alternativas descartadas y trazabilidad.
-4. **Operacionalizar** **descuento ponderado**, **retención por vendedor** y **comprensión del esquema** indicando numerador, denominador, ventana, fuente y uso permitido.
+4. **Operacionalizar** **descuento ponderado**, **retención por vendedor**, **comprensión del esquema** y **tasa efectiva de comisión por intermediario** indicando numerador, denominador, ventana, fuente y uso permitido.
 5. **Resolver** el caso con al menos dos opciones defendibles y un criterio explícito de detención.
 6. **Contrastar** dos obras de la lectura comparada y señalar dónde entregan recomendaciones distintas.
 
@@ -55,6 +55,10 @@ Al terminar esta clase serás capaz de:
 | **contrapeso** | componente que penaliza el resultado obtenido a costa de otro objetivo | Explica qué decisión cambiaría si el concepto estuviera ausente. |
 | **comprensibilidad** | capacidad del vendedor de calcular su propia remuneración | Construye un caso límite donde el concepto se confunde con el anterior. |
 | **base elegible** | venta comercial cobrada y válida que excluye aportes de capital, depósitos o captación financiera | Indica qué dato tendrías que ver para afirmarlo en una reunión de comité. |
+| **comisión escalonada** | esquema donde el porcentaje cambia por tramos de venta; cada tasa se aplica sólo al monto que cae en su tramo | Traduce el concepto en una pregunta que puedas hacerle a un cliente real. |
+| **tasa efectiva** | comisión total dividida por la venta que la generó | Da un hecho compatible con la definición y otro que la refute. |
+| **reversión** | ajuste que descuenta comisiones de ventas anuladas, devueltas o no cobradas | Explica qué decisión cambiaría si el concepto estuviera ausente. |
+| **incentivo perverso** | regla de pago que premia una conducta contraria al interés del cliente o de la empresa | Construye un caso límite donde el concepto se confunde con el anterior. |
 
 Una definición que no produce predicciones observables sigue siendo demasiado vaga para dirigir. Si dos personas del equipo aplican la misma definición a un caso y clasifican distinto, la definición todavía no es operacional.
 
@@ -114,7 +118,7 @@ Ficha de medición obligatoria para **descuento ponderado**: `numerador: suma de
 
 Un plan sofisticado captura mejor los objetivos y deja de motivar cuando nadie puede calcular su comisión. La prueba de comprensibilidad es directa: pedir a tres vendedores que estimen su comisión ante un escenario. Si no coinciden, el plan no está funcionando como incentivo por más correcto que sea su diseño.
 
-**Lo que aporta la fuente.** U.S. Attorney's Office, Southern District of New York — *Co-Founder of OneCoin Sentenced to 20 Years in Prison* (2023) aporta el criterio para pesar el intercambio: el análisis responsable separa la existencia de una red de incentivos de la prueba concreta sobre producto, mensajes y conducta acreditada (las secciones sobre red multinivel, comisiones, representaciones y sentencia de Greenwood). Úsalo para construir una matriz `beneficio esperado / costo / reversibilidad / afectado / señal temprana`. La evidencia **comprensión del esquema** ayuda a detectar si el intercambio está ocurriendo como se esperaba, pero no elimina la obligación de observar efectos laterales fuera del indicador principal.
+**Lo que aporta la fuente.** U.S. Attorney's Office, Southern District of New York — *Co-Founder of OneCoin Sentenced to 20 Years in Prison* (2023) aporta el criterio para pesar el intercambio: el análisis responsable separa la existencia de una red de incentivos de la prueba concreta sobre producto, mensajes y conducta acreditada (las secciones sobre red multinivel, comisiones, representaciones y sentencia de Greenwood). Úsalo para construir una matriz `beneficio esperado / costo / reversibilidad / afectado / señal temprana`. La evidencia **tasa efectiva de comisión por intermediario** ayuda a detectar si el intercambio está ocurriendo como se esperaba, pero no elimina la obligación de observar efectos laterales fuera del indicador principal.
 
 Haz un *pre-mortem*: supón que la opción recomendada fracasó a los seis meses y enumera tres mecanismos que lo expliquen. Al menos uno debe provenir de un efecto de segundo orden asociado a **comprensibilidad** y otro de un supuesto del caso que nunca fue validado.
 
@@ -134,6 +138,70 @@ Sintetizar compensación e incentivos no consiste en sumar definiciones. Empieza
 
 Esa disciplina permite que una revisión posterior distinga una mala decisión de un mal resultado. Sin ella, el equipo reescribe la historia después de conocer el desenlace y no aprende nada transferible. La prueba de dominio es poder explicar el caso contrario: cuándo esta recomendación sería incorrecta.
 
+## 🧠 Ampliación integral
+
+Esta subsección profundiza una brecha transversal sin crear una clase nueva ni repetir el desarrollo completo en otras partes. Sus referencias cruzadas indican dónde se reutiliza.
+
+### Eje Z — Compensación por comisiones escalonadas, reversión y riesgos de incentivos
+
+La clase 05 explica cómo se diseña la compensación variable; esta ampliación trabaja el caso de personas pagadas total o parcialmente por comisión, entre ellas agentes y representantes. Los esquemas más comunes son porcentaje fijo, escalonado por tramos, margen de intermediación, honorarios, retainers y success fees. Cada uno produce conductas distintas: la comisión fija estimula volumen, el escalonamiento estimula superar un umbral, y el pago por éxito puede inducir a cerrar a cualquier costo.
+
+La reversión es la parte menos visible y más disputada. Si la comisión se paga al firmar y la venta se devuelve, el sistema debe prever descuento del siguiente pago, ventana de reversión y tratamiento de ventas en renovación. Sin esas reglas, el agente cobra por ventas que no se sostienen y el principal absorbe la pérdida; con reglas poco claras, el agente desconfía y dedica esfuerzo a litigar su liquidación.
+
+El riesgo central es el incentivo que daña al cliente. Pagar más por vender un producto financiero con mayor costo, premiar ventas en los últimos días del mes o fijar cuotas inalcanzables crea presión indebida y conducta engañosa. La especialización de intermediación desarrolla un sistema de comisiones reproducible y el caso de rechazo responsable de una venta; la ética y la regulación de la venta se tratan en la clase 12 y en integral-legal-studies-program.
+
+#### Marco de decisión
+
+| Dimensión | Definición aplicada | Decisión o prueba |
+|---|---|---|
+| **Esquema de pago** | porcentaje, tramos, margen, honorario o éxito | elegir según conducta deseada y riesgo asumido |
+| **Tasa efectiva** | comisión total sobre venta total | calcular y comparar entre esquemas |
+| **Reversión** | ajuste por devolución o impago | fijar ventana y método de compensación |
+| **Incentivos riesgosos** | premios que empujan a vender sin ajuste al cliente | someter a prueba de interés del cliente |
+| **Evidencia de pago** | liquidación reproducible con fórmula y datos | entregar al agente con el detalle de cálculo |
+
+#### Actividad aplicada y solución razonada
+
+**Consigna.** Ruta Andina paga a un agente: 6 % sobre los primeros CLP 10.000.000 de venta neta mensual, 9 % entre 10.000.000 y 20.000.000 y 12 % sobre lo que supere 20.000.000. El agente vendió CLP 26.000.000 y después se anularon ventas por CLP 2.000.000. Calcula la comisión inicial, la tasa efectiva y la comisión corregida.
+
+**Secuencia.** aplicar cada tasa a su tramo → sumar y calcular la tasa efectiva → recalcular con la venta neta → revisar si el esquema genera incentivos riesgosos.
+
+**Solución orientadora.** Comisión inicial: 6 % × 10.000.000 = 600.000; 9 % × 10.000.000 = 900.000; 12 % × 6.000.000 = 720.000; total CLP 2.220.000, tasa efectiva 8,5 %. Con venta neta de 24.000.000 la comisión es 600.000 + 900.000 + 12 % × 4.000.000 = 480.000, total CLP 1.980.000 (8,25 %). La reversión es de CLP 240.000, que se descuenta del siguiente pago. El tramo de 12 % puede empujar a cerrar ventas dudosas hacia fin de mes, por lo que conviene exigir calidad (por ejemplo, retención a noventa días) y no sólo volumen.
+
+**Evidencia de aprendizaje.** liquidación con cálculo por tramo, reversión documentada y análisis de incentivos.
+
+**Rúbrica.** 30 % cálculo; 25 % reversión; 25 % análisis de incentivos; 20 % comunicación clara de la liquidación.
+
+#### Fichas de medición
+
+**tasa efectiva de comisión por intermediario**
+
+| Numerador | Denominador | Ventana | Fuente | Responsable |
+|---|---|---|---|---|
+| comisiones pagadas netas de reversión | venta neta atribuida | mensual y por trimestre | liquidaciones y ERP | Dirección comercial y Finanzas |
+
+- **Lectura permitida:** compara el costo real de cada esquema de pago.
+- **Limitación:** no mide la calidad de la venta ni el valor de la relación con el cliente.
+
+#### IA como apoyo, con control humano
+
+- **Objetivo:** recalcular liquidaciones y detectar casos atípicos de comisión.
+- **Datos necesarios:** tabla anonimizada de ventas, tramos y reversiones.
+- **Prompt reproducible:** `Recalcula las comisiones con estas reglas por tramo y marca las liquidaciones que difieren de la planilla. No expliques causas que no estén en los datos.`
+- **Resultado esperado:** recálculo y lista de diferencias.
+- **Validación humana:** Finanzas contrasta las diferencias con los documentos originales.
+- **Riesgos:** errores de redondeo, reglas mal interpretadas y datos personales de vendedores.
+- **Límites:** La salida es una hipótesis de trabajo; no constituye investigación, predicción ni decisión validada por sí sola.
+- **Alternativa sin IA:** hoja de cálculo auditada y doble revisión.
+
+#### Transferencia y continuidad
+
+**Contextos de transferencia:** agente por comisión escalonada; ejecutivo de productos financieros; afiliado con comisión de renovación; distribuidor con bono por objetivo.
+
+**Conocimientos previos y referencias cruzadas:** [23.01 · Diseño de la organización comercial](../part-23-direccion-comercial-cmo-vp-sales-y-cro/class-01-diseno-de-la-organizacion-comercial.md) · [23.12 · Ética y cultura comercial](../part-23-direccion-comercial-cmo-vp-sales-y-cro/class-12-etica-y-cultura.md) · [22.08 · Economía de canales](../part-22-go-to-market-canales-y-expansion/class-08-channel-economics.md) · [10.09 · Términos y condiciones](../part-10-negociacion-comercial/class-09-terminos-y-condiciones.md).
+
+**Especialización que desarrolla este eje:** [Intermediación comercial, representación, distribución y venta especializada](../specializations/intermediacion-comercial-y-venta-especializada/README.md).
+
 ## 📚 Lectura comparada
 
 No se pide leer las obras completas. Para cada una se indica **qué idea concreta** sostiene esta clase, **dónde buscarla** y **qué pregunta** esa idea le hace a tu propio diagnóstico. La lectura termina cuando puedes responder esa pregunta con evidencia del caso.
@@ -144,6 +212,7 @@ No se pide leer las obras completas. Para cada una se indica **qué idea concret
 | Andrew S. Grove — *High Output Management* (1983) | El output del gerente es el de su organización más el de las unidades que influye | Los capítulos sobre el trabajo del gerente | ¿Qué debería observarse en **efecto no deseado** si aquí opera «el output del gerente es el de su organización más el de las unidades que influye»? ¿Y qué observación lo desmentiría en este caso? |
 | Mark Roberge — *The Sales Acceleration Formula* (2015) | El acompañamiento dirigido por una métrica diagnóstica por vendedor | Los capítulos sobre la fórmula de gestión | ¿Qué debería observarse en **contrapeso** si aquí opera «el acompañamiento dirigido por una métrica diagnóstica por vendedor»? ¿Y qué observación lo desmentiría en este caso? |
 | U.S. Attorney's Office, Southern District of New York — *Co-Founder of OneCoin Sentenced to 20 Years in Prison* (2023) | El análisis responsable separa la existencia de una red de incentivos de la prueba concreta sobre producto, mensajes y conducta acreditada | Las secciones sobre red multinivel, comisiones, representaciones y sentencia de Greenwood | ¿Qué debería observarse en **comprensibilidad** si aquí opera «el análisis responsable separa la existencia de una red de incentivos de la prueba concreta sobre producto, mensajes y conducta acreditada»? ¿Y qué observación lo desmentiría en este caso? |
+| Consumer Financial Protection Bureau (CFPB) — *Wells Fargo Bank, N.A. (acción de cumplimiento 2016-CFPB-0015)* (2016) | Metas de venta e incentivos de compensación mal supervisados llevaron a empleados a abrir cuentas que los clientes podían no haber autorizado, con multa y restitución | La ficha de la acción de cumplimiento contra Wells Fargo y las declaraciones del director de la CFPB | ¿Qué debería observarse en **base elegible** si aquí opera «metas de venta e incentivos de compensación mal supervisados llevaron a empleados a abrir cuentas que los clientes podían no haber autorizado, con multa y restitución»? ¿Y qué observación lo desmentiría en este caso? |
 
 **Después de leer, escribe una discrepancia real.** Al menos dos de estas obras entregan recomendaciones que no coinciden cuando se aplican al mismo caso; identifica cuáles y qué condición del caso decide a favor de una. Si no encuentras la discrepancia, es señal de que leíste buscando confirmación.
 
@@ -159,9 +228,9 @@ La lectura se evalúa por **uso**, no por cantidad de páginas. La nota de lectu
 
 **Paso 3 — Identificar los efectos no deseados posibles.** El riesgo de este paso es cerrar demasiado rápido alrededor de **contrapeso**. Antes de concluir, el equipo enumera dos explicaciones alternativas del mismo patrón y revisa si **comprensión del esquema** logra distinguirlas. Si no lo logra, hace falta otra evidencia y así debe quedar registrado.
 
-**Paso 4 — Incorporar contrapesos sobre margen, retención, reclamos y transparencia.** Con **comprensibilidad** ya delimitado, la pregunta pasa a ser de consecuencia: qué cambia en la operación, en la caja y en la carga del equipo. **descuento ponderado** entrega la lectura cuantitativa; el juicio sobre el costo de oportunidad sigue siendo humano y debe quedar firmado.
+**Paso 4 — Incorporar contrapesos sobre margen, retención, reclamos y transparencia.** Con **comprensibilidad** ya delimitado, la pregunta pasa a ser de consecuencia: qué cambia en la operación, en la caja y en la carga del equipo. **tasa efectiva de comisión por intermediario** entrega la lectura cuantitativa; el juicio sobre el costo de oportunidad sigue siendo humano y debe quedar firmado.
 
-**Paso 5 — Verificar que base, fórmula, ventana, fuente y suspensión sean comprensibles.** El cierre exige compromiso: responsable, fecha, umbral de éxito y condición de detención asociados a **base elegible**. **retención por vendedor** se convierte en la señal de seguimiento y se acuerda con qué frecuencia se revisa y quién puede declarar el fracaso sin costo político.
+**Paso 5 — Verificar que base, fórmula, ventana, fuente y suspensión sean comprensibles.** El cierre exige compromiso: responsable, fecha, umbral de éxito y condición de detención asociados a **base elegible**. **descuento ponderado** se convierte en la señal de seguimiento y se acuerda con qué frecuencia se revisa y quién puede declarar el fracaso sin costo político.
 
 **Síntesis.** La recomendación termina con responsable, fecha, evidencia de éxito y señal de detención. Omitir cualquiera de esas cuatro piezas convierte el análisis en opinión difícil de auditar.
 
@@ -215,7 +284,7 @@ Cada paso indica qué hacer, con qué material y cómo saber que está terminado
 |---|---|---|
 | Usar **estructura de compensación** y **efecto no deseado** como sinónimos | Se perdió la distinción entre «combinación de fijo, variable y aceleradores del esquema» y «comportamiento perverso inducido por el diseño del incentivo» | Vuelve a los observables y exige una señal distinta para cada concepto. |
 | Empezar por «verificar que base, fórmula, ventana, fuente y suspensión sean comprensibles» | Se saltó «declarar qué comportamiento se quiere producir»: la solución llegó antes que el diagnóstico | Reconstruye la cadena completa y marca el primer supuesto no demostrado. |
-| Optimizar sólo **descuento ponderado** | La métrica local reemplazó al resultado del sistema | Contrástala con **comprensión del esquema** y explicita el costo de oportunidad. |
+| Optimizar sólo **descuento ponderado** | La métrica local reemplazó al resultado del sistema | Contrástala con **tasa efectiva de comisión por intermediario** y explicita el costo de oportunidad. |
 | Compensar sólo ingreso firmado | Error específico de esta clase | Incorpora contrapesos de margen y permanencia, y verifica que el esquema siga siendo comprensible. |
 | No fijar revisión | La decisión se vuelve permanente por inercia | Define responsable, fecha, señal de éxito y condición de detención. |
 
@@ -238,7 +307,7 @@ No encontrarás aquí las respuestas: encontrarás **qué tiene que contener** u
 | 2 | Dos observaciones concretas: una que confirmaría **contrapeso** y otra que te obligaría a abandonarlo. Una respuesta sin condición de refutación no es suficiente. |
 | 3 | El dato faltante debe ser nombrable y obtenible: qué se mide, quién lo tiene y en cuánto tiempo. «Faltan datos» no cuenta como respuesta. |
 | 4 | Debes distinguir asociación de causa y proponer al menos una explicación alternativa del mismo movimiento de **descuento ponderado**. |
-| 5 | Identifica la condición del caso que decide entre ambas obras. Basta con que sea una: la respuesta correcta no es «depende», sino «depende de esto, y aquí ocurre así». Ancla el contraste en *The Complete Guide to Sales Force Incentive Compensation* y *Co-Founder of OneCoin Sentenced to 20 Years in Prison*. |
+| 5 | Identifica la condición del caso que decide entre ambas obras. Basta con que sea una: la respuesta correcta no es «depende», sino «depende de esto, y aquí ocurre así». Ancla el contraste en *The Complete Guide to Sales Force Incentive Compensation* y *Wells Fargo Bank, N.A. (acción de cumplimiento 2016-CFPB-0015)*. |
 | 6 | Describe la decisión equivocada concreta —qué se haría de más o de menos— y quién pagaría el costo. Un límite que no produce una decisión distinta no está operando como límite. |
 
 Si tres o más respuestas no alcanzan el criterio, no sigas a la clase siguiente: repite el desarrollo con el caso en la mano. Avanzar con la definición floja es lo que produce, más adelante, decisiones que nadie puede auditar.
@@ -260,7 +329,7 @@ La regla del programa es simple: **la fuente oficial manda sobre el material ped
 Guarda en `evidence/P23-C05-compensacion-e-incentivos/`:
 
 - `decision-brief.md` — problema, evidencia, alternativas, recomendación y gobierno.
-- `ficha-metricas.md` — definición operacional de **descuento ponderado**, **retención por vendedor** y **comprensión del esquema** con fuente, ventana y lectura prohibida.
+- `ficha-metricas.md` — definición operacional de **descuento ponderado**, **retención por vendedor**, **comprensión del esquema** y **tasa efectiva de comisión por intermediario** con fuente, ventana y lectura prohibida.
 - `nota-de-lectura.md` — dos fuentes contrastadas con edición y páginas consultadas.
 - `red-team.md` — la objeción más fuerte a tu recomendación y el dato que la invalidaría.
 
@@ -289,6 +358,7 @@ Aquí conviene separar dos cosas que suelen ir juntas y no son lo mismo.
 - Andrew S. Grove — [*High Output Management*](https://openlibrary.org/isbn/9780394532349) (1983) · ISBN 9780394532349 — **aporta a esta clase:** el output del gerente es el de su organización más el de las unidades que influye. **Dónde buscarlo:** los capítulos sobre el trabajo del gerente. **Acceso:** comprar o biblioteca. Registra edición y páginas consultadas en tu nota de lectura.
 - Mark Roberge — [*The Sales Acceleration Formula*](https://openlibrary.org/isbn/9781119047018) (2015) · ISBN 9781119047018 — **aporta a esta clase:** el acompañamiento dirigido por una métrica diagnóstica por vendedor. **Dónde buscarlo:** los capítulos sobre la fórmula de gestión. **Acceso:** comprar o biblioteca. Registra edición y páginas consultadas en tu nota de lectura.
 - U.S. Attorney's Office, Southern District of New York — [*Co-Founder of OneCoin Sentenced to 20 Years in Prison*](https://www.justice.gov/usao-sdny/pr/co-founder-multibillion-dollar-cryptocurrency-scheme-onecoin-sentenced-20-years-prison) (2023) · fuente primaria — **aporta a esta clase:** el análisis responsable separa la existencia de una red de incentivos de la prueba concreta sobre producto, mensajes y conducta acreditada. **Dónde buscarlo:** las secciones sobre red multinivel, comisiones, representaciones y sentencia de Greenwood. **Acceso:** gratis. Registra edición y páginas consultadas en tu nota de lectura.
+- Consumer Financial Protection Bureau (CFPB) — [*Wells Fargo Bank, N.A. (acción de cumplimiento 2016-CFPB-0015)*](https://www.consumerfinance.gov/policy-compliance/enforcement/actions/wells-fargo-bank-2016/) (2016) · fuente primaria — **aporta a esta clase:** metas de venta e incentivos de compensación mal supervisados llevaron a empleados a abrir cuentas que los clientes podían no haber autorizado, con multa y restitución. **Dónde buscarlo:** la ficha de la acción de cumplimiento contra Wells Fargo y las declaraciones del director de la CFPB. **Acceso:** gratis. Registra edición y páginas consultadas en tu nota de lectura.
 
 **Estándar pedagógico del programa:** Susan A. Ambrose et al. — [*How Learning Works*](https://openlibrary.org/isbn/9780470484104) (2010); Peter C. Brown, Henry L. Roediger III y Mark A. McDaniel — [*Make It Stick*](https://openlibrary.org/isbn/9780674419377) (2014); Grant Wiggins y Jay McTighe — [*Understanding by Design*](https://openlibrary.org/isbn/9781416600350) (2005, 2.ª ed.); Anders Ericsson y Robert Pool — [*Peak*](https://openlibrary.org/isbn/9781473513143) (2016); William Ellet — [*The Case Study Handbook*](https://openlibrary.org/isbn/9781633696150) (2018, ed. revisada).
 

@@ -441,7 +441,7 @@ CLASES = [
             "Salir de un marketplace donde se tiene volumen puede afectar la caja de inmediato. La transición "
             "debe planificarse con construcción previa de canal propio."
         ),
-        libros=["flint", "chaffey", "porter", "nagle"],
+        libros=["flint", "chaffey", "porter", "nagle", "williamson"],
         error=("Medir el marketplace por volumen de unidades",
                "Calcula la comisión efectiva total y el margen neto antes de decidir la permanencia."),
     ),

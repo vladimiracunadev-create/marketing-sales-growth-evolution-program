@@ -22,16 +22,16 @@ Esta sesión distingue lo que se sabe, lo que se supone y lo que todavía no se 
 
 > **Pregunta rectora de la parte:** ¿El pipeline describe la realidad o solo el optimismo del equipo?
 
-Los conceptos que estructuran la sesión son **método de forecast**, **sesgo de optimismo**, **precisión del forecast** y **confianza del forecast**. No se estudian como lista de vocabulario: cada uno debe producir una predicción distinta sobre lo que ocurriría en la operación.
+Los conceptos que estructuran la sesión son **método de forecast**, **sesgo de optimismo**, **precisión del forecast**, **confianza del forecast**, **forecast ponderado**, **calibración**, **provisión de comisión** y **sesgo de optimismo**. No se estudian como lista de vocabulario: cada uno debe producir una predicción distinta sobre lo que ocurriría en la operación.
 
 ## 📚 Resultados de aprendizaje
 
 Al terminar esta clase serás capaz de:
 
-1. **Distinguir** `método de forecast`, `sesgo de optimismo`, `precisión del forecast` y `confianza del forecast` por sus observables y no por su definición memorizada.
+1. **Distinguir** `método de forecast`, `sesgo de optimismo`, `precisión del forecast`, `confianza del forecast`, `forecast ponderado`, `calibración`, `provisión de comisión` y `sesgo de optimismo` por sus observables y no por su definición memorizada.
 2. **Explicar** por qué esas distinciones cambian una decisión concreta dentro de **CRM, pipeline y sales operations**.
 3. **Aplicar** la secuencia **declarar el método y su alcance → separar compromiso, probable y mejor caso con criterios verificables → contrastar con al menos un método alternativo y con la capacidad disponible → calibrar la confianza con cobertura, vigencia, concentración y precisión histórica → corregir el método con el sesgo observado sin ocultar el intervalo resultante** conservando supuestos, alternativas descartadas y trazabilidad.
-4. **Operacionalizar** **precisión del forecast**, **sesgo sistemático** y **cobertura del pipeline** indicando numerador, denominador, ventana, fuente y uso permitido.
+4. **Operacionalizar** **precisión del forecast**, **sesgo sistemático**, **cobertura del pipeline** y **error de forecast por intermediario** indicando numerador, denominador, ventana, fuente y uso permitido.
 5. **Resolver** el caso con al menos dos opciones defendibles y un criterio explícito de detención.
 6. **Contrastar** dos obras de la lectura comparada y señalar dónde entregan recomendaciones distintas.
 
@@ -54,6 +54,10 @@ Al terminar esta clase serás capaz de:
 | **sesgo de optimismo** | tendencia sistemática a proyectar más de lo que se cierra | Construye un caso límite donde el concepto se confunde con el anterior. |
 | **precisión del forecast** | diferencia entre lo proyectado y lo efectivamente cerrado | Indica qué dato tendrías que ver para afirmarlo en una reunión de comité. |
 | **confianza del forecast** | evaluación auditable basada en evidencia, cobertura, vigencia, concentración y precisión histórica, nunca certeza | Traduce el concepto en una pregunta que puedas hacerle a un cliente real. |
+| **forecast ponderado** | suma de montos de oportunidades multiplicados por su probabilidad de cierre | Da un hecho compatible con la definición y otro que la refute. |
+| **calibración** | ajuste de las probabilidades declaradas según la tasa de cierre histórica observada | Explica qué decisión cambiaría si el concepto estuviera ausente. |
+| **provisión de comisión** | estimación de la comisión que se devengará por las ventas previstas | Construye un caso límite donde el concepto se confunde con el anterior. |
+| **sesgo de optimismo** | tendencia sistemática a declarar probabilidades superiores a las que luego se cumplen | Indica qué dato tendrías que ver para afirmarlo en una reunión de comité. |
 
 Una definición que no produce predicciones observables sigue siendo demasiado vaga para dirigir. Si dos personas del equipo aplican la misma definición a un caso y clasifican distinto, la definición todavía no es operacional.
 
@@ -113,7 +117,7 @@ Ficha de medición obligatoria para **precisión del forecast**: `diferencia por
 
 La confianza del pronóstico no es una sensación ni una probabilidad inventada. Se calibra con cinco evidencias: cobertura suficiente, datos vigentes, baja concentración en pocos negocios, capacidad para trabajarlos y precisión histórica del método. Un nivel bajo no invalida la proyección; indica que debe presentarse con un intervalo más ancho y que ciertas decisiones conviene hacerlas reversibles.
 
-**Lo que aporta la fuente.** Donald J. Wheeler — *Understanding Variation* (2000) aporta el criterio para pesar el intercambio: el error de comparar dos puntos consecutivos y llamarlo tendencia (los capítulos sobre interpretación de series). Úsalo para construir una matriz `beneficio esperado / costo / reversibilidad / afectado / señal temprana`. La evidencia **cobertura del pipeline** ayuda a detectar si el intercambio está ocurriendo como se esperaba, pero no elimina la obligación de observar efectos laterales fuera del indicador principal.
+**Lo que aporta la fuente.** Donald J. Wheeler — *Understanding Variation* (2000) aporta el criterio para pesar el intercambio: el error de comparar dos puntos consecutivos y llamarlo tendencia (los capítulos sobre interpretación de series). Úsalo para construir una matriz `beneficio esperado / costo / reversibilidad / afectado / señal temprana`. La evidencia **error de forecast por intermediario** ayuda a detectar si el intercambio está ocurriendo como se esperaba, pero no elimina la obligación de observar efectos laterales fuera del indicador principal.
 
 Haz un *pre-mortem*: supón que la opción recomendada fracasó a los seis meses y enumera tres mecanismos que lo expliquen. Al menos uno debe provenir de un efecto de segundo orden asociado a **confianza del forecast** y otro de un supuesto del caso que nunca fue validado.
 
@@ -132,6 +136,70 @@ Esta parte vigila además un riesgo que es obligatorio declarar: **Tomar decisio
 Sintetizar forecast no consiste en sumar definiciones. Empieza por **método de forecast**, contrasta **sesgo de optimismo** con **precisión del forecast**, incorpora **confianza del forecast** como restricción y cierra con la medición. Aplica entonces la secuencia completa conservando tres columnas por paso: evidencia utilizada, alternativa descartada y razón del descarte.
 
 Esa disciplina permite que una revisión posterior distinga una mala decisión de un mal resultado. Sin ella, el equipo reescribe la historia después de conocer el desenlace y no aprende nada transferible. Una síntesis correcta indica qué evidencia falta y qué decisión se posterga hasta obtenerla.
+
+## 🧠 Ampliación integral
+
+Esta subsección profundiza una brecha transversal sin crear una clase nueva ni repetir el desarrollo completo en otras partes. Sus referencias cruzadas indican dónde se reutiliza.
+
+### Eje AB — Forecast y comisiones por intermediario: calibración y provisión
+
+La clase 07 construye el forecast del pipeline; esta ampliación agrega una dimensión: cuando parte del pipeline pertenece a intermediarios que cobran comisión, el forecast debe traducirse en provisión de pagos. Cada agente o socio declara oportunidades con una probabilidad, y esas probabilidades suelen estar sesgadas hacia el optimismo. Calibrar con la tasa histórica de cierre de cada intermediario corrige el sesgo y evita pagar de más o presupuestar mal.
+
+La provisión de comisión se calcula sobre la venta esperada, neta de reversión histórica. Esto permite a Finanzas reservar el costo y al área comercial ver el margen esperado por canal. Un forecast sin su costo de venta asociado muestra ingresos, no rentabilidad. Los datos de cada intermediario deben tratarse conforme a la protección de datos personales y a los acuerdos de confidencialidad.
+
+La especialización de intermediación desarrolla el CRM de intermediación con campos para origen, comisión pactada, estado y reversión. Aquí se aplica el método mínimo: declarar, calibrar, ponderar, provisionar y revisar. Las prácticas de Revenue Operations y la gobernanza de datos se tratan en la parte 17 y en commerce-operating-system.
+
+#### Marco de decisión
+
+| Dimensión | Definición aplicada | Decisión o prueba |
+|---|---|---|
+| **Probabilidad declarada** | estimación del intermediario | contrastar con historial de cierre |
+| **Calibración** | ajuste por tasa histórica | recalcular cada trimestre |
+| **Provisión de comisión** | costo esperado de la venta prevista | reservar neto de reversión histórica |
+| **Concentración** | dependencia de pocos intermediarios | monitorear participación y riesgo |
+| **Revisión** | comparación entre previsto y real | registrar el error y ajustar el método |
+
+#### Actividad aplicada y solución razonada
+
+**Consigna.** El agente A declara 10 oportunidades de CLP 2.000.000 con probabilidad de 30 %; el socio B declara 6 de CLP 3.000.000 con 20 %. La comisión es de 8 % para ambos. El historial muestra que A cerró 22 % y B 20 % en los últimos trimestres. Calcula el forecast declarado, el calibrado y la provisión de comisión.
+
+**Secuencia.** calcular el forecast ponderado declarado → calibrar con la tasa histórica → calcular la provisión de comisión → registrar el error y definir la revisión.
+
+**Solución orientadora.** Forecast declarado: A = 10 × 2.000.000 × 30 % = CLP 6.000.000; B = 6 × 3.000.000 × 20 % = CLP 3.600.000; total CLP 9.600.000. Calibrado: A = 20.000.000 × 22 % = CLP 4.400.000; B = 18.000.000 × 20 % = CLP 3.600.000; total CLP 8.000.000. Provisión de comisión al 8 %: A = CLP 352.000; B = CLP 288.000; total CLP 640.000, frente a 768.000 con el forecast declarado. El sesgo de A es de 8 puntos porcentuales y debe revisarse; B declara una probabilidad coherente con su historial. El forecast calibrado es el que se usa para planificar caja.
+
+**Evidencia de aprendizaje.** tabla de forecast declarado y calibrado, provisión de comisión y registro de error.
+
+**Rúbrica.** 30 % cálculo; 25 % calibración; 25 % provisión; 20 % revisión y gobernanza.
+
+#### Fichas de medición
+
+**error de forecast por intermediario**
+
+| Numerador | Denominador | Ventana | Fuente | Responsable |
+|---|---|---|---|---|
+| valor absoluto de la diferencia entre venta prevista y real | venta prevista | trimestral | CRM y cierre contable | Revenue Operations |
+
+- **Lectura permitida:** mide la confiabilidad de cada intermediario al declarar.
+- **Limitación:** no distingue error de estimación de cambios de mercado.
+
+#### IA como apoyo, con control humano
+
+- **Objetivo:** calibrar probabilidades con el historial y detectar sesgos de declaración.
+- **Datos necesarios:** historial anonimizado de oportunidades declaradas y cerradas por intermediario.
+- **Prompt reproducible:** `Con este historial calcula la tasa de cierre por intermediario y compara con la probabilidad declarada. No proyectes cifras fuera del historial.`
+- **Resultado esperado:** tabla de calibración y sesgos.
+- **Validación humana:** Revenue Operations contrasta con el CRM y recalcula una muestra.
+- **Riesgos:** extrapolación de pocos datos y sesgo de selección.
+- **Límites:** La salida es una hipótesis de trabajo; no constituye investigación, predicción ni decisión validada por sí sola.
+- **Alternativa sin IA:** cálculo propio en hoja y revisión de pares.
+
+#### Transferencia y continuidad
+
+**Contextos de transferencia:** forecast con agentes independientes; pipeline de distribuidores; programa de referidos; presupuesto de comisiones.
+
+**Conocimientos previos y referencias cruzadas:** [16.01 · El CRM como sistema de trabajo](../part-16-crm-pipeline-y-sales-operations/class-01-crm-como-sistema-de-trabajo.md) · [16.06 · Actividades comerciales](../part-16-crm-pipeline-y-sales-operations/class-06-actividades-comerciales.md) · [23.08 · Forecast ejecutivo](../part-23-direccion-comercial-cmo-vp-sales-y-cro/class-08-forecast-ejecutivo.md) · [23.05 · Compensación e incentivos](../part-23-direccion-comercial-cmo-vp-sales-y-cro/class-05-compensacion-e-incentivos.md).
+
+**Especialización que desarrolla este eje:** [Intermediación comercial, representación, distribución y venta especializada](../specializations/intermediacion-comercial-y-venta-especializada/README.md).
 
 ## 📚 Lectura comparada
 
@@ -158,9 +226,9 @@ La lectura se evalúa por **uso**, no por cantidad de páginas. La nota de lectu
 
 **Paso 3 — Contrastar con al menos un método alternativo y con la capacidad disponible.** El riesgo de este paso es cerrar demasiado rápido alrededor de **precisión del forecast**. Antes de concluir, el equipo enumera dos explicaciones alternativas del mismo patrón y revisa si **cobertura del pipeline** logra distinguirlas. Si no lo logra, hace falta otra evidencia y así debe quedar registrado.
 
-**Paso 4 — Calibrar la confianza con cobertura, vigencia, concentración y precisión histórica.** Con **confianza del forecast** ya delimitado, la pregunta pasa a ser de consecuencia: qué cambia en la operación, en la caja y en la carga del equipo. **precisión del forecast** entrega la lectura cuantitativa; el juicio sobre el costo de oportunidad sigue siendo humano y debe quedar firmado.
+**Paso 4 — Calibrar la confianza con cobertura, vigencia, concentración y precisión histórica.** Con **confianza del forecast** ya delimitado, la pregunta pasa a ser de consecuencia: qué cambia en la operación, en la caja y en la carga del equipo. **error de forecast por intermediario** entrega la lectura cuantitativa; el juicio sobre el costo de oportunidad sigue siendo humano y debe quedar firmado.
 
-**Paso 5 — Corregir el método con el sesgo observado sin ocultar el intervalo resultante.** El cierre exige compromiso: responsable, fecha, umbral de éxito y condición de detención asociados a **método de forecast**. **sesgo sistemático** se convierte en la señal de seguimiento y se acuerda con qué frecuencia se revisa y quién puede declarar el fracaso sin costo político.
+**Paso 5 — Corregir el método con el sesgo observado sin ocultar el intervalo resultante.** El cierre exige compromiso: responsable, fecha, umbral de éxito y condición de detención asociados a **forecast ponderado**. **precisión del forecast** se convierte en la señal de seguimiento y se acuerda con qué frecuencia se revisa y quién puede declarar el fracaso sin costo político.
 
 **Síntesis.** La recomendación termina con responsable, fecha, evidencia de éxito y señal de detención. Omitir cualquiera de esas cuatro piezas convierte el análisis en opinión difícil de auditar.
 
@@ -214,7 +282,7 @@ Cada paso indica qué hacer, con qué material y cómo saber que está terminado
 |---|---|---|
 | Usar **método de forecast** y **sesgo de optimismo** como sinónimos | Se perdió la distinción entre «regla explícita que convierte el estado del pipeline en una proyección» y «tendencia sistemática a proyectar más de lo que se cierra» | Vuelve a los observables y exige una señal distinta para cada concepto. |
 | Empezar por «corregir el método con el sesgo observado sin ocultar el intervalo resultante» | Se saltó «declarar el método y su alcance»: la solución llegó antes que el diagnóstico | Reconstruye la cadena completa y marca el primer supuesto no demostrado. |
-| Optimizar sólo **precisión del forecast** | La métrica local reemplazó al resultado del sistema | Contrástala con **cobertura del pipeline** y explicita el costo de oportunidad. |
+| Optimizar sólo **precisión del forecast** | La métrica local reemplazó al resultado del sistema | Contrástala con **error de forecast por intermediario** y explicita el costo de oportunidad. |
 | Mantener el método pese a un sesgo sistemático | Error específico de esta clase | Mide la desviación con signo por trimestre y corrige el método con ese factor. |
 | No fijar revisión | La decisión se vuelve permanente por inercia | Define responsable, fecha, señal de éxito y condición de detención. |
 
@@ -259,7 +327,7 @@ La regla del programa es simple: **la fuente oficial manda sobre el material ped
 Guarda en `evidence/P16-C07-forecast/`:
 
 - `decision-brief.md` — problema, evidencia, alternativas, recomendación y gobierno.
-- `ficha-metricas.md` — definición operacional de **precisión del forecast**, **sesgo sistemático** y **cobertura del pipeline** con fuente, ventana y lectura prohibida.
+- `ficha-metricas.md` — definición operacional de **precisión del forecast**, **sesgo sistemático**, **cobertura del pipeline** y **error de forecast por intermediario** con fuente, ventana y lectura prohibida.
 - `nota-de-lectura.md` — dos fuentes contrastadas con edición y páginas consultadas.
 - `red-team.md` — la objeción más fuerte a tu recomendación y el dato que la invalidaría.
 

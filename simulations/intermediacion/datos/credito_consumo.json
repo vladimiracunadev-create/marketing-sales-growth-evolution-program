@@ -1,0 +1,10 @@
+{
+  "aviso": "Credito de consumo sintetico para practicar comunicacion de costos; no es una oferta real.",
+  "producto": {"nombre": "Credito de consumo ejemplo", "monto": 1200000, "tasa_mensual": 0.02, "plazo_meses": 12,
+               "comision_apertura": 24000, "seguro_mensual": 3000, "gastos_operacionales": 6000},
+  "clientes": [
+    {"id": "CL1", "ingreso_mensual": 900000, "deudas_mensuales": 100000, "necesidad_declarada": "capital de trabajo", "entiende_costos": true},
+    {"id": "CL2", "ingreso_mensual": 500000, "deudas_mensuales": 150000, "necesidad_declarada": "consumo", "entiende_costos": true},
+    {"id": "CL3", "ingreso_mensual": 1500000, "deudas_mensuales": 100000, "necesidad_declarada": "", "entiende_costos": false}
+  ]
+}

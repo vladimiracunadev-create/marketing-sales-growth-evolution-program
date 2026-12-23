@@ -22,16 +22,16 @@ El material se ordena alrededor de una pregunta que un comité comercial haría 
 
 > **Pregunta rectora de la parte:** ¿Dónde se pierde el pedido y cuánto queda después de comisión, envío y devolución?
 
-Los conceptos que estructuran la sesión son **comisión efectiva**, **pérdida de relación**, **competencia en vitrina** y **dependencia del canal**. No se estudian como lista de vocabulario: cada uno debe producir una predicción distinta sobre lo que ocurriría en la operación.
+Los conceptos que estructuran la sesión son **comisión efectiva**, **pérdida de relación**, **competencia en vitrina**, **dependencia del canal**, **comisión de marketplace**, **programa de afiliación**, **ventana de atribución** y **divulgación de la relación comercial**. No se estudian como lista de vocabulario: cada uno debe producir una predicción distinta sobre lo que ocurriría en la operación.
 
 ## 📚 Resultados de aprendizaje
 
 Al terminar esta clase serás capaz de:
 
-1. **Distinguir** `comisión efectiva`, `pérdida de relación`, `competencia en vitrina` y `dependencia del canal` por sus observables y no por su definición memorizada.
+1. **Distinguir** `comisión efectiva`, `pérdida de relación`, `competencia en vitrina`, `dependencia del canal`, `comisión de marketplace`, `programa de afiliación`, `ventana de atribución` y `divulgación de la relación comercial` por sus observables y no por su definición memorizada.
 2. **Explicar** por qué esas distinciones cambian una decisión concreta dentro de **E-commerce y marketplaces**.
 3. **Aplicar** la secuencia **calcular la comisión efectiva total → evaluar el margen neto por producto en el canal → definir qué productos corresponden al canal y cuáles no → medir la dependencia y fijar un límite → usar el canal para aprendizaje de demanda, no sólo para volumen** conservando supuestos, alternativas descartadas y trazabilidad.
-4. **Operacionalizar** **margen neto por producto en marketplace**, **dependencia del canal** y **diferencial de precio con tienda propia** indicando numerador, denominador, ventana, fuente y uso permitido.
+4. **Operacionalizar** **margen neto por producto en marketplace**, **dependencia del canal**, **diferencial de precio con tienda propia** y **contribución por unidad en marketplace** indicando numerador, denominador, ventana, fuente y uso permitido.
 5. **Resolver** el caso con al menos dos opciones defendibles y un criterio explícito de detención.
 6. **Contrastar** dos obras de la lectura comparada y señalar dónde entregan recomendaciones distintas.
 
@@ -54,6 +54,10 @@ Al terminar esta clase serás capaz de:
 | **pérdida de relación** | imposibilidad de contactar directamente al cliente y construir base propia | Explica qué decisión cambiaría si el concepto estuviera ausente. |
 | **competencia en vitrina** | presión de precio provocada por la comparación directa en el mismo espacio | Construye un caso límite donde el concepto se confunde con el anterior. |
 | **dependencia del canal** | riesgo de que un cambio de reglas afecte una parte sustantiva del ingreso | Indica qué dato tendrías que ver para afirmarlo en una reunión de comité. |
+| **comisión de marketplace** | porcentaje que la plataforma retiene por venta, con frecuencia más tarifas de pago, logística o publicidad | Traduce el concepto en una pregunta que puedas hacerle a un cliente real. |
+| **programa de afiliación** | acuerdo por el cual un tercero recibe comisión por ventas o leads atribuidos a su enlace o código | Da un hecho compatible con la definición y otro que la refute. |
+| **ventana de atribución** | período dentro del cual una venta se acredita al afiliado o referente | Explica qué decisión cambiaría si el concepto estuviera ausente. |
+| **divulgación de la relación comercial** | aviso claro de que quien recomienda recibe un pago o beneficio | Construye un caso límite donde el concepto se confunde con el anterior. |
 
 Una definición que no produce predicciones observables sigue siendo demasiado vaga para dirigir. Si dos personas del equipo aplican la misma definición a un caso y clasifican distinto, la definición todavía no es operacional.
 
@@ -113,7 +117,7 @@ Ficha de medición obligatoria para **margen neto por producto en marketplace**:
 
 Aumentar la presencia en marketplaces acelera el volumen y consolida la dependencia; reducirla protege la relación y sacrifica acceso a demanda. La estrategia razonable define un techo de dependencia aceptable y trabaja activamente en canales propios mientras el marketplace financia la operación.
 
-**Lo que aporta la fuente.** Thomas T. Nagle y Georg Müller — *The Strategy and Tactics of Pricing* (2018, 6.ª ed.) aporta el criterio para pesar el intercambio: la cascada de precio: del precio de lista al precio de bolsillo tras descuentos y concesiones (el capítulo sobre gestión del precio realizado). Úsalo para construir una matriz `beneficio esperado / costo / reversibilidad / afectado / señal temprana`. La evidencia **diferencial de precio con tienda propia** ayuda a detectar si el intercambio está ocurriendo como se esperaba, pero no elimina la obligación de observar efectos laterales fuera del indicador principal.
+**Lo que aporta la fuente.** Thomas T. Nagle y Georg Müller — *The Strategy and Tactics of Pricing* (2018, 6.ª ed.) aporta el criterio para pesar el intercambio: la cascada de precio: del precio de lista al precio de bolsillo tras descuentos y concesiones (el capítulo sobre gestión del precio realizado). Úsalo para construir una matriz `beneficio esperado / costo / reversibilidad / afectado / señal temprana`. La evidencia **contribución por unidad en marketplace** ayuda a detectar si el intercambio está ocurriendo como se esperaba, pero no elimina la obligación de observar efectos laterales fuera del indicador principal.
 
 Haz un *pre-mortem*: supón que la opción recomendada fracasó a los seis meses y enumera tres mecanismos que lo expliquen. Al menos uno debe provenir de un efecto de segundo orden asociado a **dependencia del canal** y otro de un supuesto del caso que nunca fue validado.
 
@@ -133,6 +137,70 @@ Sintetizar marketplaces no consiste en sumar definiciones. Empieza por **comisi�
 
 Esa disciplina permite que una revisión posterior distinga una mala decisión de un mal resultado. Sin ella, el equipo reescribe la historia después de conocer el desenlace y no aprende nada transferible. Si el análisis no puede nombrar qué pieza sostiene la recomendación, todavía no hay comprensión transferible.
 
+## 🧠 Ampliación integral
+
+Esta subsección profundiza una brecha transversal sin crear una clase nueva ni repetir el desarrollo completo en otras partes. Sus referencias cruzadas indican dónde se reutiliza.
+
+### Eje Y — Marketplaces, referidos y afiliación: economía por unidad y transparencia
+
+Vender en un marketplace cambia la economía antes que el marketing: se paga comisión por venta, tarifa de pago, a veces logística y publicidad interna, y se cede parte de la relación con el cliente. El cálculo útil es la contribución por unidad después de todos esos cargos y de la devolución esperada. Una venta con alto volumen y margen negativo no es crecimiento, y un canal rentable en precio de lista puede dejar de serlo con envíos gratuitos.
+
+La afiliación y los referidos agregan un tercero que cobra por el resultado. La ampliación enseña a fijar la comisión como porcentaje del margen soportable y no del deseo, a definir la ventana de atribución, a revertir la comisión cuando la venta se devuelve y a exigir divulgación clara de la relación comercial. Recomendar sin informar que se recibe un pago engaña al lector, y ese riesgo recae sobre la marca que paga la comisión además del afiliado.
+
+La especialización de intermediación extiende el tema a intermediación de servicios tecnológicos y profesionales, con casos de comisión, reventa y referido. La publicidad y la prueba social pertenecen a las partes de marketing digital; las obligaciones frente al consumidor corresponden a integral-legal-studies-program. Aquí el criterio es económico y ético: si el programa solo funciona ocultando una condición, debe rediseñarse.
+
+#### Marco de decisión
+
+| Dimensión | Definición aplicada | Decisión o prueba |
+|---|---|---|
+| **Contribución por unidad** | precio menos costo, comisión, tarifas y devoluciones | calcular antes de elegir el canal |
+| **Comisión del afiliado** | porcentaje de la venta neta atribuida | fijar tope por margen soportable |
+| **Atribución** | ventana y regla para acreditar la venta | documentar el criterio y su auditoría |
+| **Divulgación** | aviso claro de la relación comercial | exigir en contrato y verificar en las piezas |
+| **Reversión** | ajuste por devolución o fraude | definir antes de pagar la primera comisión |
+
+#### Actividad aplicada y solución razonada
+
+**Consigna.** Ruta Andina vende un kit de agenda en un marketplace a CLP 50.000. El costo del kit es CLP 28.000; el marketplace cobra 12 % de comisión y 3 % de tarifa de pago. Además un afiliado recibe 8 % de la venta neta atribuida. Calcula la contribución por unidad con y sin afiliado y para 200 unidades.
+
+**Secuencia.** calcular comisión y tarifa del marketplace → restar costo del producto → agregar la comisión del afiliado → decidir con la divulgación y la reversión como condiciones.
+
+**Solución orientadora.** Comisión y tarifa: 12 % × 50.000 = 6.000 y 3 % × 50.000 = 1.500. Contribución sin afiliado: 50.000 − 28.000 − 6.000 − 1.500 = CLP 14.500 por unidad (29 %), es decir CLP 2.900.000 por 200 unidades. Con afiliado: 8 % × 50.000 = 4.000, por lo que la contribución cae a CLP 10.500 (21 %) y CLP 2.100.000 en 200 unidades. El afiliado es viable si genera ventas que no existirían sin él; si sólo atribuye ventas orgánicas, destruye CLP 800.000. Se aprueba con divulgación obligatoria, comisión revertida ante devolución y auditoría de atribución.
+
+**Evidencia de aprendizaje.** tabla de contribución por unidad con y sin afiliado, regla de atribución y cláusula de divulgación.
+
+**Rúbrica.** 30 % cálculo; 30 % análisis de incrementalidad; 25 % divulgación y reversión; 15 % decisión argumentada.
+
+#### Fichas de medición
+
+**contribución por unidad en marketplace**
+
+| Numerador | Denominador | Ventana | Fuente | Responsable |
+|---|---|---|---|---|
+| ventas netas menos costo, comisiones, tarifas y devoluciones | unidades vendidas | mensual y por canal | reporte del marketplace y ERP | E-commerce Manager |
+
+- **Lectura permitida:** compara rentabilidad real de cada plataforma.
+- **Limitación:** no distingue ventas incrementales de ventas que ocurrirían igual.
+
+#### IA como apoyo, con control humano
+
+- **Objetivo:** simular escenarios de contribución por unidad y revisar textos de divulgación.
+- **Datos necesarios:** tarifas públicas, costos sintéticos y textos de piezas, sin datos de clientes.
+- **Prompt reproducible:** `Con estas tarifas y costos calcula contribución por unidad en tres escenarios de devolución. Revisa además si este texto de recomendación declara con claridad la relación comercial. No inventes tarifas.`
+- **Resultado esperado:** tabla de escenarios y observaciones sobre divulgación.
+- **Validación humana:** el analista recalcula con tarifas vigentes y un responsable revisa cada pieza.
+- **Riesgos:** tarifas desactualizadas y juicios sobre cumplimiento sin base normativa.
+- **Límites:** La salida es una hipótesis de trabajo; no constituye investigación, predicción ni decisión validada por sí sola.
+- **Alternativa sin IA:** hoja de cálculo propia y revisión humana de piezas.
+
+#### Transferencia y continuidad
+
+**Contextos de transferencia:** marketplace de productos físicos; programa de afiliados de software; referidos entre clientes; plataforma de servicios profesionales.
+
+**Conocimientos previos y referencias cruzadas:** [15.01 · Modelo operativo de e-commerce](../part-15-e-commerce-y-marketplaces/class-01-modelo-operativo-e-commerce.md) · [14.13 · Fraude, brand safety y privacidad](../part-14-publicidad-y-performance-marketing/class-13-fraude-brand-safety-y-privacidad.md) · [22.07 · Canales directos e indirectos](../part-22-go-to-market-canales-y-expansion/class-07-canales-directos-e-indirectos.md) · [23.05 · Compensación e incentivos](../part-23-direccion-comercial-cmo-vp-sales-y-cro/class-05-compensacion-e-incentivos.md).
+
+**Especialización que desarrolla este eje:** [Intermediación comercial, representación, distribución y venta especializada](../specializations/intermediacion-comercial-y-venta-especializada/README.md).
+
 ## 📚 Lectura comparada
 
 No se pide leer las obras completas. Para cada una se indica **qué idea concreta** sostiene esta clase, **dónde buscarla** y **qué pregunta** esa idea le hace a tu propio diagnóstico. La lectura termina cuando puedes responder esa pregunta con evidencia del caso.
@@ -143,6 +211,7 @@ No se pide leer las obras completas. Para cada una se indica **qué idea concret
 | Dave Chaffey y Fiona Ellis-Chadwick — *Digital Marketing* (2022, 8.ª ed.) | El modelo de contribución de canal a la conversión | Los capítulos sobre estrategia de canales | ¿Qué debería observarse en **pérdida de relación** si aquí opera «el modelo de contribución de canal a la conversión»? ¿Y qué observación lo desmentiría en este caso? |
 | Michael E. Porter — *Competitive Strategy* (1980) | Las cinco fuerzas que determinan la rentabilidad estructural de una industria | El capítulo sobre análisis estructural de industrias | ¿Qué debería observarse en **competencia en vitrina** si aquí opera «las cinco fuerzas que determinan la rentabilidad estructural de una industria»? ¿Y qué observación lo desmentiría en este caso? |
 | Thomas T. Nagle y Georg Müller — *The Strategy and Tactics of Pricing* (2018, 6.ª ed.) | La cascada de precio: del precio de lista al precio de bolsillo tras descuentos y concesiones | El capítulo sobre gestión del precio realizado | ¿Qué debería observarse en **dependencia del canal** si aquí opera «la cascada de precio: del precio de lista al precio de bolsillo tras descuentos y concesiones»? ¿Y qué observación lo desmentiría en este caso? |
+| Oliver E. Williamson — *The Economic Institutions of Capitalism* (1985) | La forma de organizar un intercambio —mercado, contrato relacional o integración— se explica por sus costos de transacción: especificidad de activos, incertidumbre y frecuencia | Los capítulos sobre economía de costos de transacción y estructuras de gobierno | ¿Qué debería observarse en **comisión de marketplace** si aquí opera «la forma de organizar un intercambio —mercado, contrato relacional o integración— se explica por sus costos de transacción: especificidad de activos, incertidumbre y frecuencia»? ¿Y qué observación lo desmentiría en este caso? |
 
 **Después de leer, escribe una discrepancia real.** Al menos dos de estas obras entregan recomendaciones que no coinciden cuando se aplican al mismo caso; identifica cuáles y qué condición del caso decide a favor de una. Si no encuentras la discrepancia, es señal de que leíste buscando confirmación.
 
@@ -158,9 +227,9 @@ La lectura se evalúa por **uso**, no por cantidad de páginas. La nota de lectu
 
 **Paso 3 — Definir qué productos corresponden al canal y cuáles no.** El riesgo de este paso es cerrar demasiado rápido alrededor de **competencia en vitrina**. Antes de concluir, el equipo enumera dos explicaciones alternativas del mismo patrón y revisa si **diferencial de precio con tienda propia** logra distinguirlas. Si no lo logra, hace falta otra evidencia y así debe quedar registrado.
 
-**Paso 4 — Medir la dependencia y fijar un límite.** Con **dependencia del canal** ya delimitado, la pregunta pasa a ser de consecuencia: qué cambia en la operación, en la caja y en la carga del equipo. **margen neto por producto en marketplace** entrega la lectura cuantitativa; el juicio sobre el costo de oportunidad sigue siendo humano y debe quedar firmado.
+**Paso 4 — Medir la dependencia y fijar un límite.** Con **dependencia del canal** ya delimitado, la pregunta pasa a ser de consecuencia: qué cambia en la operación, en la caja y en la carga del equipo. **contribución por unidad en marketplace** entrega la lectura cuantitativa; el juicio sobre el costo de oportunidad sigue siendo humano y debe quedar firmado.
 
-**Paso 5 — Usar el canal para aprendizaje de demanda, no sólo para volumen.** El cierre exige compromiso: responsable, fecha, umbral de éxito y condición de detención asociados a **comisión efectiva**. **dependencia del canal** se convierte en la señal de seguimiento y se acuerda con qué frecuencia se revisa y quién puede declarar el fracaso sin costo político.
+**Paso 5 — Usar el canal para aprendizaje de demanda, no sólo para volumen.** El cierre exige compromiso: responsable, fecha, umbral de éxito y condición de detención asociados a **comisión de marketplace**. **margen neto por producto en marketplace** se convierte en la señal de seguimiento y se acuerda con qué frecuencia se revisa y quién puede declarar el fracaso sin costo político.
 
 **Síntesis.** La recomendación termina con responsable, fecha, evidencia de éxito y señal de detención. Omitir cualquiera de esas cuatro piezas convierte el análisis en opinión difícil de auditar.
 
@@ -214,7 +283,7 @@ Cada paso indica qué hacer, con qué material y cómo saber que está terminado
 |---|---|---|
 | Usar **comisión efectiva** y **pérdida de relación** como sinónimos | Se perdió la distinción entre «porcentaje total retenido incluyendo comisión, publicidad interna y servicios» y «imposibilidad de contactar directamente al cliente y construir base propia» | Vuelve a los observables y exige una señal distinta para cada concepto. |
 | Empezar por «usar el canal para aprendizaje de demanda, no sólo para volumen» | Se saltó «calcular la comisión efectiva total»: la solución llegó antes que el diagnóstico | Reconstruye la cadena completa y marca el primer supuesto no demostrado. |
-| Optimizar sólo **margen neto por producto en marketplace** | La métrica local reemplazó al resultado del sistema | Contrástala con **diferencial de precio con tienda propia** y explicita el costo de oportunidad. |
+| Optimizar sólo **margen neto por producto en marketplace** | La métrica local reemplazó al resultado del sistema | Contrástala con **contribución por unidad en marketplace** y explicita el costo de oportunidad. |
 | Medir el marketplace por volumen de unidades | Error específico de esta clase | Calcula la comisión efectiva total y el margen neto antes de decidir la permanencia. |
 | No fijar revisión | La decisión se vuelve permanente por inercia | Define responsable, fecha, señal de éxito y condición de detención. |
 
@@ -237,7 +306,7 @@ No encontrarás aquí las respuestas: encontrarás **qué tiene que contener** u
 | 2 | Dos observaciones concretas: una que confirmaría **competencia en vitrina** y otra que te obligaría a abandonarlo. Una respuesta sin condición de refutación no es suficiente. |
 | 3 | El dato faltante debe ser nombrable y obtenible: qué se mide, quién lo tiene y en cuánto tiempo. «Faltan datos» no cuenta como respuesta. |
 | 4 | Debes distinguir asociación de causa y proponer al menos una explicación alternativa del mismo movimiento de **margen neto por producto en marketplace**. |
-| 5 | Identifica la condición del caso que decide entre ambas obras. Basta con que sea una: la respuesta correcta no es «depende», sino «depende de esto, y aquí ocurre así». Ancla el contraste en *Hillstrom's Multichannel Forensics* y *The Strategy and Tactics of Pricing*. |
+| 5 | Identifica la condición del caso que decide entre ambas obras. Basta con que sea una: la respuesta correcta no es «depende», sino «depende de esto, y aquí ocurre así». Ancla el contraste en *Hillstrom's Multichannel Forensics* y *The Economic Institutions of Capitalism*. |
 | 6 | Describe la decisión equivocada concreta —qué se haría de más o de menos— y quién pagaría el costo. Un límite que no produce una decisión distinta no está operando como límite. |
 
 Si tres o más respuestas no alcanzan el criterio, no sigas a la clase siguiente: repite el desarrollo con el caso en la mano. Avanzar con la definición floja es lo que produce, más adelante, decisiones que nadie puede auditar.
@@ -259,7 +328,7 @@ La regla del programa es simple: **la fuente oficial manda sobre el material ped
 Guarda en `evidence/P15-C11-marketplaces/`:
 
 - `decision-brief.md` — problema, evidencia, alternativas, recomendación y gobierno.
-- `ficha-metricas.md` — definición operacional de **margen neto por producto en marketplace**, **dependencia del canal** y **diferencial de precio con tienda propia** con fuente, ventana y lectura prohibida.
+- `ficha-metricas.md` — definición operacional de **margen neto por producto en marketplace**, **dependencia del canal**, **diferencial de precio con tienda propia** y **contribución por unidad en marketplace** con fuente, ventana y lectura prohibida.
 - `nota-de-lectura.md` — dos fuentes contrastadas con edición y páginas consultadas.
 - `red-team.md` — la objeción más fuerte a tu recomendación y el dato que la invalidaría.
 
@@ -288,6 +357,7 @@ Aquí conviene separar dos cosas que suelen ir juntas y no son lo mismo.
 - Dave Chaffey y Fiona Ellis-Chadwick — [*Digital Marketing*](https://openlibrary.org/isbn/9781292400990) (2022, 8.ª ed.) · ISBN 9781292400990 — **aporta a esta clase:** el modelo de contribución de canal a la conversión. **Dónde buscarlo:** los capítulos sobre estrategia de canales. **Acceso:** comprar o biblioteca. Registra edición y páginas consultadas en tu nota de lectura.
 - Michael E. Porter — [*Competitive Strategy*](https://openlibrary.org/isbn/9780029253601) (1980) · ISBN 9780029253601 — **aporta a esta clase:** las cinco fuerzas que determinan la rentabilidad estructural de una industria. **Dónde buscarlo:** el capítulo sobre análisis estructural de industrias. **Acceso:** comprar o biblioteca. Registra edición y páginas consultadas en tu nota de lectura.
 - Thomas T. Nagle y Georg Müller — [*The Strategy and Tactics of Pricing*](https://openlibrary.org/isbn/9781138737501) (2018, 6.ª ed.) · ISBN 9781138737501 — **aporta a esta clase:** la cascada de precio: del precio de lista al precio de bolsillo tras descuentos y concesiones. **Dónde buscarlo:** el capítulo sobre gestión del precio realizado. **Acceso:** comprar o biblioteca. Registra edición y páginas consultadas en tu nota de lectura.
+- Oliver E. Williamson — [*The Economic Institutions of Capitalism*](https://openlibrary.org/isbn/9780029348208) (1985) · ISBN 9780029348208 — **aporta a esta clase:** la forma de organizar un intercambio —mercado, contrato relacional o integración— se explica por sus costos de transacción: especificidad de activos, incertidumbre y frecuencia. **Dónde buscarlo:** los capítulos sobre economía de costos de transacción y estructuras de gobierno. **Acceso:** comprar o biblioteca. Registra edición y páginas consultadas en tu nota de lectura.
 
 **Estándar pedagógico del programa:** Susan A. Ambrose et al. — [*How Learning Works*](https://openlibrary.org/isbn/9780470484104) (2010); Peter C. Brown, Henry L. Roediger III y Mark A. McDaniel — [*Make It Stick*](https://openlibrary.org/isbn/9780674419377) (2014); Grant Wiggins y Jay McTighe — [*Understanding by Design*](https://openlibrary.org/isbn/9781416600350) (2005, 2.ª ed.); Anders Ericsson y Robert Pool — [*Peak*](https://openlibrary.org/isbn/9781473513143) (2016); William Ellet — [*The Case Study Handbook*](https://openlibrary.org/isbn/9781633696150) (2018, ed. revisada).
 

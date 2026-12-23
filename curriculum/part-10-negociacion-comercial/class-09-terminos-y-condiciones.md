@@ -22,16 +22,16 @@ Esta clase existe porque el error que corrige es caro y frecuente en operaciones
 
 > **Pregunta rectora de la parte:** ¿Qué intereses hay detrás de las posiciones y cuál es mi alternativa real si no hay acuerdo?
 
-Los conceptos que estructuran la sesión son **costo financiero del plazo**, **nivel de servicio comprometido**, **cláusula de salida** y **propiedad y tratamiento de datos**. No se estudian como lista de vocabulario: cada uno debe producir una predicción distinta sobre lo que ocurriría en la operación.
+Los conceptos que estructuran la sesión son **costo financiero del plazo**, **nivel de servicio comprometido**, **cláusula de salida**, **propiedad y tratamiento de datos**, **contrato de agencia**, **base de comisión**, **exclusividad territorial**, **reversión de comisión** y **preaviso e indemnización**. No se estudian como lista de vocabulario: cada uno debe producir una predicción distinta sobre lo que ocurriría en la operación.
 
 ## 📚 Resultados de aprendizaje
 
 Al terminar esta clase serás capaz de:
 
-1. **Distinguir** `costo financiero del plazo`, `nivel de servicio comprometido`, `cláusula de salida` y `propiedad y tratamiento de datos` por sus observables y no por su definición memorizada.
+1. **Distinguir** `costo financiero del plazo`, `nivel de servicio comprometido`, `cláusula de salida`, `propiedad y tratamiento de datos`, `contrato de agencia`, `base de comisión`, `exclusividad territorial`, `reversión de comisión` y `preaviso e indemnización` por sus observables y no por su definición memorizada.
 2. **Explicar** por qué esas distinciones cambian una decisión concreta dentro de **Negociación comercial**.
 3. **Aplicar** la secuencia **valorizar el costo de cada término solicitado → priorizar qué términos son negociables y cuáles no → verificar la coherencia con la capacidad operativa → revisar el cumplimiento normativo de las cláusulas → documentar el acuerdo completo y sus anexos** conservando supuestos, alternativas descartadas y trazabilidad.
-4. **Operacionalizar** **plazo de cobro promedio**, **cumplimiento de niveles de servicio** y **contratos con cláusulas fuera de política** indicando numerador, denominador, ventana, fuente y uso permitido.
+4. **Operacionalizar** **plazo de cobro promedio**, **cumplimiento de niveles de servicio**, **contratos con cláusulas fuera de política** y **comisiones con disputa por base de cálculo** indicando numerador, denominador, ventana, fuente y uso permitido.
 5. **Resolver** el caso con al menos dos opciones defendibles y un criterio explícito de detención.
 6. **Contrastar** dos obras de la lectura comparada y señalar dónde entregan recomendaciones distintas.
 
@@ -54,6 +54,11 @@ Al terminar esta clase serás capaz de:
 | **nivel de servicio comprometido** | estándar de disponibilidad o respuesta con consecuencia definida | Traduce el concepto en una pregunta que puedas hacerle a un cliente real. |
 | **cláusula de salida** | condición que regula la terminación anticipada y sus efectos | Da un hecho compatible con la definición y otro que la refute. |
 | **propiedad y tratamiento de datos** | definición de quién es responsable y qué se puede hacer con la información del cliente | Explica qué decisión cambiaría si el concepto estuviera ausente. |
+| **contrato de agencia** | acuerdo por el cual un agente promueve operaciones por cuenta de un principal durante un plazo, a cambio de una remuneración | Construye un caso límite donde el concepto se confunde con el anterior. |
+| **base de comisión** | monto sobre el cual se calcula la comisión, por ejemplo la venta neta cobrada y no devuelta | Indica qué dato tendrías que ver para afirmarlo en una reunión de comité. |
+| **exclusividad territorial** | compromiso de no designar a otro agente ni vender directamente en un territorio o segmento acordado | Traduce el concepto en una pregunta que puedas hacerle a un cliente real. |
+| **reversión de comisión** | devolución o descuento de una comisión ya pagada cuando la venta se anula, se devuelve o no se cobra | Da un hecho compatible con la definición y otro que la refute. |
+| **preaviso e indemnización** | plazo mínimo para terminar el vínculo y compensación que la ley o el contrato pueden reconocer al agente por la clientela aportada | Explica qué decisión cambiaría si el concepto estuviera ausente. |
 
 Una definición que no produce predicciones observables sigue siendo demasiado vaga para dirigir. Si dos personas del equipo aplican la misma definición a un caso y clasifican distinto, la definición todavía no es operacional.
 
@@ -113,7 +118,7 @@ Ficha de medición obligatoria para **plazo de cobro promedio**: `días entre fa
 
 Aceptar condiciones exigentes puede ser la vía para ganar una cuenta relevante y traslada riesgo operativo que otra área deberá absorber. Esa transferencia debe hacerse con conocimiento de quien la absorberá. Un contrato firmado sin revisión de operaciones es una decisión tomada por quien no paga sus consecuencias.
 
-**Lo que aporta la fuente.** ISO — *ISO 31000: Gestión del riesgo* (2018) aporta el criterio para pesar el intercambio: el riesgo residual aceptado de forma explícita y documentada (la cláusula sobre tratamiento del riesgo). Úsalo para construir una matriz `beneficio esperado / costo / reversibilidad / afectado / señal temprana`. La evidencia **contratos con cláusulas fuera de política** ayuda a detectar si el intercambio está ocurriendo como se esperaba, pero no elimina la obligación de observar efectos laterales fuera del indicador principal.
+**Lo que aporta la fuente.** ISO — *ISO 31000: Gestión del riesgo* (2018) aporta el criterio para pesar el intercambio: el riesgo residual aceptado de forma explícita y documentada (la cláusula sobre tratamiento del riesgo). Úsalo para construir una matriz `beneficio esperado / costo / reversibilidad / afectado / señal temprana`. La evidencia **comisiones con disputa por base de cálculo** ayuda a detectar si el intercambio está ocurriendo como se esperaba, pero no elimina la obligación de observar efectos laterales fuera del indicador principal.
 
 Haz un *pre-mortem*: supón que la opción recomendada fracasó a los seis meses y enumera tres mecanismos que lo expliquen. Al menos uno debe provenir de un efecto de segundo orden asociado a **propiedad y tratamiento de datos** y otro de un supuesto del caso que nunca fue validado.
 
@@ -133,6 +138,70 @@ Sintetizar términos y condiciones no consiste en sumar definiciones. Empieza po
 
 Esa disciplina permite que una revisión posterior distinga una mala decisión de un mal resultado. Sin ella, el equipo reescribe la historia después de conocer el desenlace y no aprende nada transferible. Cuando la integración funciona, cualquier persona del equipo puede reconstruir el razonamiento sin el autor presente.
 
+## 🧠 Ampliación integral
+
+Esta subsección profundiza una brecha transversal sin crear una clase nueva ni repetir el desarrollo completo en otras partes. Sus referencias cruzadas indican dónde se reutiliza.
+
+### Eje W — Cláusulas de agencia: comisión, exclusividad, reversión y terminación
+
+La clase 09 enseña a negociar términos y condiciones; esta ampliación aplica esa lógica a un contrato donde una de las partes cobra por resultados ajenos al control total. Cuatro cláusulas concentran los conflictos: la base de comisión (¿bruta o neta?, ¿devengada o cobrada?), la exclusividad (¿qué territorio, qué productos y qué excepciones?), la reversión (¿qué ocurre si el cliente devuelve o no paga?) y la terminación (¿con qué plazo, con qué compensación y qué sucede con las comisiones de operaciones en curso?). Cada una debe quedar redactada con cifras, fechas y ejemplos, no con frases abiertas como «ventas razonables».
+
+Negociar con un agente exige separar intereses de posiciones. El agente busca ingreso estable y reconocimiento por la clientela que construye; el principal busca costo variable, control de marca y libertad de reorganizar su canal. Una zona de acuerdo posible combina comisión menor con comisión de renovación, exclusividad condicionada a un mínimo de actividad y preaviso proporcional a la antigüedad. El ejercicio también debe anticipar el incumplimiento: qué se hace si el agente no alcanza el mínimo, o si el principal vende directo dentro del territorio exclusivo.
+
+Este material enseña diseño de cláusulas como restricción de negociación, no redacta contratos ni sustituye el consejo de un abogado. Las normas mercantiles y de agencia varían por país y pueden reconocer derechos que el contrato no puede renunciar, por ejemplo una compensación por clientela en ciertos regímenes. La teoría jurídica corresponde a integral-legal-studies-program; la especialización de intermediación desarrolla el mandato, la comisión mercantil y la agencia con ejercicios de lectura de cláusulas, y aquí se refiere al texto vigente que cada negociador debe contrastar.
+
+#### Marco de decisión
+
+| Dimensión | Definición aplicada | Decisión o prueba |
+|---|---|---|
+| **Base y momento de la comisión** | venta neta devengada o cobrada | definir con fórmula y ejemplo numérico |
+| **Exclusividad** | territorio, productos, excepciones y venta directa | condicionar a un mínimo de actividad verificable |
+| **Reversión** | devoluciones, notas de crédito e impagos | fijar ventana y regla de compensación en el siguiente pago |
+| **Terminación** | preaviso, compensación y comisiones en curso | verificar la norma imperativa aplicable |
+| **Resolución de conflictos** | escalamiento, mediación y ley aplicable | dejar evidencia y orden de escalamiento antes del conflicto |
+
+#### Actividad aplicada y solución razonada
+
+**Consigna.** Ruta Andina contrata a un agente con comisión de 8 % sobre venta neta cobrada, con reversión por devoluciones dentro de 60 días. En el mes, el agente cerró ventas brutas por CLP 12.000.000 y se pagaron comisiones provisorias de CLP 960.000 (8 % de lo bruto). Después hubo devoluciones y notas de crédito por CLP 1.500.000. Determina la comisión correcta y el ajuste.
+
+**Secuencia.** calcular la venta neta → aplicar el porcentaje pactado a la base correcta → comparar con lo pagado → redactar la regla de compensación y registrar la evidencia.
+
+**Solución orientadora.** La venta neta es 12.000.000 − 1.500.000 = CLP 10.500.000. La comisión correcta es 8 % × 10.500.000 = CLP 840.000. Como se pagaron 960.000, hay un exceso de CLP 120.000 (8 % de las devoluciones) que se compensa en el siguiente pago, no se cobra con apremio. La cláusula debe decir la base (neta), la ventana (60 días), el método de compensación y el plazo para informar el cálculo al agente. También conviene un ejemplo numérico anexo para evitar disputas.
+
+**Evidencia de aprendizaje.** cálculo de comisión neta, regla de compensación redactada y anexo con ejemplo numérico.
+
+**Rúbrica.** 30 % cálculo; 30 % redacción precisa de base y reversión; 25 % criterio de compensación; 15 % referencia a norma y asesoría.
+
+#### Fichas de medición
+
+**comisiones con disputa por base de cálculo**
+
+| Numerador | Denominador | Ventana | Fuente | Responsable |
+|---|---|---|---|---|
+| liquidaciones de comisión reclamadas por el agente | liquidaciones emitidas | mensual | registro de liquidaciones y reclamos | Administración de contratos |
+
+- **Lectura permitida:** señala cláusulas ambiguas que conviene reescribir.
+- **Limitación:** no mide el valor del agente ni distingue reclamos fundados de infundados.
+
+#### IA como apoyo, con control humano
+
+- **Objetivo:** revisar un borrador de cláusulas y listar ambigüedades de lectura.
+- **Datos necesarios:** texto anonimizado del borrador, ejemplos numéricos y política interna, sin datos de terceros.
+- **Prompt reproducible:** `Lee este borrador y lista las frases que admiten dos lecturas sobre base de comisión, exclusividad, reversión y terminación. Propón un ejemplo numérico para cada una. No des opinión legal ni cites normas.`
+- **Resultado esperado:** lista de ambigüedades y ejemplos numéricos.
+- **Validación humana:** un abogado revisa cada cláusula y el área comercial recalcula los ejemplos.
+- **Riesgos:** citas normativas inventadas, lecturas incorrectas y exposición de contratos reales.
+- **Límites:** La salida es una hipótesis de trabajo; no constituye investigación, predicción ni decisión validada por sí sola.
+- **Alternativa sin IA:** revisión cruzada con checklist de cláusulas.
+
+#### Transferencia y continuidad
+
+**Contextos de transferencia:** agente en una región nueva; distribuidor con exclusividad; afiliado con comisión por venta; representante de un fabricante extranjero.
+
+**Conocimientos previos y referencias cruzadas:** [10.01 · Preparación de una negociación](../part-10-negociacion-comercial/class-01-preparacion-de-una-negociacion.md) · [10.06 · Concesiones](../part-10-negociacion-comercial/class-06-concesiones.md) · [23.05 · Compensación e incentivos](../part-23-direccion-comercial-cmo-vp-sales-y-cro/class-05-compensacion-e-incentivos.md) · [22.07 · Canales directos e indirectos](../part-22-go-to-market-canales-y-expansion/class-07-canales-directos-e-indirectos.md).
+
+**Especialización que desarrolla este eje:** [Intermediación comercial, representación, distribución y venta especializada](../specializations/intermediacion-comercial-y-venta-especializada/README.md).
+
 ## 📚 Lectura comparada
 
 No se pide leer las obras completas. Para cada una se indica **qué idea concreta** sostiene esta clase, **dónde buscarla** y **qué pregunta** esa idea le hace a tu propio diagnóstico. La lectura termina cuando puedes responder esa pregunta con evidencia del caso.
@@ -143,6 +212,7 @@ No se pide leer las obras completas. Para cada una se indica **qué idea concret
 | Deepak Malhotra y Max H. Bazerman — *Negotiation Genius* (2007) | Los límites éticos y el costo reputacional del engaño en negociación | Los capítulos sobre ética en la negociación | ¿Qué debería observarse en **nivel de servicio comprometido** si aquí opera «los límites éticos y el costo reputacional del engaño en negociación»? ¿Y qué observación lo desmentiría en este caso? |
 | Thomas T. Nagle y Georg Müller — *The Strategy and Tactics of Pricing* (2018, 6.ª ed.) | La política de precios como sistema de reglas que evita negociar cada caso | El capítulo sobre política y disciplina de precios | ¿Qué debería observarse en **cláusula de salida** si aquí opera «la política de precios como sistema de reglas que evita negociar cada caso»? ¿Y qué observación lo desmentiría en este caso? |
 | ISO — *ISO 31000: Gestión del riesgo* (2018) | El riesgo residual aceptado de forma explícita y documentada | La cláusula sobre tratamiento del riesgo | ¿Qué debería observarse en **propiedad y tratamiento de datos** si aquí opera «el riesgo residual aceptado de forma explícita y documentada»? ¿Y qué observación lo desmentiría en este caso? |
+| Kathleen M. Eisenhardt — *Agency Theory: An Assessment and Review (Academy of Management Review)* (1989) | El contrato entre principal y agente se elige entre pagar por comportamiento supervisado o por resultado, según la información disponible, el riesgo del agente y la incertidumbre del resultado | El apartado de propuestas sobre contratos basados en comportamiento y en resultados | ¿Qué debería observarse en **contrato de agencia** si aquí opera «el contrato entre principal y agente se elige entre pagar por comportamiento supervisado o por resultado, según la información disponible, el riesgo del agente y la incertidumbre del resultado»? ¿Y qué observación lo desmentiría en este caso? |
 
 **Después de leer, escribe una discrepancia real.** Al menos dos de estas obras entregan recomendaciones que no coinciden cuando se aplican al mismo caso; identifica cuáles y qué condición del caso decide a favor de una. Si no encuentras la discrepancia, es señal de que leíste buscando confirmación.
 
@@ -158,9 +228,9 @@ La lectura se evalúa por **uso**, no por cantidad de páginas. La nota de lectu
 
 **Paso 3 — Verificar la coherencia con la capacidad operativa.** El riesgo de este paso es cerrar demasiado rápido alrededor de **cláusula de salida**. Antes de concluir, el equipo enumera dos explicaciones alternativas del mismo patrón y revisa si **contratos con cláusulas fuera de política** logra distinguirlas. Si no lo logra, hace falta otra evidencia y así debe quedar registrado.
 
-**Paso 4 — Revisar el cumplimiento normativo de las cláusulas.** Con **propiedad y tratamiento de datos** ya delimitado, la pregunta pasa a ser de consecuencia: qué cambia en la operación, en la caja y en la carga del equipo. **plazo de cobro promedio** entrega la lectura cuantitativa; el juicio sobre el costo de oportunidad sigue siendo humano y debe quedar firmado.
+**Paso 4 — Revisar el cumplimiento normativo de las cláusulas.** Con **propiedad y tratamiento de datos** ya delimitado, la pregunta pasa a ser de consecuencia: qué cambia en la operación, en la caja y en la carga del equipo. **comisiones con disputa por base de cálculo** entrega la lectura cuantitativa; el juicio sobre el costo de oportunidad sigue siendo humano y debe quedar firmado.
 
-**Paso 5 — Documentar el acuerdo completo y sus anexos.** El cierre exige compromiso: responsable, fecha, umbral de éxito y condición de detención asociados a **costo financiero del plazo**. **cumplimiento de niveles de servicio** se convierte en la señal de seguimiento y se acuerda con qué frecuencia se revisa y quién puede declarar el fracaso sin costo político.
+**Paso 5 — Documentar el acuerdo completo y sus anexos.** El cierre exige compromiso: responsable, fecha, umbral de éxito y condición de detención asociados a **contrato de agencia**. **plazo de cobro promedio** se convierte en la señal de seguimiento y se acuerda con qué frecuencia se revisa y quién puede declarar el fracaso sin costo político.
 
 **Síntesis.** La recomendación termina con responsable, fecha, evidencia de éxito y señal de detención. Omitir cualquiera de esas cuatro piezas convierte el análisis en opinión difícil de auditar.
 
@@ -214,7 +284,7 @@ Cada paso indica qué hacer, con qué material y cómo saber que está terminado
 |---|---|---|
 | Usar **costo financiero del plazo** y **nivel de servicio comprometido** como sinónimos | Se perdió la distinción entre «valor del dinero durante el periodo entre entrega y cobro» y «estándar de disponibilidad o respuesta con consecuencia definida» | Vuelve a los observables y exige una señal distinta para cada concepto. |
 | Empezar por «documentar el acuerdo completo y sus anexos» | Se saltó «valorizar el costo de cada término solicitado»: la solución llegó antes que el diagnóstico | Reconstruye la cadena completa y marca el primer supuesto no demostrado. |
-| Optimizar sólo **plazo de cobro promedio** | La métrica local reemplazó al resultado del sistema | Contrástala con **contratos con cláusulas fuera de política** y explicita el costo de oportunidad. |
+| Optimizar sólo **plazo de cobro promedio** | La métrica local reemplazó al resultado del sistema | Contrástala con **comisiones con disputa por base de cálculo** y explicita el costo de oportunidad. |
 | Negociar precio ignorando el costo de los términos | Error específico de esta clase | Valoriza plazos, niveles de servicio y penalidades antes de ceder en precio. |
 | No fijar revisión | La decisión se vuelve permanente por inercia | Define responsable, fecha, señal de éxito y condición de detención. |
 
@@ -237,7 +307,7 @@ No encontrarás aquí las respuestas: encontrarás **qué tiene que contener** u
 | 2 | Dos observaciones concretas: una que confirmaría **cláusula de salida** y otra que te obligaría a abandonarlo. Una respuesta sin condición de refutación no es suficiente. |
 | 3 | El dato faltante debe ser nombrable y obtenible: qué se mide, quién lo tiene y en cuánto tiempo. «Faltan datos» no cuenta como respuesta. |
 | 4 | Debes distinguir asociación de causa y proponer al menos una explicación alternativa del mismo movimiento de **plazo de cobro promedio**. |
-| 5 | Identifica la condición del caso que decide entre ambas obras. Basta con que sea una: la respuesta correcta no es «depende», sino «depende de esto, y aquí ocurre así». Ancla el contraste en *Getting to Yes* y *ISO 31000: Gestión del riesgo*. |
+| 5 | Identifica la condición del caso que decide entre ambas obras. Basta con que sea una: la respuesta correcta no es «depende», sino «depende de esto, y aquí ocurre así». Ancla el contraste en *Getting to Yes* y *Agency Theory: An Assessment and Review (Academy of Management Review)*. |
 | 6 | Describe la decisión equivocada concreta —qué se haría de más o de menos— y quién pagaría el costo. Un límite que no produce una decisión distinta no está operando como límite. |
 
 Si tres o más respuestas no alcanzan el criterio, no sigas a la clase siguiente: repite el desarrollo con el caso en la mano. Avanzar con la definición floja es lo que produce, más adelante, decisiones que nadie puede auditar.
@@ -259,7 +329,7 @@ La regla del programa es simple: **la fuente oficial manda sobre el material ped
 Guarda en `evidence/P10-C09-terminos-y-condiciones/`:
 
 - `decision-brief.md` — problema, evidencia, alternativas, recomendación y gobierno.
-- `ficha-metricas.md` — definición operacional de **plazo de cobro promedio**, **cumplimiento de niveles de servicio** y **contratos con cláusulas fuera de política** con fuente, ventana y lectura prohibida.
+- `ficha-metricas.md` — definición operacional de **plazo de cobro promedio**, **cumplimiento de niveles de servicio**, **contratos con cláusulas fuera de política** y **comisiones con disputa por base de cálculo** con fuente, ventana y lectura prohibida.
 - `nota-de-lectura.md` — dos fuentes contrastadas con edición y páginas consultadas.
 - `red-team.md` — la objeción más fuerte a tu recomendación y el dato que la invalidaría.
 
@@ -288,6 +358,7 @@ Aquí conviene separar dos cosas que suelen ir juntas y no son lo mismo.
 - Deepak Malhotra y Max H. Bazerman — [*Negotiation Genius*](https://openlibrary.org/isbn/9780553804881) (2007) · ISBN 9780553804881 — **aporta a esta clase:** los límites éticos y el costo reputacional del engaño en negociación. **Dónde buscarlo:** los capítulos sobre ética en la negociación. **Acceso:** comprar o biblioteca. Registra edición y páginas consultadas en tu nota de lectura.
 - Thomas T. Nagle y Georg Müller — [*The Strategy and Tactics of Pricing*](https://openlibrary.org/isbn/9781138737501) (2018, 6.ª ed.) · ISBN 9781138737501 — **aporta a esta clase:** la política de precios como sistema de reglas que evita negociar cada caso. **Dónde buscarlo:** el capítulo sobre política y disciplina de precios. **Acceso:** comprar o biblioteca. Registra edición y páginas consultadas en tu nota de lectura.
 - ISO — *ISO 31000: Gestión del riesgo* (2018) · fuente primaria — **aporta a esta clase:** el riesgo residual aceptado de forma explícita y documentada. **Dónde buscarlo:** la cláusula sobre tratamiento del riesgo. **Acceso:** de pago. Registra edición y páginas consultadas en tu nota de lectura.
+- Kathleen M. Eisenhardt — [*Agency Theory: An Assessment and Review (Academy of Management Review)*](https://doi.org/10.2307/258191) (1989) · DOI 10.2307/258191 — **aporta a esta clase:** el contrato entre principal y agente se elige entre pagar por comportamiento supervisado o por resultado, según la información disponible, el riesgo del agente y la incertidumbre del resultado. **Dónde buscarlo:** el apartado de propuestas sobre contratos basados en comportamiento y en resultados. **Acceso:** acceso limitado. Registra edición y páginas consultadas en tu nota de lectura.
 
 **Estándar pedagógico del programa:** Susan A. Ambrose et al. — [*How Learning Works*](https://openlibrary.org/isbn/9780470484104) (2010); Peter C. Brown, Henry L. Roediger III y Mark A. McDaniel — [*Make It Stick*](https://openlibrary.org/isbn/9780674419377) (2014); Grant Wiggins y Jay McTighe — [*Understanding by Design*](https://openlibrary.org/isbn/9781416600350) (2005, 2.ª ed.); Anders Ericsson y Robert Pool — [*Peak*](https://openlibrary.org/isbn/9781473513143) (2016); William Ellet — [*The Case Study Handbook*](https://openlibrary.org/isbn/9781633696150) (2018, ed. revisada).
 

@@ -2,7 +2,7 @@
 
 # Bibliografía
 
-110 obras de referencia. El repositorio **no distribuye** ninguna de ellas: cita, contrasta y enseña a usarlas de forma selectiva. El acceso debe obtenerse por biblioteca, editorial, librería o suscripción legítima.
+119 obras de referencia. El repositorio **no distribuye** ninguna de ellas: cita, contrasta y enseña a usarlas de forma selectiva. El acceso debe obtenerse por biblioteca, editorial, librería o suscripción legítima.
 
 ## Cómo se usa la bibliografía en este programa
 
@@ -25,6 +25,7 @@ Las normas chilenas son la excepción: se leen completas y gratis, y cada clase 
 |---|---|---|---|
 | Byron Sharp — *How Brands Grow* (2010) | evidencia empírica sobre penetración, disponibilidad mental y física y crecimiento de marcas | 7 clases | [9780195573565](https://openlibrary.org/isbn/9780195573565) |
 | Jenni Romaniuk y Byron Sharp — *How Brands Grow: Part 2* (2015) | activos distintivos de marca, alcance y aplicación de las leyes empíricas a mercados emergentes | 10 clases | [9780195596267](https://openlibrary.org/isbn/9780195596267) |
+| Anne T. Coughlan, Erin Anderson, Louis W. Stern y Adel I. El-Ansary — *Marketing Channels* (2001, 6.ª ed.) | diseño de canales por flujos de servicio, reparto de funciones, poder y conflicto | 22.07 | [9780130338426](https://openlibrary.org/isbn/9780130338426) |
 | Philip Kotler, Kevin Lane Keller y Alexander Chernev — *Marketing Management* (2021, 16.ª ed.) | estructura canónica del marketing: análisis, STP, mezcla comercial y gestión de la demanda | 21 clases | [9780136708643](https://openlibrary.org/isbn/9780136708643) |
 | Theodore Levitt — *Marketing Myopia (Harvard Business Review)* (1960) | definir el negocio por el trabajo del cliente y no por el producto que se fabrica | 01.03 | [fuente primaria](https://hbr.org/2004/07/marketing-myopia) |
 | Al Ries y Jack Trout — *Positioning: The Battle for Your Mind* (2001, ed. revisada) | posicionamiento como lugar en la mente del cliente y no como declaración interna | 11 clases | [9780071359160](https://openlibrary.org/isbn/9780071359160) |
@@ -40,6 +41,7 @@ Las normas chilenas son la excepción: se leen completas y gratis, y cada clase 
 | Michael E. Porter — *Competitive Strategy* (1980) | estructura de industria, fuerzas competitivas y elección de una posición defendible | 18 clases | [9780029253601](https://openlibrary.org/isbn/9780029253601) |
 | Geoffrey A. Moore — *Crossing the Chasm* (2014, 3.ª ed.) | adopción tecnológica, beachhead market y el abismo entre visionarios y pragmáticos | 25 clases | [9780062293008](https://openlibrary.org/isbn/9780062293008) |
 | Richard Rumelt — *Good Strategy / Bad Strategy* (2011) | diagnóstico, política rectora y acción coherente frente a la estrategia decorativa | 20 clases | [9781846684807](https://openlibrary.org/isbn/9781846684807) |
+| Oliver E. Williamson — *The Economic Institutions of Capitalism* (1985) | costos de transacción para decidir entre mercado, contrato relacional e integración | 15.11 | [9780029348208](https://openlibrary.org/isbn/9780029348208) |
 | Peter F. Drucker — *The Practice of Management* (1954) | el propósito de una empresa es crear un cliente; marketing e innovación como funciones centrales | 01.01 | [9780060110956](https://openlibrary.org/isbn/9780060110956) |
 | Ronald K. Mitchell, Bradley R. Agle y Donna J. Wood — *Toward a Theory of Stakeholder Identification and Salience (Academy of Management Review)* (1997) | prominencia de cada parte interesada según poder, legitimidad y urgencia | 23.13 | [10.5465/amr.1997.9711022105](https://doi.org/10.5465/amr.1997.9711022105) |
 | Michael E. Porter — *What Is Strategy? (Harvard Business Review)* (1996) | estrategia como sistema de actividades coherentes y elección explícita de qué no hacer | 6 clases | [fuente primaria](https://hbr.org/1996/11/what-is-strategy) |
@@ -210,6 +212,7 @@ Las normas chilenas son la excepción: se leen completas y gratis, y cada clase 
 
 | Obra | Lente que aporta | Clases que la usan | Dónde |
 |---|---|---|---|
+| Kathleen M. Eisenhardt — *Agency Theory: An Assessment and Review (Academy of Management Review)* (1989) | elección entre contratos por comportamiento y por resultado según información, riesgo e incertidumbre | 10.09 | [10.2307/258191](https://doi.org/10.2307/258191) |
 | Jim Collins — *Good to Great* (2001) | disciplina, personas correctas y concepto del erizo aplicados a la ejecución comercial | 10 clases | [9780066620992](https://openlibrary.org/isbn/9780066620992) |
 | Andrew S. Grove — *High Output Management* (1983) | output gerencial, indicadores adelantados y reuniones como herramienta de producción | 41 clases | [9780394532349](https://openlibrary.org/isbn/9780394532349) |
 | John Doerr — *Measure What Matters* (2018) | OKR como sistema de foco, alineamiento y seguimiento | 9 clases | [9780525536222](https://openlibrary.org/isbn/9780525536222) |
@@ -217,6 +220,7 @@ Las normas chilenas son la excepción: se leen completas y gratis, y cada clase 
 | Robert S. Kaplan y David P. Norton — *The Balanced Scorecard* (1996) | traducción de la estrategia en indicadores causalmente conectados | 15 clases | [9780875846514](https://openlibrary.org/isbn/9780875846514) |
 | Andris A. Zoltners, Prabhakant Sinha y Sally E. Lorimer — *The Complete Guide to Sales Force Incentive Compensation* (2006) | diseño de cuotas, territorios e incentivos sin efectos perversos | 12 clases | [9780814473245](https://openlibrary.org/isbn/9780814473245) |
 | Patrick Lencioni — *The Five Dysfunctions of a Team* (2002) | confianza, conflicto productivo, compromiso, accountability y resultados | 7 clases | [9780787960759](https://openlibrary.org/isbn/9780787960759) |
+| Michael C. Jensen y William H. Meckling — *Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure (Journal of Financial Economics)* (1976) | relación de agencia y costos de vigilancia, garantía y pérdida residual al delegar la venta | 23.02 | [10.1016/0304-405X(76)90026-X](https://doi.org/10.1016/0304-405X(76)90026-X) |
 
 ## Inteligencia artificial
 
@@ -231,13 +235,18 @@ Las normas chilenas son la excepción: se leen completas y gratis, y cada clase 
 | Obra | Lente que aporta | Clases que la usan | Dónde |
 |---|---|---|---|
 | U.S. Attorney's Office, Southern District of New York — *Co-Founder of OneCoin Sentenced to 20 Years in Prison* (2023) | promesas de producto e incentivos de captación acreditados en una condena | 22.06, 23.05 | [fuente primaria](https://www.justice.gov/usao-sdny/pr/co-founder-multibillion-dollar-cryptocurrency-scheme-onecoin-sentenced-20-years-prison) |
+| Naciones Unidas (CNUDMI/UNCITRAL) — *Convención de las Naciones Unidas sobre los Contratos de Compraventa Internacional de Mercaderías (Viena, 1980)* (1980) | régimen uniforme de la compraventa internacional de mercaderías | 22.10 | [fuente primaria](https://uncitral.un.org/en/texts/salegoods/conventions/sale_of_goods/cisg) |
+| Consejo de las Comunidades Europeas — *Directiva 86/653/CEE relativa a los agentes comerciales independientes* (1986) | marco comparado de la relación entre agente y mandante, incluida la indemnización por clientela | 22.06 | [fuente primaria](https://eur-lex.europa.eu/eli/dir/1986/653/oj) |
 | Corte de Apelaciones del Segundo Circuito de Estados Unidos — *Estados Unidos contra Bankman-Fried, 24-961-cr* (2026) | afirmaciones sobre custodia y trato a Alameda contrastadas con prueba y revisión judicial | 13.14 | [fuente primaria](https://ww3.ca2.uscourts.gov/decisions/OPN/24-961_opn.pdf) |
 | U.S. Attorney's Office, Southern District of New York — *Founder of Celsius Sentenced to 12 Years for Fraud and Market Manipulation* (2025) | promesas de seguridad, liquidez y comunicación previa al bloqueo de retiros | 14.13 | [fuente primaria](https://www.justice.gov/usao-sdny/pr/founder-celsius-sentenced-12-years-fraud-and-market-manipulation) |
+| G20 y OCDE — *G20/OECD High-Level Principles on Financial Consumer Protection* (2022) | estándar internacional de trato justo, transparencia, conflictos de interés e intermediarios financieros | 23.12 | [fuente primaria](https://www.oecd.org/en/publications/g20-oecd-high-level-principles-on-financial-consumer-protection-2022_48cc3df0-en.html) |
 | ISO — *ISO 31000: Gestión del riesgo* (2018) | vocabulario y proceso de gestión de riesgo aplicable a decisiones comerciales | 8 clases | pendiente |
+| Cámara de Comercio Internacional (ICC) — *Incoterms 2020: reglas para el uso de términos comerciales internacionales* (2020) | reparto de tareas, costos y riesgos de la entrega entre vendedor y comprador | 22.12 | [fuente primaria](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) |
 | Fiscalía de Chile — *Por dos delitos formalizan a ex gerente de AC Inversions* (2016) | formalización y alegaciones para practicar estado procesal sin tratarlas como condena | 06.10 | [fuente primaria](https://www.fiscaliadechile.cl/actualidad/noticias/regionales/por-dos-delitos-formalizan-ex-gerente-de-ac-inversions) |
 | Comisión de Bolsa y Valores de Estados Unidos (SEC) — *Terraform y Kwon pagarán 4.500 millones de dólares tras veredicto por fraude* (2024) | explicación del mecanismo y evidencia exigible antes de prometer estabilidad | 24.12 | [fuente primaria](https://www.sec.gov/newsroom/press-releases/2024-73) |
 | U.S. Attorney's Office, Southern District of New York — *United States v. Bernard L. Madoff and Related Cases* (2009) | declaración de culpabilidad y sentencia como contraste entre confianza y verificación | 02.10 | [fuente primaria](https://www.justice.gov/usao-sdny/programs/victim-witness-services/united-states-v-bernard-l-madoff-and-related-cases) |
 | Cathy O'Neil — *Weapons of Math Destruction* (2016) | daños de los modelos opacos a escala y necesidad de auditoría | 16 clases | [9780141985428](https://openlibrary.org/isbn/9780141985428) |
+| Consumer Financial Protection Bureau (CFPB) — *Wells Fargo Bank, N.A. (acción de cumplimiento 2016-CFPB-0015)* (2016) | caso documental de metas de venta, incentivos y cuentas posiblemente no autorizadas | 23.05 | [fuente primaria](https://www.consumerfinance.gov/policy-compliance/enforcement/actions/wells-fargo-bank-2016/) |
 
 ## Pedagogía (estándar del programa)
 

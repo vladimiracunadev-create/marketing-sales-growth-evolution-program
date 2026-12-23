@@ -14,14 +14,14 @@
 | Evaluaciones de parte | 24 | 24 | OK |
 | Casos extendidos | 24 | 24 | OK |
 | Proyectos integradores | 12 | 12 | OK |
-| Documentos de docs/ | 28 | 20 | OK |
+| Documentos de docs/ | 31 | 20 | OK |
 | Notebooks | 8 | 8 | OK |
 | Conjuntos de datos | 5 | 5 | OK |
-| Obras en bibliografía | 110 | 90 | OK |
+| Obras en bibliografía | 119 | 90 | OK |
 
-**Palabras de contenido curricular:** 1.842.792
+**Palabras de contenido curricular:** 1.853.224
 
-**Páginas HTML generadas:** 678 · **Módulos de prueba:** 10 · **Plantillas:** 21
+**Páginas HTML generadas:** 703 · **Módulos de prueba:** 13 · **Plantillas:** 27
 
 ## Verificaciones automatizadas
 

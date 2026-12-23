@@ -541,8 +541,13 @@ from spec.roles_b import ROLES_B  # noqa: E402
 
 ROLES = ROLES + ROLES_B
 
+# Tercer bloque: intermediación comercial y canales.
+from spec.roles_c import ROLES_C  # noqa: E402
+
+ROLES = ROLES + ROLES_C
+
 FAMILIAS = ["Analítica", "Marketing", "Growth", "Adquisición", "Ventas",
-            "Retención", "Operación de ingresos", "Dirección"]
+            "Retención", "Operación de ingresos", "Dirección", "Intermediación y canales"]
 
 
 def por_slug(slug):

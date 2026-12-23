@@ -1,0 +1,7 @@
+registro_id,fecha,situacion,partes_involucradas,interes_en_conflicto,riesgo_para_el_cliente,divulgacion_realizada,decision,responsable_revision
+CI01,2024-03-04,Comision mayor por un producto menos conveniente,Representante y cliente,Ingreso del representante,Cliente paga mas por menor beneficio,Si,Recomendar el producto conveniente y declarar la comision,Direccion comercial
+CI02,2024-03-18,Representacion de dos proveedores competidores,Representante y dos proveedores,Lealtad dividida,Informacion confidencial cruzada,Si,Declinar una de las representaciones,Direccion comercial
+CI03,2024-04-02,Regalo de un proveedor antes de una seleccion,Representante y proveedor,Beneficio personal,Seleccion sesgada,No,Devolver el regalo y repetir la seleccion con otro evaluador,Cumplimiento
+CI04,2024-04-22,Cliente sin capacidad de pago solicita un credito,Cliente y entidad financiera,Meta de colocacion,Sobreendeudamiento,Si,Rechazar la venta y documentar los motivos,Jefatura de riesgo
+CI05,2024-05-07,Bono por volumen que incentiva ventas con alta devolucion,Representante y empresa,Meta de ventas,Venta inadecuada al cliente,No,Ajustar el esquema con reversion de comision,Direccion comercial
+CI06,2024-05-28,Referido de un familiar que es parte de la seleccion,Representante y proveedor,Relacion personal,Seleccion no imparcial,Si,Excluir al representante de la evaluacion,Cumplimiento

@@ -78,7 +78,7 @@ CLASES = [
             "Las definiciones muy detalladas producen rigidez y comportamiento defensivo. El objetivo es "
             "eliminar la ambigüedad crítica, no describir cada tarea."
         ),
-        libros=["grove", "lencioni", "zoltners", "roberge"],
+        libros=["grove", "lencioni", "zoltners", "roberge", "jensen-meckling"],
         error=("Dejar indicadores con responsabilidad compartida",
                "Asigna un dueño único a cada indicador y declara quiénes contribuyen sin responder por él."),
     ),
@@ -201,7 +201,7 @@ CLASES = [
             "Un esquema con demasiados componentes deja de orientar el comportamiento porque nadie entiende "
             "qué maximiza. La simplicidad tiene valor propio."
         ),
-        libros=["zoltners", "grove", "roberge", "doj-onecoin-greenwood"],
+        libros=["zoltners", "grove", "roberge", "doj-onecoin-greenwood", "cfpb-wells-2016"],
         error=("Compensar sólo ingreso firmado",
                "Incorpora contrapesos de margen y permanencia, y verifica que el esquema siga siendo comprensible."),
     ),
@@ -482,7 +482,7 @@ CLASES = [
             "Una cultura estricta sin criterio produce parálisis y ocultamiento. Debe existir un mecanismo "
             "para plantear casos límite sin costo para quien los plantea."
         ),
-        libros=["lencioni", "collins", "cialdini", "oneil"],
+        libros=["lencioni", "collins", "cialdini", "oneil", "oecd-fcp"],
         error=("Premiar un resultado obtenido cruzando una línea",
                "Actúa visiblemente ante el primer caso: la ausencia de consecuencia es la política real."),
     ),

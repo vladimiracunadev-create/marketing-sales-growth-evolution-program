@@ -22,16 +22,16 @@ Esta clase existe porque el error que corrige es caro y frecuente en operaciones
 
 > **Pregunta rectora de la parte:** ¿Qué debe existir para que el resultado no dependa de que yo esté en cada reunión?
 
-Los conceptos que estructuran la sesión son **resultado del rol**, **derecho de decisión**, **interfaz de coordinación** y **ambigüedad de responsabilidad**. No se estudian como lista de vocabulario: cada uno debe producir una predicción distinta sobre lo que ocurriría en la operación.
+Los conceptos que estructuran la sesión son **resultado del rol**, **derecho de decisión**, **interfaz de coordinación**, **ambigüedad de responsabilidad**, **agente comercial**, **comisionista**, **distribuidor**, **principal** y **riesgo de la operación**. No se estudian como lista de vocabulario: cada uno debe producir una predicción distinta sobre lo que ocurriría en la operación.
 
 ## 📚 Resultados de aprendizaje
 
 Al terminar esta clase serás capaz de:
 
-1. **Distinguir** `resultado del rol`, `derecho de decisión`, `interfaz de coordinación` y `ambigüedad de responsabilidad` por sus observables y no por su definición memorizada.
+1. **Distinguir** `resultado del rol`, `derecho de decisión`, `interfaz de coordinación`, `ambigüedad de responsabilidad`, `agente comercial`, `comisionista`, `distribuidor`, `principal` y `riesgo de la operación` por sus observables y no por su definición memorizada.
 2. **Explicar** por qué esas distinciones cambian una decisión concreta dentro de **Dirección comercial: CMO, VP Sales y CRO**.
 3. **Aplicar** la secuencia **definir el resultado medible de cada rol → declarar los derechos de decisión → mapear las interfaces de coordinación → identificar resultados sin dueño único → revisar la definición cuando cambia la estructura** conservando supuestos, alternativas descartadas y trazabilidad.
-4. **Operacionalizar** **resultados con dueño único**, **decisiones escaladas innecesariamente** y **conflictos de responsabilidad** indicando numerador, denominador, ventana, fuente y uso permitido.
+4. **Operacionalizar** **resultados con dueño único**, **decisiones escaladas innecesariamente**, **conflictos de responsabilidad** y **ingreso neto retenido por canal de intermediación** indicando numerador, denominador, ventana, fuente y uso permitido.
 5. **Resolver** el caso con al menos dos opciones defendibles y un criterio explícito de detención.
 6. **Contrastar** dos obras de la lectura comparada y señalar dónde entregan recomendaciones distintas.
 
@@ -54,6 +54,11 @@ Al terminar esta clase serás capaz de:
 | **derecho de decisión** | conjunto de decisiones que el rol puede tomar sin autorización | Construye un caso límite donde el concepto se confunde con el anterior. |
 | **interfaz de coordinación** | personas o equipos con quienes el rol debe coordinar por diseño | Indica qué dato tendrías que ver para afirmarlo en una reunión de comité. |
 | **ambigüedad de responsabilidad** | situación en que un resultado no tiene un dueño único | Traduce el concepto en una pregunta que puedas hacerle a un cliente real. |
+| **agente comercial** | persona o empresa independiente que promueve y negocia operaciones en nombre de un principal de forma estable, sin comprar la mercadería | Da un hecho compatible con la definición y otro que la refute. |
+| **comisionista** | quien ejecuta operaciones por cuenta de otro, a menudo en nombre propio, y cobra una comisión por el encargo | Explica qué decisión cambiaría si el concepto estuviera ausente. |
+| **distribuidor** | empresa que compra para revender, asume inventario y riesgo de crédito y fija su propio precio de venta | Construye un caso límite donde el concepto se confunde con el anterior. |
+| **principal** | empresa que encarga la comercialización y responde por el producto, el precio y el cumplimiento frente al cliente | Indica qué dato tendrías que ver para afirmarlo en una reunión de comité. |
+| **riesgo de la operación** | pérdida posible por impago, devolución, inventario o variación de precio y cambio; define quién es intermediario y quién es revendedor | Traduce el concepto en una pregunta que puedas hacerle a un cliente real. |
 
 Una definición que no produce predicciones observables sigue siendo demasiado vaga para dirigir. Si dos personas del equipo aplican la misma definición a un caso y clasifican distinto, la definición todavía no es operacional.
 
@@ -113,7 +118,7 @@ Ficha de medición obligatoria para **resultados con dueño único**: `indicador
 
 Roles muy definidos aportan claridad y pueden producir rigidez y zonas de nadie —lo que no está en ninguna descripción no lo hace nadie—. Roles amplios cubren todo y diluyen la responsabilidad. La salida práctica es definir con precisión los resultados y las decisiones, y dejar las tareas con más flexibilidad.
 
-**Lo que aporta la fuente.** Mark Roberge — *The Sales Acceleration Formula* (2015) aporta el criterio para pesar el intercambio: la formación estandarizada con certificación por componente (los capítulos sobre la fórmula de entrenamiento). Úsalo para construir una matriz `beneficio esperado / costo / reversibilidad / afectado / señal temprana`. La evidencia **conflictos de responsabilidad** ayuda a detectar si el intercambio está ocurriendo como se esperaba, pero no elimina la obligación de observar efectos laterales fuera del indicador principal.
+**Lo que aporta la fuente.** Mark Roberge — *The Sales Acceleration Formula* (2015) aporta el criterio para pesar el intercambio: la formación estandarizada con certificación por componente (los capítulos sobre la fórmula de entrenamiento). Úsalo para construir una matriz `beneficio esperado / costo / reversibilidad / afectado / señal temprana`. La evidencia **ingreso neto retenido por canal de intermediación** ayuda a detectar si el intercambio está ocurriendo como se esperaba, pero no elimina la obligación de observar efectos laterales fuera del indicador principal.
 
 Haz un *pre-mortem*: supón que la opción recomendada fracasó a los seis meses y enumera tres mecanismos que lo expliquen. Al menos uno debe provenir de un efecto de segundo orden asociado a **ambigüedad de responsabilidad** y otro de un supuesto del caso que nunca fue validado.
 
@@ -133,6 +138,70 @@ Sintetizar roles y responsabilidades no consiste en sumar definiciones. Empieza 
 
 Esa disciplina permite que una revisión posterior distinga una mala decisión de un mal resultado. Sin ella, el equipo reescribe la historia después de conocer el desenlace y no aprende nada transferible. Una síntesis correcta indica qué evidencia falta y qué decisión se posterga hasta obtenerla.
 
+## 🧠 Ampliación integral
+
+Esta subsección profundiza una brecha transversal sin crear una clase nueva ni repetir el desarrollo completo en otras partes. Sus referencias cruzadas indican dónde se reutiliza.
+
+### Eje V — Roles comerciales de intermediación: agente, comisionista, representante y distribuidor
+
+Un rol comercial de intermediación se distingue por cuatro preguntas y no por su nombre de cargo: quién contrata con el cliente final, quién es dueño de la mercadería, quién asume el riesgo de impago o devolución y cómo se remunera. El agente promueve y negocia, pero el contrato lo firma el principal; el comisionista ejecuta por encargo; el distribuidor compra y revende con su propio margen; el ejecutivo en nómina vende con sueldo y variable dentro de una relación laboral. Confundirlos produce errores de diseño: pagar margen a quien sólo debía cobrar comisión, o pedir lealtad de empleado a un agente independiente.
+
+La clase 02 describe roles dentro de la organización comercial; esta ampliación agrega los roles que operan afuera de la nómina o en su frontera. La especialización de intermediación desarrolla el mapa completo de veinte profesiones, sus modalidades y herramientas; aquí basta una regla de decisión: elegir el rol según el control que se necesita, el riesgo que se quiere transferir y la capacidad real de cada parte. La calificación jurídica de una relación depende del contrato y de los hechos, no de la etiqueta; el programa integral-legal-studies-program trata ese análisis y debe consultarse antes de formalizar un esquema.
+
+El rol también determina la información que se comparte y la supervisión posible. Un agente independiente organiza su tiempo y puede representar a otros principales, por lo que la empresa no puede imponer horarios ni exigir exclusividad sin pactarla; un empleado sí responde a instrucciones. Cuando la empresa quiere control de agenda y exclusividad de hecho sobre una persona pagada sólo por comisión, el esquema se vuelve riesgoso y debe revisarse antes de operar. Un buen diseño deja por escrito alcance, territorio, productos, límites de autoridad y cómo se resuelven los conflictos.
+
+#### Marco de decisión
+
+| Dimensión | Definición aplicada | Decisión o prueba |
+|---|---|---|
+| **Quién contrata con el cliente** | principal, agente o distribuidor | verificar en el contrato y en la factura quién figura como vendedor |
+| **Propiedad y riesgo** | quién compra y quién soporta inventario, impago y devolución | asignar riesgo a la parte que mejor puede controlarlo |
+| **Remuneración** | comisión, margen, honorario o sueldo con variable | comparar costo total por unidad vendida y por canal |
+| **Autonomía y exclusividad** | grado de control sobre agenda y competidores | pactar por escrito; no imponer por costumbre |
+| **Derivación experta** | calificación jurídica o regulatoria del esquema | consultar integral-legal-studies-program antes de formalizar |
+
+#### Actividad aplicada y solución razonada
+
+**Consigna.** Ruta Andina quiere vender 40 licencias anuales de su software de agenda a CLP 120.000 cada una en una región nueva. Compara tres esquemas: agente independiente con comisión de 10 % sobre venta neta, comisionista con 10 % y distribuidor que compra a CLP 90.000 y revende a CLP 120.000. Calcula lo que recibe cada intermediario y decide cuál conviene si el principal quiere conservar la relación con el cliente.
+
+**Secuencia.** calcular la venta total y la remuneración de cada esquema → identificar quién contrata con el cliente y quién asume el riesgo → evaluar el control sobre la relación con el cliente → recomendar con condiciones y derivar dudas jurídicas.
+
+**Solución orientadora.** La venta total es 40 × 120.000 = CLP 4.800.000. El agente y el comisionista reciben 10 % = CLP 480.000; el distribuidor obtiene un margen de 30.000 por unidad, es decir CLP 1.200.000 (25 % del precio de venta), pero compra y asume inventario y cobranza. Si Ruta Andina quiere conservar el contacto con el cliente y el control del precio, conviene el agente: paga 480.000 sin transferir la relación. El distribuidor traslada riesgo de crédito y alcance regional a cambio de ceder precio final y cercanía con el cliente. La elección se condiciona a verificar la calificación jurídica del esquema y a documentar alcance, territorio y límites de autoridad.
+
+**Evidencia de aprendizaje.** tabla comparativa de tres esquemas con cifras, asignación de riesgo y recomendación con condiciones.
+
+**Rúbrica.** 30 % cálculo correcto de remuneración; 30 % asignación de riesgo y control; 25 % recomendación condicionada; 15 % derivación a la fuente jurídica.
+
+#### Fichas de medición
+
+**ingreso neto retenido por canal de intermediación**
+
+| Numerador | Denominador | Ventana | Fuente | Responsable |
+|---|---|---|---|---|
+| ingreso neto del principal después de comisiones o márgenes cedidos | venta bruta atribuida al canal | mensual y por trimestre | ERP, contratos y registro de comisiones | Dirección comercial |
+
+- **Lectura permitida:** compara cuánto del precio queda en la empresa según el rol usado.
+- **Limitación:** no incorpora costo de servicio ni valor de la relación con el cliente.
+
+#### IA como apoyo, con control humano
+
+- **Objetivo:** comparar esquemas de intermediación y detectar vacíos de un borrador de política.
+- **Datos necesarios:** descripciones anonimizadas de roles, cifras sintéticas y reglas internas, sin contratos reales ni datos de terceros.
+- **Prompt reproducible:** `Compara estos tres esquemas por contratante frente al cliente, propiedad de la mercadería, riesgo de impago y remuneración. No emitas una calificación jurídica ni cites normas; lista preguntas que debe revisar un abogado.`
+- **Resultado esperado:** tabla de comparación y lista de preguntas abiertas.
+- **Validación humana:** el responsable comercial rehace los cálculos y un abogado revisa cualquier calificación del vínculo.
+- **Riesgos:** calificaciones jurídicas sin base, cifras no recalculadas y supuestos silenciosos.
+- **Límites:** La salida es una hipótesis de trabajo; no constituye investigación, predicción ni decisión validada por sí sola.
+- **Alternativa sin IA:** comparación en hoja de cálculo y revisión por pares.
+
+#### Transferencia y continuidad
+
+**Contextos de transferencia:** agente de ventas independiente en una región nueva; representante de fabricantes con varias líneas; distribuidor mayorista; comisionista de un marketplace.
+
+**Conocimientos previos y referencias cruzadas:** [23.01 · Diseño de la organización comercial](../part-23-direccion-comercial-cmo-vp-sales-y-cro/class-01-diseno-de-la-organizacion-comercial.md) · [23.05 · Compensación e incentivos](../part-23-direccion-comercial-cmo-vp-sales-y-cro/class-05-compensacion-e-incentivos.md) · [22.07 · Canales directos e indirectos](../part-22-go-to-market-canales-y-expansion/class-07-canales-directos-e-indirectos.md) · [10.09 · Términos y condiciones](../part-10-negociacion-comercial/class-09-terminos-y-condiciones.md).
+
+**Especialización que desarrolla este eje:** [Intermediación comercial, representación, distribución y venta especializada](../specializations/intermediacion-comercial-y-venta-especializada/README.md).
+
 ## 📚 Lectura comparada
 
 No se pide leer las obras completas. Para cada una se indica **qué idea concreta** sostiene esta clase, **dónde buscarla** y **qué pregunta** esa idea le hace a tu propio diagnóstico. La lectura termina cuando puedes responder esa pregunta con evidencia del caso.
@@ -143,6 +212,7 @@ No se pide leer las obras completas. Para cada una se indica **qué idea concret
 | Patrick Lencioni — *The Five Dysfunctions of a Team* (2002) | La responsabilidad entre pares como mecanismo más fuerte que la supervisión | El nivel de accountability del modelo | ¿Qué debería observarse en **derecho de decisión** si aquí opera «la responsabilidad entre pares como mecanismo más fuerte que la supervisión»? ¿Y qué observación lo desmentiría en este caso? |
 | Andris A. Zoltners, Prabhakant Sinha y Sally E. Lorimer — *The Complete Guide to Sales Force Incentive Compensation* (2006) | Los efectos no deseados que produce cada estructura de incentivo | Los capítulos sobre diseño de planes de compensación | ¿Qué debería observarse en **interfaz de coordinación** si aquí opera «los efectos no deseados que produce cada estructura de incentivo»? ¿Y qué observación lo desmentiría en este caso? |
 | Mark Roberge — *The Sales Acceleration Formula* (2015) | La formación estandarizada con certificación por componente | Los capítulos sobre la fórmula de entrenamiento | ¿Qué debería observarse en **ambigüedad de responsabilidad** si aquí opera «la formación estandarizada con certificación por componente»? ¿Y qué observación lo desmentiría en este caso? |
+| Michael C. Jensen y William H. Meckling — *Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure (Journal of Financial Economics)* (1976) | Quien delega en un agente asume costos de agencia —vigilancia del principal, garantías del agente y pérdida residual— porque los intereses de ambos no coinciden | Las secciones donde el artículo define la relación de agencia y descompone sus costos | ¿Qué debería observarse en **agente comercial** si aquí opera «quien delega en un agente asume costos de agencia —vigilancia del principal, garantías del agente y pérdida residual— porque los intereses de ambos no coinciden»? ¿Y qué observación lo desmentiría en este caso? |
 
 **Después de leer, escribe una discrepancia real.** Al menos dos de estas obras entregan recomendaciones que no coinciden cuando se aplican al mismo caso; identifica cuáles y qué condición del caso decide a favor de una. Si no encuentras la discrepancia, es señal de que leíste buscando confirmación.
 
@@ -158,9 +228,9 @@ La lectura se evalúa por **uso**, no por cantidad de páginas. La nota de lectu
 
 **Paso 3 — Mapear las interfaces de coordinación.** El riesgo de este paso es cerrar demasiado rápido alrededor de **interfaz de coordinación**. Antes de concluir, el equipo enumera dos explicaciones alternativas del mismo patrón y revisa si **conflictos de responsabilidad** logra distinguirlas. Si no lo logra, hace falta otra evidencia y así debe quedar registrado.
 
-**Paso 4 — Identificar resultados sin dueño único.** Con **ambigüedad de responsabilidad** ya delimitado, la pregunta pasa a ser de consecuencia: qué cambia en la operación, en la caja y en la carga del equipo. **resultados con dueño único** entrega la lectura cuantitativa; el juicio sobre el costo de oportunidad sigue siendo humano y debe quedar firmado.
+**Paso 4 — Identificar resultados sin dueño único.** Con **ambigüedad de responsabilidad** ya delimitado, la pregunta pasa a ser de consecuencia: qué cambia en la operación, en la caja y en la carga del equipo. **ingreso neto retenido por canal de intermediación** entrega la lectura cuantitativa; el juicio sobre el costo de oportunidad sigue siendo humano y debe quedar firmado.
 
-**Paso 5 — Revisar la definición cuando cambia la estructura.** El cierre exige compromiso: responsable, fecha, umbral de éxito y condición de detención asociados a **resultado del rol**. **decisiones escaladas innecesariamente** se convierte en la señal de seguimiento y se acuerda con qué frecuencia se revisa y quién puede declarar el fracaso sin costo político.
+**Paso 5 — Revisar la definición cuando cambia la estructura.** El cierre exige compromiso: responsable, fecha, umbral de éxito y condición de detención asociados a **agente comercial**. **resultados con dueño único** se convierte en la señal de seguimiento y se acuerda con qué frecuencia se revisa y quién puede declarar el fracaso sin costo político.
 
 **Síntesis.** La recomendación termina con responsable, fecha, evidencia de éxito y señal de detención. Omitir cualquiera de esas cuatro piezas convierte el análisis en opinión difícil de auditar.
 
@@ -214,7 +284,7 @@ Cada paso indica qué hacer, con qué material y cómo saber que está terminado
 |---|---|---|
 | Usar **resultado del rol** y **derecho de decisión** como sinónimos | Se perdió la distinción entre «output medible por el que la persona responde» y «conjunto de decisiones que el rol puede tomar sin autorización» | Vuelve a los observables y exige una señal distinta para cada concepto. |
 | Empezar por «revisar la definición cuando cambia la estructura» | Se saltó «definir el resultado medible de cada rol»: la solución llegó antes que el diagnóstico | Reconstruye la cadena completa y marca el primer supuesto no demostrado. |
-| Optimizar sólo **resultados con dueño único** | La métrica local reemplazó al resultado del sistema | Contrástala con **conflictos de responsabilidad** y explicita el costo de oportunidad. |
+| Optimizar sólo **resultados con dueño único** | La métrica local reemplazó al resultado del sistema | Contrástala con **ingreso neto retenido por canal de intermediación** y explicita el costo de oportunidad. |
 | Dejar indicadores con responsabilidad compartida | Error específico de esta clase | Asigna un dueño único a cada indicador y declara quiénes contribuyen sin responder por él. |
 | No fijar revisión | La decisión se vuelve permanente por inercia | Define responsable, fecha, señal de éxito y condición de detención. |
 
@@ -237,7 +307,7 @@ No encontrarás aquí las respuestas: encontrarás **qué tiene que contener** u
 | 2 | Dos observaciones concretas: una que confirmaría **interfaz de coordinación** y otra que te obligaría a abandonarlo. Una respuesta sin condición de refutación no es suficiente. |
 | 3 | El dato faltante debe ser nombrable y obtenible: qué se mide, quién lo tiene y en cuánto tiempo. «Faltan datos» no cuenta como respuesta. |
 | 4 | Debes distinguir asociación de causa y proponer al menos una explicación alternativa del mismo movimiento de **resultados con dueño único**. |
-| 5 | Identifica la condición del caso que decide entre ambas obras. Basta con que sea una: la respuesta correcta no es «depende», sino «depende de esto, y aquí ocurre así». Ancla el contraste en *High Output Management* y *The Sales Acceleration Formula*. |
+| 5 | Identifica la condición del caso que decide entre ambas obras. Basta con que sea una: la respuesta correcta no es «depende», sino «depende de esto, y aquí ocurre así». Ancla el contraste en *High Output Management* y *Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure (Journal of Financial Economics)*. |
 | 6 | Describe la decisión equivocada concreta —qué se haría de más o de menos— y quién pagaría el costo. Un límite que no produce una decisión distinta no está operando como límite. |
 
 Si tres o más respuestas no alcanzan el criterio, no sigas a la clase siguiente: repite el desarrollo con el caso en la mano. Avanzar con la definición floja es lo que produce, más adelante, decisiones que nadie puede auditar.
@@ -259,7 +329,7 @@ La regla del programa es simple: **la fuente oficial manda sobre el material ped
 Guarda en `evidence/P23-C02-roles-y-responsabilidades/`:
 
 - `decision-brief.md` — problema, evidencia, alternativas, recomendación y gobierno.
-- `ficha-metricas.md` — definición operacional de **resultados con dueño único**, **decisiones escaladas innecesariamente** y **conflictos de responsabilidad** con fuente, ventana y lectura prohibida.
+- `ficha-metricas.md` — definición operacional de **resultados con dueño único**, **decisiones escaladas innecesariamente**, **conflictos de responsabilidad** y **ingreso neto retenido por canal de intermediación** con fuente, ventana y lectura prohibida.
 - `nota-de-lectura.md` — dos fuentes contrastadas con edición y páginas consultadas.
 - `red-team.md` — la objeción más fuerte a tu recomendación y el dato que la invalidaría.
 
@@ -288,6 +358,7 @@ Aquí conviene separar dos cosas que suelen ir juntas y no son lo mismo.
 - Patrick Lencioni — [*The Five Dysfunctions of a Team*](https://openlibrary.org/isbn/9780787960759) (2002) · ISBN 9780787960759 — **aporta a esta clase:** la responsabilidad entre pares como mecanismo más fuerte que la supervisión. **Dónde buscarlo:** el nivel de accountability del modelo. **Acceso:** comprar o biblioteca. Registra edición y páginas consultadas en tu nota de lectura.
 - Andris A. Zoltners, Prabhakant Sinha y Sally E. Lorimer — [*The Complete Guide to Sales Force Incentive Compensation*](https://openlibrary.org/isbn/9780814473245) (2006) · ISBN 9780814473245 — **aporta a esta clase:** los efectos no deseados que produce cada estructura de incentivo. **Dónde buscarlo:** los capítulos sobre diseño de planes de compensación. **Acceso:** comprar o biblioteca. Registra edición y páginas consultadas en tu nota de lectura.
 - Mark Roberge — [*The Sales Acceleration Formula*](https://openlibrary.org/isbn/9781119047018) (2015) · ISBN 9781119047018 — **aporta a esta clase:** la formación estandarizada con certificación por componente. **Dónde buscarlo:** los capítulos sobre la fórmula de entrenamiento. **Acceso:** comprar o biblioteca. Registra edición y páginas consultadas en tu nota de lectura.
+- Michael C. Jensen y William H. Meckling — [*Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure (Journal of Financial Economics)*](https://doi.org/10.1016/0304-405X(76)90026-X) (1976) · DOI 10.1016/0304-405X(76)90026-X — **aporta a esta clase:** quien delega en un agente asume costos de agencia —vigilancia del principal, garantías del agente y pérdida residual— porque los intereses de ambos no coinciden. **Dónde buscarlo:** las secciones donde el artículo define la relación de agencia y descompone sus costos. **Acceso:** acceso limitado. Registra edición y páginas consultadas en tu nota de lectura.
 
 **Estándar pedagógico del programa:** Susan A. Ambrose et al. — [*How Learning Works*](https://openlibrary.org/isbn/9780470484104) (2010); Peter C. Brown, Henry L. Roediger III y Mark A. McDaniel — [*Make It Stick*](https://openlibrary.org/isbn/9780674419377) (2014); Grant Wiggins y Jay McTighe — [*Understanding by Design*](https://openlibrary.org/isbn/9781416600350) (2005, 2.ª ed.); Anders Ericsson y Robert Pool — [*Peak*](https://openlibrary.org/isbn/9781473513143) (2016); William Ellet — [*The Case Study Handbook*](https://openlibrary.org/isbn/9781633696150) (2018, ed. revisada).
 

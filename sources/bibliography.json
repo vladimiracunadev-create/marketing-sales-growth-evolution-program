@@ -1072,6 +1072,28 @@
       "status": "verificada"
     },
     {
+      "id": "cfpb-wells-2016",
+      "type": "reference",
+      "authors": [
+        "Consumer Financial Protection Bureau (CFPB)"
+      ],
+      "title": "Wells Fargo Bank, N.A. (acción de cumplimiento 2016-CFPB-0015)",
+      "published": "2016",
+      "edition": "2016",
+      "authority": "Consumer Financial Protection Bureau, Estados Unidos",
+      "category": "etica",
+      "contribution": "caso documental de metas de venta, incentivos y cuentas posiblemente no autorizadas",
+      "cited_as": "Consumer Financial Protection Bureau (CFPB)",
+      "access": "abierta",
+      "locator": "https://www.consumerfinance.gov/policy-compliance/enforcement/actions/wells-fargo-bank-2016/",
+      "accessed": "2026-12-23",
+      "note": "Jurisdicción: Estados Unidos. Acción de cumplimiento del 08-09-2016, expediente 2016-CFPB-0015: más de dos millones de cuentas de depósito y tarjetas de crédito posiblemente no autorizadas; multa de 100 millones de dólares de la CFPB dentro de 185 millones en total. Uso: relación entre metas de venta, incentivos y supervisión; no se usa para atribuir intención a personas concretas.",
+      "used_in": [
+        "curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-05-compensacion-e-incentivos.md"
+      ],
+      "status": "verificada"
+    },
+    {
       "id": "chaffey",
       "type": "book",
       "authors": [
@@ -1268,6 +1290,30 @@
       "locator": "https://openlibrary.org/isbn/9781544331959",
       "used_in": [
         "curriculum/part-12-marketing-digital-y-adquisicion/class-07-social-media.md"
+      ],
+      "status": "verificada"
+    },
+    {
+      "id": "coughlan-channels",
+      "type": "book",
+      "authors": [
+        "Coughlan, Anne T.",
+        "Anderson, Erin",
+        "Stern, Louis W.",
+        "El-Ansary, Adel I."
+      ],
+      "title": "Marketing Channels",
+      "published": "2001",
+      "edition": "2001, 6.ª ed.",
+      "authority": "Prentice Hall",
+      "category": "marketing",
+      "contribution": "diseño de canales por flujos de servicio, reparto de funciones, poder y conflicto",
+      "cited_as": "Anne T. Coughlan, Erin Anderson, Louis W. Stern y Adel I. El-Ansary",
+      "access": "comercial",
+      "isbn13": "9780130338426",
+      "locator": "https://openlibrary.org/isbn/9780130338426",
+      "used_in": [
+        "curriculum/part-22-go-to-market-canales-y-expansion/class-07-canales-directos-e-indirectos.md"
       ],
       "status": "verificada"
     },
@@ -1621,6 +1667,28 @@
       "status": "verificada"
     },
     {
+      "id": "ec-agentes-86-653",
+      "type": "reference",
+      "authors": [
+        "Consejo de las Comunidades Europeas"
+      ],
+      "title": "Directiva 86/653/CEE relativa a los agentes comerciales independientes",
+      "published": "1986",
+      "edition": "1986",
+      "authority": "Oficina de Publicaciones de la Unión Europea (EUR-Lex)",
+      "category": "etica",
+      "contribution": "marco comparado de la relación entre agente y mandante, incluida la indemnización por clientela",
+      "cited_as": "Consejo de las Comunidades Europeas",
+      "access": "abierta",
+      "locator": "https://eur-lex.europa.eu/eli/dir/1986/653/oj",
+      "accessed": "2026-12-23",
+      "note": "Directiva del 18-12-1986, DO L 382 de 31-12-1986. EUR-Lex bloquea a clientes automatizados: el contenido (definición del agente, extinción e indemnización) se contrastó con la copia de legislation.gov.uk del mismo texto. Es derecho europeo, no chileno: se usa como marco comparado de la relación agente-mandante.",
+      "used_in": [
+        "curriculum/part-22-go-to-market-canales-y-expansion/class-06-partner-led-growth.md"
+      ],
+      "status": "verificada"
+    },
+    {
       "id": "eisenberg",
       "type": "book",
       "authors": [
@@ -1650,6 +1718,27 @@
         "curriculum/part-15-e-commerce-y-marketplaces/class-03-product-detail-page.md",
         "curriculum/part-15-e-commerce-y-marketplaces/class-04-checkout.md",
         "curriculum/part-15-e-commerce-y-marketplaces/class-07-conversion.md"
+      ],
+      "status": "verificada"
+    },
+    {
+      "id": "eisenhardt-agency",
+      "type": "paper",
+      "authors": [
+        "Eisenhardt, Kathleen M."
+      ],
+      "title": "Agency Theory: An Assessment and Review (Academy of Management Review)",
+      "published": "1989",
+      "edition": "1989",
+      "authority": "Academy of Management Review",
+      "category": "direccion",
+      "contribution": "elección entre contratos por comportamiento y por resultado según información, riesgo e incertidumbre",
+      "cited_as": "Kathleen M. Eisenhardt",
+      "access": "restringida",
+      "doi": "10.2307/258191",
+      "locator": "https://doi.org/10.2307/258191",
+      "used_in": [
+        "curriculum/part-10-negociacion-comercial/class-09-terminos-y-condiciones.md"
       ],
       "status": "verificada"
     },
@@ -2960,6 +3049,28 @@
       "status": "pendiente"
     },
     {
+      "id": "icc-incoterms",
+      "type": "standard",
+      "authors": [
+        "Cámara de Comercio Internacional (ICC)"
+      ],
+      "title": "Incoterms 2020: reglas para el uso de términos comerciales internacionales",
+      "published": "2020",
+      "edition": "2020",
+      "authority": "Cámara de Comercio Internacional (ICC)",
+      "category": "etica",
+      "contribution": "reparto de tareas, costos y riesgos de la entrega entre vendedor y comprador",
+      "cited_as": "Cámara de Comercio Internacional (ICC)",
+      "access": "de-pago",
+      "locator": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+      "accessed": "2026-12-23",
+      "note": "Página oficial de las reglas Incoterms 2020: once términos, siete para cualquier modo de transporte y cuatro para transporte marítimo y fluvial. El texto de las reglas se vende; la página describe qué reparten y qué no cubren. Uso: reparto de riesgos, no cláusula de pago ni de propiedad.",
+      "used_in": [
+        "curriculum/part-22-go-to-market-canales-y-expansion/class-12-internacionalizacion.md"
+      ],
+      "status": "verificada"
+    },
+    {
       "id": "iso-31000",
       "type": "standard",
       "authors": [
@@ -2988,6 +3099,28 @@
         "curriculum/part-24-empresa-real-regulacion-y-capstone/class-12-cumplimiento-chile.md"
       ],
       "status": "pendiente"
+    },
+    {
+      "id": "jensen-meckling",
+      "type": "paper",
+      "authors": [
+        "Jensen, Michael C.",
+        "Meckling, William H."
+      ],
+      "title": "Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure (Journal of Financial Economics)",
+      "published": "1976",
+      "edition": "1976",
+      "authority": "Journal of Financial Economics / Elsevier",
+      "category": "direccion",
+      "contribution": "relación de agencia y costos de vigilancia, garantía y pérdida residual al delegar la venta",
+      "cited_as": "Michael C. Jensen y William H. Meckling",
+      "access": "restringida",
+      "doi": "10.1016/0304-405X(76)90026-X",
+      "locator": "https://doi.org/10.1016/0304-405X(76)90026-X",
+      "used_in": [
+        "curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-02-roles-y-responsabilidades.md"
+      ],
+      "status": "verificada"
     },
     {
       "id": "kahneman",
@@ -3770,6 +3903,29 @@
         "curriculum/part-21-ia-aplicada-a-marketing-ventas-y-servicio/class-13-privacidad-y-propiedad-intelectual.md",
         "curriculum/part-21-ia-aplicada-a-marketing-ventas-y-servicio/class-14-operating-model-humano-ia.md",
         "curriculum/part-24-empresa-real-regulacion-y-capstone/class-12-cumplimiento-chile.md"
+      ],
+      "status": "verificada"
+    },
+    {
+      "id": "oecd-fcp",
+      "type": "reference",
+      "authors": [
+        "G20",
+        "OCDE"
+      ],
+      "title": "G20/OECD High-Level Principles on Financial Consumer Protection",
+      "published": "2022",
+      "edition": "2022",
+      "authority": "Organización para la Cooperación y el Desarrollo Económicos (OCDE)",
+      "category": "etica",
+      "contribution": "estándar internacional de trato justo, transparencia, conflictos de interés e intermediarios financieros",
+      "cited_as": "G20 y OCDE",
+      "access": "abierta",
+      "locator": "https://www.oecd.org/en/publications/g20-oecd-high-level-principles-on-financial-consumer-protection-2022_48cc3df0-en.html",
+      "accessed": "2026-12-23",
+      "note": "Versión actualizada de 2022 (respaldada por el G20 en noviembre de 2022 y adoptada por la OCDE en diciembre de 2022). oecd.org responde 403 a clientes automatizados: el texto de los principios se contrastó en una copia del PDF. Es un estándar internacional, no una norma chilena.",
+      "used_in": [
+        "curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/class-12-etica-y-cultura.md"
       ],
       "status": "verificada"
     },
@@ -4768,6 +4924,28 @@
       "status": "verificada"
     },
     {
+      "id": "uncitral-cisg",
+      "type": "reference",
+      "authors": [
+        "Naciones Unidas (CNUDMI/UNCITRAL)"
+      ],
+      "title": "Convención de las Naciones Unidas sobre los Contratos de Compraventa Internacional de Mercaderías (Viena, 1980)",
+      "published": "1980",
+      "edition": "1980",
+      "authority": "Comisión de las Naciones Unidas para el Derecho Mercantil Internacional (UNCITRAL)",
+      "category": "etica",
+      "contribution": "régimen uniforme de la compraventa internacional de mercaderías",
+      "cited_as": "Naciones Unidas (CNUDMI/UNCITRAL)",
+      "access": "abierta",
+      "locator": "https://uncitral.un.org/en/texts/salegoods/conventions/sale_of_goods/cisg",
+      "accessed": "2026-12-23",
+      "note": "Ficha oficial: adoptada el 11-04-1980, en vigor desde el 01-01-1988. Su aplicación depende de que los Estados de las partes sean contratantes: contrastar el estado vigente de ratificaciones antes de afirmar que rige un contrato.",
+      "used_in": [
+        "curriculum/part-22-go-to-market-canales-y-expansion/class-10-expansion-geografica.md"
+      ],
+      "status": "verificada"
+    },
+    {
       "id": "ury",
       "type": "book",
       "authors": [
@@ -5345,6 +5523,27 @@
         "curriculum/part-24-empresa-real-regulacion-y-capstone/class-12-cumplimiento-chile.md",
         "curriculum/part-24-empresa-real-regulacion-y-capstone/class-13-defensa-ejecutiva.md",
         "curriculum/part-24-empresa-real-regulacion-y-capstone/class-14-retrospectiva-y-portafolio-profesional.md"
+      ],
+      "status": "verificada"
+    },
+    {
+      "id": "williamson",
+      "type": "book",
+      "authors": [
+        "Williamson, Oliver E."
+      ],
+      "title": "The Economic Institutions of Capitalism",
+      "published": "1985",
+      "edition": "1985",
+      "authority": "Free Press",
+      "category": "estrategia",
+      "contribution": "costos de transacción para decidir entre mercado, contrato relacional e integración",
+      "cited_as": "Oliver E. Williamson",
+      "access": "comercial",
+      "isbn13": "9780029348208",
+      "locator": "https://openlibrary.org/isbn/9780029348208",
+      "used_in": [
+        "curriculum/part-15-e-commerce-y-marketplaces/class-11-marketplaces.md"
       ],
       "status": "verificada"
     },

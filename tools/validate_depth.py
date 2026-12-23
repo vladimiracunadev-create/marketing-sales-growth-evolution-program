@@ -79,6 +79,7 @@ def main():
         ("Esp. clases", recorrer(ESPECIALIZACIONES, prefijo="clase-"), args.minimo),
         ("Esp. labs", recorrer(os.path.join(ESPECIALIZACIONES), prefijo="lab-"), MINIMO_LAB),
         ("Esp. escenarios", recorrer(ESPECIALIZACIONES, prefijo="scenario-"), MINIMO_CASO),
+        ("Esp. casos", recorrer(ESPECIALIZACIONES, prefijo="caso-"), MINIMO_CASO),
         ("Laboratorios", recorrer("labs"), MINIMO_LAB),
         ("Evaluaciones", recorrer("assessments"), MINIMO_EVAL),
         ("Casos", recorrer("cases"), MINIMO_CASO),

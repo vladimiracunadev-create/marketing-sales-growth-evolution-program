@@ -112,6 +112,41 @@ NORMAS = {
         "id_norma": "1008668",
         "materia": "modelo de prevención de delitos y responsabilidad penal de la persona jurídica",
     },
+    "codigo-comercio": {
+        "numero": "Código de Comercio",
+        "titulo": "Código de Comercio",
+        "organismo": "Ministerio de Justicia",
+        "id_norma": "1974",
+        "materia": "mandato comercial, comisión mercantil y actos de comercio",
+    },
+    "dfl-251": {
+        "numero": "DFL 251/1931",
+        "titulo": "Compañías de seguros, sociedades anónimas y bolsas de comercio",
+        "organismo": "Ministerio de Hacienda",
+        "id_norma": "5201",
+        "materia": "régimen de las compañías de seguros y de los corredores de seguros",
+    },
+    "ley-21521": {
+        "numero": "Ley 21.521",
+        "titulo": "Promueve la competencia e inclusión financiera a través de la innovación y tecnología en la prestación de servicios financieros, Ley Fintec",
+        "organismo": "Ministerio de Hacienda",
+        "id_norma": "1187323",
+        "materia": "servicios financieros tecnológicos, open finance y sistemas alternativos de transacción",
+    },
+    "ley-18045": {
+        "numero": "Ley 18.045",
+        "titulo": "Ley de Mercado de Valores",
+        "organismo": "Ministerio de Hacienda",
+        "id_norma": "29472",
+        "materia": "oferta de valores, intermediarios de valores y deberes de información al mercado",
+    },
+    "ley-20009": {
+        "numero": "Ley 20.009",
+        "titulo": "Establece un régimen de limitación de responsabilidad para titulares o usuarios de tarjetas de pago y transacciones electrónicas en caso de extravío, hurto, robo o fraude",
+        "organismo": "Ministerio de Hacienda",
+        "id_norma": "236736",
+        "materia": "limitación de responsabilidad del titular ante fraudes con tarjetas y transacciones electrónicas",
+    },
 }
 
 

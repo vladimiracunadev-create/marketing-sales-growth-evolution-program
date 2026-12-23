@@ -1,0 +1,7 @@
+criterio,peso,pos_alfa,pos_beta,pos_gamma
+Costo total de adquisicion,0.30,3,5,4
+Calidad y tasa de falla,0.25,5,3,4
+Plazo y confiabilidad de entrega,0.15,4,3,3
+Soporte y garantia,0.15,5,2,3
+Condiciones comerciales y exclusividad,0.10,3,4,4
+Riesgo pais y cumplimiento,0.05,5,3,4

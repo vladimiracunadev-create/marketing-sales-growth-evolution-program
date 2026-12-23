@@ -30,8 +30,20 @@ def roles():
     return ROLES
 
 
-def test_hay_17_roles():
-    assert len(roles()) == 17
+def test_hay_22_roles():
+    assert len(roles()) == 22
+
+
+def test_roles_de_intermediacion_enlazan_la_especializacion():
+    from spec.roles_c import ESPECIALIZACION, ROLES_C
+    assert len(ROLES_C) == 5
+    for rol in ROLES_C:
+        assert rol["familia"] == "Intermediación y canales"
+        assert rol["espec_clases"] and rol["espec_labs"], rol["slug"]
+        for n, _ in rol["espec_clases"]:
+            assert n in ESPECIALIZACION["clases"]
+        for n, _ in rol["espec_labs"]:
+            assert n in ESPECIALIZACION["labs"]
 
 
 def test_roles_tienen_campos_obligatorios():
@@ -120,6 +132,13 @@ def test_paginas_declaran_limite_del_programa(raiz):
         assert "no certifica ni garantiza empleo" in texto, \
             "rutas/{}.md sin la advertencia de alcance".format(rol["slug"])
         assert "orientativos" in texto, "rutas/{}.md sin advertencia sobre rangos".format(rol["slug"])
+
+
+def test_pagina_de_intermediacion_cita_la_especializacion(raiz):
+    from spec.roles_c import ESPECIALIZACION, ROLES_C
+    for rol in ROLES_C:
+        texto = leer(os.path.join(raiz, "rutas", "{}.md".format(rol["slug"])))
+        assert ESPECIALIZACION["slug"] in texto, rol["slug"]
 
 
 def test_indice_enlaza_todos_los_roles(raiz):

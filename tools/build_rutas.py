@@ -24,6 +24,7 @@ if hasattr(sys.stdout, "reconfigure"):
 
 from spec.partes import PARTES, por_numero  # noqa: E402
 from spec.roles import FAMILIAS, ROLES  # noqa: E402
+from spec.roles_c import ESPECIALIZACION  # noqa: E402
 
 FECHA = "2026-10-13"
 SALIDA = os.path.join(RAIZ, "rutas")
@@ -122,6 +123,25 @@ def render_rol(rol):
     for num_parte, n, por_que in rol["clases"]:
         a("- 🎯 {} — {}".format(enlace_clase(num_parte, n), por_que))
     a("")
+    if rol.get("espec_clases"):
+        base = "../curriculum/specializations/{}".format(ESPECIALIZACION["slug"])
+        a("### Especialización: {}".format(ESPECIALIZACION["titulo"]))
+        a("")
+        a("Este rol se apoya en la [especialización transversal]({}/README.md) "
+          "`{}` (clases 01–12 y laboratorios 01–10). Para tu puesto, recorre estas clases y laboratorios "
+          "después de las partes base:".format(base, ESPECIALIZACION["slug"]))
+        a("")
+        for n, por_que in rol["espec_clases"]:
+            slug, titulo = ESPECIALIZACION["clases"][n]
+            a("- 🎯 [Clase {} · {}]({}/clase-{}-{}.md) — {}".format(n, titulo, base, n, slug, por_que))
+        for n, por_que in rol.get("espec_labs", []):
+            a("- 🧪 Laboratorio {} · {} — {} ([`labs/`]({}/labs/))".format(
+                n, ESPECIALIZACION["labs"][n], por_que, base))
+        a("")
+        a("Los casos de esa especialización usan datos sintéticos de Ruta Andina SpA y se rotulan como tales. "
+          "La teoría financiera, jurídica y empresarial profunda se remite a los programas hermanos; esta ruta "
+          "enseña el oficio comercial y no habilita para actividades reguladas.")
+        a("")
 
     a("## 🧪 Práctica y evaluación")
     a("")
@@ -223,6 +243,11 @@ def render_indice():
     a("| Dirigir un equipo comercial | [{} VP de ventas]({}.md) |".format("🏅", "vp-sales"))
     a("| Dirigir el motor de ingresos completo | [{} CRO]({}.md) |".format("👑", "cro"))
     a("| Vender lo que estás construyendo | [{} Founder]({}.md) |".format("🚩", "founder"))
+    a("| Vender por cuenta de otros y vivir de comisiones | [{} Agente comercial independiente]({}.md) |".format("🪪", "agente-comercial-independiente"))
+    a("| Comprar, almacenar y revender con margen | [{} Distribuidor y mayorista]({}.md) |".format("📦", "distribuidor-y-mayorista"))
+    a("| Representar o abrir mercados entre países | [{} Comercio internacional]({}.md) |".format("🌎", "comercio-internacional"))
+    a("| Comunicar con claridad productos financieros y bancarios | [{} Productos financieros y bancarios]({}.md) |".format("🏦", "productos-financieros-y-bancarios"))
+    a("| Construir canales y socios que vendan contigo | [{} Alianzas y partnerships]({}.md) |".format("🔗", "alianzas-y-partnerships"))
     a("")
 
     for familia in FAMILIAS:
@@ -267,6 +292,8 @@ def render_indice():
         ("Key Account Manager / venta consultiva", "ejecutivo-comercial", "09.07–14, 16.07 y 18.10–11", "mapa de cuenta, plan mutuo y renovación rentable"),
         ("Especialista CRM", "revops", "16.01–14 y 17.08–14", "modelo de datos, gobierno y observabilidad"),
         ("Consultor de negocios", "founder", "03.10, 05.11, 07.14 y 23.14", "diagnóstico, business case y sistema de gestión"),
+        ("Account Executive, Key Account Manager y Business Development Manager (intermediación y cuentas clave)", "ejecutivo-comercial", "09.09–14, 22.06–08 y especialización de intermediación (clases 01, 02, 08 y 12)", "mapa de cuentas, plan comercial por cuenta y propuesta con alcance y exclusiones"),
+        ("Consultor comercial independiente", "agente-comercial-independiente", "08.08, 10.03 y especialización de intermediación (clases 03, 06, 07 y 08)", "propuesta de servicio, contrato anotado y análisis de rentabilidad"),
         ("Reputación, relaciones públicas y comunicación corporativa", "brand-manager", "06.10, 06.11, 23.13 y especialización de reputación (clases 01–10)", "plan de gestión reputacional y protocolo de crisis aprobado"),
         ("Community y social listening manager", "content-manager", "03.11, 12.07–08 y especialización de reputación (clases 05, 09 y 10)", "sistema de escucha con umbrales y bitácora de verificación"),
         ("Vocería y marca personal ejecutiva", "founder", "06.11 y especialización de reputación (clases 02, 06 y 08)", "manual de marca personal y guía de vocería ensayada"),
@@ -282,6 +309,13 @@ def render_indice():
       "(../curriculum/specializations/reputacion-relaciones-publicas-y-crisis/README.md) trae ocho rutas por rol "
       "y cinco niveles de dominio propios, con sus plantillas en "
       "[templates/reputation](../templates/reputation/plan-gestion-reputacional.md).")
+    a("")
+
+    a("La especialización transversal "
+      "[Intermediación comercial, representación y venta especializada]"
+      "(../curriculum/specializations/{}/README.md) (12 clases y 10 laboratorios) sostiene las "
+      "cinco rutas de la familia *Intermediación y canales* y las variantes anteriores.".format(
+          ESPECIALIZACION["slug"]))
     a("")
 
     a("## Cómo usar una ruta")

@@ -1,0 +1,12 @@
+{
+  "aviso": "Embarque sintetico de Ruta Andina SpA; cifras ilustrativas, no tarifas reales.",
+  "tipo_cambio_clp_usd": 900,
+  "precio_unitario_usd": 50,
+  "unidades": 1000,
+  "costos_usd": {"origen": 800, "flete_internacional": 2000, "seguro": 300, "destino": 700, "despacho_aduana": 400},
+  "arancel_ad_valorem": 0.06,
+  "precio_venta_clp_unitario": 70000,
+  "comision_representante": 0.05,
+  "gastos_anuales_representante_clp": 6000000,
+  "unidades_anuales": 4000
+}

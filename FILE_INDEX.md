@@ -66,12 +66,17 @@ Inventario del repositorio, excluyendo artefactos generados de compilación y co
 | `curriculum/part-23-direccion-comercial-cmo-vp-sales-y-cro/modelos` | 14 | modelo-01.svg, modelo-02.svg, modelo-03.svg, modelo-04.svg, modelo-05.svg, modelo-06.svg… |
 | `curriculum/part-24-empresa-real-regulacion-y-capstone` | 15 | README.md, class-01-diseno-de-la-empresa-del-capstone.md, class-02-seleccion-de-mercado-y-problema.md, class-03-investigacion-con-evidencia.md, class-04-oferta-y-pricing.md, class-05-marca-y-activos-comerciales.md… |
 | `curriculum/part-24-empresa-real-regulacion-y-capstone/modelos` | 14 | modelo-01.svg, modelo-02.svg, modelo-03.svg, modelo-04.svg, modelo-05.svg, modelo-06.svg… |
-| `curriculum/spec` | 64 | __init__.py, ampliaciones_integrales.py, ampliaciones_reputacion.py, anclajes.py, aportes.py, bibliografia.py… |
+| `curriculum/spec` | 74 | __init__.py, ampliaciones_integrales.py, ampliaciones_intermediacion.py, ampliaciones_reputacion.py, anclajes.py, aportes.py… |
+| `curriculum/specializations/intermediacion-comercial-y-venta-especializada` | 14 | README.md, assessment.md, clase-01-mapa-de-profesiones-comerciales-de-intermediacion.md, clase-02-representar-promover-recomendar-negociar-e-intermediar.md, clase-03-contratos-de-agencia-mandato-y-comision-mercantil.md, clase-04-distribucion-consignacion-franquicia-y-licenciamiento.md… |
+| `curriculum/specializations/intermediacion-comercial-y-venta-especializada/cases` | 8 | caso-01-disputa-de-comision-tras-terminar-una-agencia.md, caso-02-presion-por-vender-una-tarjeta-con-costos-poco-visibles.md, caso-03-conflicto-de-canal-entre-distribuidor-y-venta-directa.md, caso-04-representacion-de-proveedor-extranjero-con-exclusividad-dudosa.md, caso-05-intermediacion-de-servicios-tecnologicos-con-recomendacion-pagada.md, caso-06-rechazo-responsable-de-una-venta-de-credito-inadecuada.md… |
+| `curriculum/specializations/intermediacion-comercial-y-venta-especializada/labs` | 10 | lab-01-simulador-de-agente-comercial-independiente.md, lab-02-sistema-de-comisiones-reproducible.md, lab-03-analisis-de-rentabilidad-de-una-representacion.md, lab-04-crm-de-intermediacion-comercial.md, lab-05-seleccion-comparada-de-proveedores.md, lab-06-plan-de-ventas-de-productos-bancarios.md… |
+| `curriculum/specializations/intermediacion-comercial-y-venta-especializada/modelos` | 12 | modelo-01.svg, modelo-02.svg, modelo-03.svg, modelo-04.svg, modelo-05.svg, modelo-06.svg… |
 | `curriculum/specializations/reputacion-relaciones-publicas-y-crisis` | 12 | README.md, assessment.md, clase-01-identidad-imagen-y-capital-reputacional.md, clase-02-marca-personal-profesional-y-de-liderazgo.md, clase-03-relaciones-publicas-medios-y-comunicacion-corporativa.md, clase-04-partes-interesadas-asuntos-publicos-y-controversias.md… |
 | `curriculum/specializations/reputacion-relaciones-publicas-y-crisis/labs` | 6 | lab-01-auditoria-reputacional-y-plan-de-gestion.md, lab-02-manual-de-marca-personal-y-guia-de-voceria.md, lab-03-matriz-de-partes-interesadas-y-mapa-de-controversias.md, lab-04-sistema-de-escucha-e-indicadores-reputacionales.md, lab-05-protocolo-de-crisis-y-plantillas-de-declaracion.md, lab-06-verificacion-de-desinformacion-y-politica-de-redes.md |
+| `curriculum/specializations/reputacion-relaciones-publicas-y-crisis/modelos` | 10 | modelo-01.svg, modelo-02.svg, modelo-03.svg, modelo-04.svg, modelo-05.svg, modelo-06.svg… |
 | `curriculum/specializations/reputacion-relaciones-publicas-y-crisis/scenarios` | 8 | scenario-01-declaracion-polemica-de-un-ejecutivo.md, scenario-02-publicidad-enganosa.md, scenario-03-falla-de-producto.md, scenario-04-reclamos-de-consumidores.md, scenario-05-crisis-de-reputacion-digital.md, scenario-06-filtracion-de-informacion.md… |
 | `datasets` | 6 | README.md, campaigns.csv, customers.csv, ecommerce_orders.csv, experiments.csv, leads.csv |
-| `docs` | 28 | ACCESIBILIDAD.md, ARQUITECTURA-DEL-PROGRAMA.md, AUDITORIA-AMPLIACION-INTEGRAL.md, AUDITORIA-AMPLIACION-REPUTACION.md, AUDITORIA-COMMERCIAL-EVIDENCE.md, BIBLIOGRAFIA.md… |
+| `docs` | 31 | ACCESIBILIDAD.md, ARQUITECTURA-DEL-PROGRAMA.md, AUDITORIA-AMPLIACION-INTEGRAL.md, AUDITORIA-AMPLIACION-INTERMEDIACION.md, AUDITORIA-AMPLIACION-REPUTACION.md, AUDITORIA-COMMERCIAL-EVIDENCE.md… |
 | `evidence` | 2 | .gitkeep, README.md |
 | `labs/part-01` | 2 | lab-01-1-b2c-b2b-b2g-y-modelos-hibridos.md, lab-01-2-ventas-transaccionales-y-consultivas.md |
 | `labs/part-02` | 2 | lab-02-1-buyer-persona-con-evidencia.md, lab-02-2-riesgo-percibido-y-confianza.md |
@@ -99,9 +104,11 @@ Inventario del repositorio, excluyendo artefactos generados de compilación y co
 | `labs/part-24` | 2 | lab-24-1-oferta-y-pricing.md, lab-24-2-customer-success.md |
 | `notebooks` | 9 | 01-funnel-metrics.ipynb, 02-campaign-economics.ipynb, 03-customer-retention.ipynb, 04-ecommerce-unit-economics.ipynb, 05-ab-testing.ipynb, 06-sales-velocity.ipynb… |
 | `projects` | 12 | project-01-parts-01-02.md, project-02-parts-03-04.md, project-03-parts-05-06.md, project-04-parts-07-08.md, project-05-parts-09-10.md, project-06-parts-11-12.md… |
-| `rutas` | 18 | README.md, analista-de-marketing.md, brand-manager.md, cmo.md, content-manager.md, cro.md… |
+| `rutas` | 23 | README.md, agente-comercial-independiente.md, alianzas-y-partnerships.md, analista-de-marketing.md, brand-manager.md, cmo.md… |
 | `scripts` | 6 | check_repository.py, progress.py, refresh-sources, refresh_sources.py, verify-sources, verify_sources.py |
 | `simulations` | 1 | README.md |
+| `simulations/intermediacion` | 7 | __init__.py, comisiones.py, crm.py, internacional.py, proveedores.py, rentabilidad.py… |
+| `simulations/intermediacion/datos` | 7 | clientes.csv, credito_consumo.json, crm.json, embarque.json, proveedores.csv, reglas_comisiones.csv… |
 | `simulations/state` | 1 | initial-state.json |
 | `sources` | 2 | bibliography.json, verification-log.json |
 | `templates/analytics` | 1 | metric-dictionary.csv |
@@ -111,6 +118,7 @@ Inventario del repositorio, excluyendo artefactos generados de compilación y co
 | `templates/customer-success` | 1 | health-score.md |
 | `templates/ecommerce` | 1 | unit-economics.csv |
 | `templates/growth` | 1 | experiment-backlog.csv |
+| `templates/intermediation` | 10 | agente-comercial-plan.md, comisiones-reglas.csv, contrato-agencia-checklist.md, crm-intermediacion-modelo.csv, ficha-divulgacion-producto-financiero.md, matriz-seleccion-proveedores.csv… |
 | `templates/leadership` | 1 | executive-review.md |
 | `templates/market-research` | 1 | interview-guide.md |
 | `templates/marketing` | 1 | campaign-brief.md |
@@ -123,8 +131,8 @@ Inventario del repositorio, excluyendo artefactos generados de compilación y co
 | `templates/revops` | 1 | sla.md |
 | `templates/sales` | 3 | discovery-notes.md, meddpicc.md, objection-log.csv |
 | `templates/strategy` | 2 | commercial-evidence-pack.md, stp-canvas.md |
-| `tests` | 10 | conftest.py, test_ampliaciones_integrales.py, test_contenido_publicado.py, test_especificacion.py, test_fundamentacion.py, test_integridad.py… |
-| `tools` | 17 | audit_fuentes.py, build_bibliography_json.py, build_curriculum.py, build_docs.py, build_fuentes.py, build_practica.py… |
+| `tests` | 13 | conftest.py, test_ampliaciones_integrales.py, test_contenido_publicado.py, test_especificacion.py, test_fundamentacion.py, test_integridad.py… |
+| `tools` | 18 | audit_fuentes.py, build_bibliography_json.py, build_curriculum.py, build_docs.py, build_fuentes.py, build_intermediacion.py… |
 
 ---
 

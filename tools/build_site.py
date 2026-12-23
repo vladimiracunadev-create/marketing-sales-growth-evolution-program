@@ -492,7 +492,7 @@ def main():
         '<span>{}</span></a>'.format(slug, nombre, descripcion)
         for slug, nombre, descripcion in [
             ("curriculum", "Currículo", "24 partes y 336 clases con definiciones operacionales"),
-            ("rutas", "Rutas por rol", "17 guías de carrera con artefactos y progresión"),
+            ("rutas", "Rutas por rol", "22 guías de carrera con artefactos y progresión"),
             ("labs", "Laboratorios", "48 laboratorios con rúbrica de 100 puntos"),
             ("assessments", "Evaluaciones", "24 evaluaciones de cuatro bloques ponderados"),
             ("cases", "Casos", "24 casos extendidos con complicación"),
@@ -500,6 +500,8 @@ def main():
             ("capstone", "Capstone", "Operación comercial completa y defensa"),
             ("curriculum/specializations/reputacion-relaciones-publicas-y-crisis", "Reputación y crisis",
              "Especialización: 10 clases, 6 laboratorios y 8 escenarios de crisis"),
+            ("curriculum/specializations/intermediacion-comercial-y-venta-especializada", "Intermediación comercial",
+             "Especialización: 12 clases, 10 laboratorios y 8 casos de decisión"),
             ("docs", "Documentación", "Metodología, estándares, glosario y regulación"),
         ])
     tarjetas += ('<a class="tarjeta" href="apps/learning-dashboard/index.html"><strong>Panel de progreso</strong>'

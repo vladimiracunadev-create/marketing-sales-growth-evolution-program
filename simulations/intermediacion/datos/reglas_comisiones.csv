@@ -1,0 +1,11 @@
+regla_id,tipo,descripcion,tasa,monto_fijo,tramos,umbral,ventana_reversion_dias
+R01,porcentual,Comision porcentual sobre venta neta,0.08,0,,0,60
+R02,fija,Comision fija por venta cerrada,0,25000,,0,30
+R03,escalonada_marginal,Tasa por tramo sobre el acumulado,0,0,0:1000000:0.05|1000000:3000000:0.08|3000000::0.10,0,60
+R04,escalonada_retroactiva,Tasa del tramo alcanzado sobre todo el acumulado,0,0,0:1000000:0.05|1000000:3000000:0.08|3000000::0.10,0,60
+R05,margen,Participacion en el margen de intermediacion,0.5,0,,0,0
+R06,honorario,Tarifa por hora de consultoria comercial,0,45000,,0,0
+R07,retainer,Cuota mensual fija por representacion,0,600000,,0,0
+R08,success_fee,Pago por exito si la venta supera el umbral,0.1,0,,5000000,90
+R09,renovacion,Comision por renovacion de contrato,0.03,0,,0,0
+R10,bono,Bono unico por cumplir objetivo acumulado,0,400000,,8000000,0

@@ -39,12 +39,13 @@ Las obras que ordenan el criterio de cada parte. El índice de cada una lista ad
 
 ## Libros de referencia por área
 
-Las 110 obras del programa, agrupadas por lo que aportan. El título enlaza al catálogo donde se resuelve su ISBN, para que no haya duda de qué edición se está hablando.
+Las 119 obras del programa, agrupadas por lo que aportan. El título enlaza al catálogo donde se resuelve su ISBN, para que no haya duda de qué edición se está hablando.
 
 ### Marketing
 
 - Byron Sharp — [*How Brands Grow*](https://openlibrary.org/isbn/9780195573565) (2010) — evidencia empírica sobre penetración, disponibilidad mental y física y crecimiento de marcas.
 - Jenni Romaniuk y Byron Sharp — [*How Brands Grow: Part 2*](https://openlibrary.org/isbn/9780195596267) (2015) — activos distintivos de marca, alcance y aplicación de las leyes empíricas a mercados emergentes.
+- Anne T. Coughlan, Erin Anderson, Louis W. Stern y Adel I. El-Ansary — [*Marketing Channels*](https://openlibrary.org/isbn/9780130338426) (2001, 6.ª ed.) — diseño de canales por flujos de servicio, reparto de funciones, poder y conflicto.
 - Philip Kotler, Kevin Lane Keller y Alexander Chernev — [*Marketing Management*](https://openlibrary.org/isbn/9780136708643) (2021, 16.ª ed.) — estructura canónica del marketing: análisis, STP, mezcla comercial y gestión de la demanda.
 - Theodore Levitt — [*Marketing Myopia (Harvard Business Review)*](https://hbr.org/2004/07/marketing-myopia) (1960) — definir el negocio por el trabajo del cliente y no por el producto que se fabrica.
 - Al Ries y Jack Trout — [*Positioning: The Battle for Your Mind*](https://openlibrary.org/isbn/9780071359160) (2001, ed. revisada) — posicionamiento como lugar en la mente del cliente y no como declaración interna.
@@ -58,6 +59,7 @@ Las 110 obras del programa, agrupadas por lo que aportan. El título enlaza al c
 - Michael E. Porter — [*Competitive Strategy*](https://openlibrary.org/isbn/9780029253601) (1980) — estructura de industria, fuerzas competitivas y elección de una posición defendible.
 - Geoffrey A. Moore — [*Crossing the Chasm*](https://openlibrary.org/isbn/9780062293008) (2014, 3.ª ed.) — adopción tecnológica, beachhead market y el abismo entre visionarios y pragmáticos.
 - Richard Rumelt — [*Good Strategy / Bad Strategy*](https://openlibrary.org/isbn/9781846684807) (2011) — diagnóstico, política rectora y acción coherente frente a la estrategia decorativa.
+- Oliver E. Williamson — [*The Economic Institutions of Capitalism*](https://openlibrary.org/isbn/9780029348208) (1985) — costos de transacción para decidir entre mercado, contrato relacional e integración.
 - Peter F. Drucker — [*The Practice of Management*](https://openlibrary.org/isbn/9780060110956) (1954) — el propósito de una empresa es crear un cliente; marketing e innovación como funciones centrales.
 - Ronald K. Mitchell, Bradley R. Agle y Donna J. Wood — [*Toward a Theory of Stakeholder Identification and Salience (Academy of Management Review)*](https://doi.org/10.5465/amr.1997.9711022105) (1997) — prominencia de cada parte interesada según poder, legitimidad y urgencia.
 - Michael E. Porter — [*What Is Strategy? (Harvard Business Review)*](https://hbr.org/1996/11/what-is-strategy) (1996) — estrategia como sistema de actividades coherentes y elección explícita de qué no hacer.
@@ -197,16 +199,22 @@ Las 110 obras del programa, agrupadas por lo que aportan. El título enlaza al c
 ### Ética y consecuencias
 
 - U.S. Attorney's Office, Southern District of New York — [*Co-Founder of OneCoin Sentenced to 20 Years in Prison*](https://www.justice.gov/usao-sdny/pr/co-founder-multibillion-dollar-cryptocurrency-scheme-onecoin-sentenced-20-years-prison) (2023) — promesas de producto e incentivos de captación acreditados en una condena.
+- Naciones Unidas (CNUDMI/UNCITRAL) — [*Convención de las Naciones Unidas sobre los Contratos de Compraventa Internacional de Mercaderías (Viena, 1980)*](https://uncitral.un.org/en/texts/salegoods/conventions/sale_of_goods/cisg) (1980) — régimen uniforme de la compraventa internacional de mercaderías.
+- Consejo de las Comunidades Europeas — [*Directiva 86/653/CEE relativa a los agentes comerciales independientes*](https://eur-lex.europa.eu/eli/dir/1986/653/oj) (1986) — marco comparado de la relación entre agente y mandante, incluida la indemnización por clientela.
 - Corte de Apelaciones del Segundo Circuito de Estados Unidos — [*Estados Unidos contra Bankman-Fried, 24-961-cr*](https://ww3.ca2.uscourts.gov/decisions/OPN/24-961_opn.pdf) (2026) — afirmaciones sobre custodia y trato a Alameda contrastadas con prueba y revisión judicial.
 - U.S. Attorney's Office, Southern District of New York — [*Founder of Celsius Sentenced to 12 Years for Fraud and Market Manipulation*](https://www.justice.gov/usao-sdny/pr/founder-celsius-sentenced-12-years-fraud-and-market-manipulation) (2025) — promesas de seguridad, liquidez y comunicación previa al bloqueo de retiros.
+- G20 y OCDE — [*G20/OECD High-Level Principles on Financial Consumer Protection*](https://www.oecd.org/en/publications/g20-oecd-high-level-principles-on-financial-consumer-protection-2022_48cc3df0-en.html) (2022) — estándar internacional de trato justo, transparencia, conflictos de interés e intermediarios financieros.
 - ISO — *ISO 31000: Gestión del riesgo* (2018) — vocabulario y proceso de gestión de riesgo aplicable a decisiones comerciales.
+- Cámara de Comercio Internacional (ICC) — [*Incoterms 2020: reglas para el uso de términos comerciales internacionales*](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) (2020) — reparto de tareas, costos y riesgos de la entrega entre vendedor y comprador.
 - Fiscalía de Chile — [*Por dos delitos formalizan a ex gerente de AC Inversions*](https://www.fiscaliadechile.cl/actualidad/noticias/regionales/por-dos-delitos-formalizan-ex-gerente-de-ac-inversions) (2016) — formalización y alegaciones para practicar estado procesal sin tratarlas como condena.
 - Comisión de Bolsa y Valores de Estados Unidos (SEC) — [*Terraform y Kwon pagarán 4.500 millones de dólares tras veredicto por fraude*](https://www.sec.gov/newsroom/press-releases/2024-73) (2024) — explicación del mecanismo y evidencia exigible antes de prometer estabilidad.
 - U.S. Attorney's Office, Southern District of New York — [*United States v. Bernard L. Madoff and Related Cases*](https://www.justice.gov/usao-sdny/programs/victim-witness-services/united-states-v-bernard-l-madoff-and-related-cases) (2009) — declaración de culpabilidad y sentencia como contraste entre confianza y verificación.
 - Cathy O'Neil — [*Weapons of Math Destruction*](https://openlibrary.org/isbn/9780141985428) (2016) — daños de los modelos opacos a escala y necesidad de auditoría.
+- Consumer Financial Protection Bureau (CFPB) — [*Wells Fargo Bank, N.A. (acción de cumplimiento 2016-CFPB-0015)*](https://www.consumerfinance.gov/policy-compliance/enforcement/actions/wells-fargo-bank-2016/) (2016) — caso documental de metas de venta, incentivos y cuentas posiblemente no autorizadas.
 
 ### Dirección y organización
 
+- Kathleen M. Eisenhardt — [*Agency Theory: An Assessment and Review (Academy of Management Review)*](https://doi.org/10.2307/258191) (1989) — elección entre contratos por comportamiento y por resultado según información, riesgo e incertidumbre.
 - Jim Collins — [*Good to Great*](https://openlibrary.org/isbn/9780066620992) (2001) — disciplina, personas correctas y concepto del erizo aplicados a la ejecución comercial.
 - Andrew S. Grove — [*High Output Management*](https://openlibrary.org/isbn/9780394532349) (1983) — output gerencial, indicadores adelantados y reuniones como herramienta de producción.
 - John Doerr — [*Measure What Matters*](https://openlibrary.org/isbn/9780525536222) (2018) — OKR como sistema de foco, alineamiento y seguimiento.
@@ -214,6 +222,7 @@ Las 110 obras del programa, agrupadas por lo que aportan. El título enlaza al c
 - Robert S. Kaplan y David P. Norton — [*The Balanced Scorecard*](https://openlibrary.org/isbn/9780875846514) (1996) — traducción de la estrategia en indicadores causalmente conectados.
 - Andris A. Zoltners, Prabhakant Sinha y Sally E. Lorimer — [*The Complete Guide to Sales Force Incentive Compensation*](https://openlibrary.org/isbn/9780814473245) (2006) — diseño de cuotas, territorios e incentivos sin efectos perversos.
 - Patrick Lencioni — [*The Five Dysfunctions of a Team*](https://openlibrary.org/isbn/9780787960759) (2002) — confianza, conflicto productivo, compromiso, accountability y resultados.
+- Michael C. Jensen y William H. Meckling — [*Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure (Journal of Financial Economics)*](https://doi.org/10.1016/0304-405X(76)90026-X) (1976) — relación de agencia y costos de vigilancia, garantía y pérdida residual al delegar la venta.
 
 ### Pedagogía del programa
 
@@ -238,6 +247,11 @@ Texto completo y gratuito en Ley Chile. **La norma vigente manda sobre el materi
 - **Decreto 594/1999** — Aprueba reglamento sobre condiciones sanitarias y ambientales básicas en los lugares de trabajo (Ministerio de Salud): <https://www.bcn.cl/leychile/navegar?idNorma=167766>
 - **Ley 19.733** — Sobre libertades de opinión e información y ejercicio del periodismo (Ministerio Secretaría General de Gobierno): <https://www.bcn.cl/leychile/navegar?idNorma=186049>
 - **Ley 20.393** — Establece la responsabilidad penal de las personas jurídicas (Ministerio Secretaría General de la Presidencia): <https://www.bcn.cl/leychile/navegar?idNorma=1008668>
+- **Código de Comercio** — Código de Comercio (Ministerio de Justicia): <https://www.bcn.cl/leychile/navegar?idNorma=1974>
+- **DFL 251/1931** — Compañías de seguros, sociedades anónimas y bolsas de comercio (Ministerio de Hacienda): <https://www.bcn.cl/leychile/navegar?idNorma=5201>
+- **Ley 21.521** — Promueve la competencia e inclusión financiera a través de la innovación y tecnología en la prestación de servicios financieros, Ley Fintec (Ministerio de Hacienda): <https://www.bcn.cl/leychile/navegar?idNorma=1187323>
+- **Ley 18.045** — Ley de Mercado de Valores (Ministerio de Hacienda): <https://www.bcn.cl/leychile/navegar?idNorma=29472>
+- **Ley 20.009** — Establece un régimen de limitación de responsabilidad para titulares o usuarios de tarjetas de pago y transacciones electrónicas en caso de extravío, hurto, robo o fraude (Ministerio de Hacienda): <https://www.bcn.cl/leychile/navegar?idNorma=236736>
 
 ## Organismos que fiscalizan
 
@@ -256,13 +270,17 @@ Las normas de arriba, completas. Y estas obras, que su autor o su organismo publ
 
 - NIST — [*AI Risk Management Framework 1.0*](https://doi.org/10.6028/NIST.AI.100-1) (2023).
 - U.S. Attorney's Office, Southern District of New York — [*Co-Founder of OneCoin Sentenced to 20 Years in Prison*](https://www.justice.gov/usao-sdny/pr/co-founder-multibillion-dollar-cryptocurrency-scheme-onecoin-sentenced-20-years-prison) (2023).
+- Naciones Unidas (CNUDMI/UNCITRAL) — [*Convención de las Naciones Unidas sobre los Contratos de Compraventa Internacional de Mercaderías (Viena, 1980)*](https://uncitral.un.org/en/texts/salegoods/conventions/sale_of_goods/cisg) (1980).
+- Consejo de las Comunidades Europeas — [*Directiva 86/653/CEE relativa a los agentes comerciales independientes*](https://eur-lex.europa.eu/eli/dir/1986/653/oj) (1986).
 - Corte de Apelaciones del Segundo Circuito de Estados Unidos — [*Estados Unidos contra Bankman-Fried, 24-961-cr*](https://ww3.ca2.uscourts.gov/decisions/OPN/24-961_opn.pdf) (2026).
 - U.S. Attorney's Office, Southern District of New York — [*Founder of Celsius Sentenced to 12 Years for Fraud and Market Manipulation*](https://www.justice.gov/usao-sdny/pr/founder-celsius-sentenced-12-years-fraud-and-market-manipulation) (2025).
+- G20 y OCDE — [*G20/OECD High-Level Principles on Financial Consumer Protection*](https://www.oecd.org/en/publications/g20-oecd-high-level-principles-on-financial-consumer-protection-2022_48cc3df0-en.html) (2022).
 - Claire Wardle y Hossein Derakhshan — [*Information Disorder: Toward an Interdisciplinary Framework for Research and Policy Making*](https://rm.coe.int/information-disorder-toward-an-interdisciplinary-framework-for-researc/168076277c) (2017).
 - Andrew Ng — [*Machine Learning Yearning*](https://info.deeplearning.ai/machine-learning-yearning-book) (2018).
 - Fiscalía de Chile — [*Por dos delitos formalizan a ex gerente de AC Inversions*](https://www.fiscaliadechile.cl/actualidad/noticias/regionales/por-dos-delitos-formalizan-ex-gerente-de-ac-inversions) (2016).
 - Comisión de Bolsa y Valores de Estados Unidos (SEC) — [*Terraform y Kwon pagarán 4.500 millones de dólares tras veredicto por fraude*](https://www.sec.gov/newsroom/press-releases/2024-73) (2024).
 - U.S. Attorney's Office, Southern District of New York — [*United States v. Bernard L. Madoff and Related Cases*](https://www.justice.gov/usao-sdny/programs/victim-witness-services/united-states-v-bernard-l-madoff-and-related-cases) (2009).
+- Consumer Financial Protection Bureau (CFPB) — [*Wells Fargo Bank, N.A. (acción de cumplimiento 2016-CFPB-0015)*](https://www.consumerfinance.gov/policy-compliance/enforcement/actions/wells-fargo-bank-2016/) (2016).
 
 El resto son libros comerciales y documentación de editor: se compran, se piden en biblioteca o se consultan por suscripción. El programa **no distribuye ninguna** y no reproduce sus textos.
 

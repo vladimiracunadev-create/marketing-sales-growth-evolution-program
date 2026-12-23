@@ -551,6 +551,10 @@ def bloque_ampliaciones(clase):
                    "**Contextos de transferencia:** {}.".format("; ".join(a["transferencias"])), "",
                    "**Conocimientos previos y referencias cruzadas:** {}.".format(
                        " · ".join(_enlace_ref(ref) for ref in a["referencias"])), ""]
+        if a.get("especializacion"):
+            titulo, slug = a["especializacion"]
+            lineas += ["**Especialización que desarrolla este eje:** "
+                       "[{}](../specializations/{}/README.md).".format(titulo, slug), ""]
     return "\n".join(lineas)
 
 

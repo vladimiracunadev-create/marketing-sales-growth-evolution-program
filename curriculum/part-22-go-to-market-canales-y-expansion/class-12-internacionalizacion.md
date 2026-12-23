@@ -22,16 +22,16 @@ La clase trata el tema como un problema de evidencia y de consecuencia, no como 
 
 > **Pregunta rectora de la parte:** ¿Qué movimiento comercial corresponde al valor del contrato, al ciclo y al comprador?
 
-Los conceptos que estructuran la sesión son **modo de entrada**, **complejidad regulatoria**, **costo de coordinación** y **criterio de continuidad**. No se estudian como lista de vocabulario: cada uno debe producir una predicción distinta sobre lo que ocurriría en la operación.
+Los conceptos que estructuran la sesión son **modo de entrada**, **complejidad regulatoria**, **costo de coordinación**, **criterio de continuidad**, **costo desembarcado**, **Incoterm**, **representación de proveedor extranjero** y **riesgo cambiario**. No se estudian como lista de vocabulario: cada uno debe producir una predicción distinta sobre lo que ocurriría en la operación.
 
 ## 📚 Resultados de aprendizaje
 
 Al terminar esta clase serás capaz de:
 
-1. **Distinguir** `modo de entrada`, `complejidad regulatoria`, `costo de coordinación` y `criterio de continuidad` por sus observables y no por su definición memorizada.
+1. **Distinguir** `modo de entrada`, `complejidad regulatoria`, `costo de coordinación`, `criterio de continuidad`, `costo desembarcado`, `Incoterm`, `representación de proveedor extranjero` y `riesgo cambiario` por sus observables y no por su definición memorizada.
 2. **Explicar** por qué esas distinciones cambian una decisión concreta dentro de **Go-to-market, canales y expansión**.
 3. **Aplicar** la secuencia **evaluar los modos de entrada y su perfil de riesgo → identificar los requisitos regulatorios del destino → estimar el costo de coordinación real → definir hitos y criterio de continuidad → revisar la decisión en cada hito con datos** conservando supuestos, alternativas descartadas y trazabilidad.
-4. **Operacionalizar** **costo acumulado de la operación internacional**, **cumplimiento de hitos** y **contribución de la operación** indicando numerador, denominador, ventana, fuente y uso permitido.
+4. **Operacionalizar** **costo acumulado de la operación internacional**, **cumplimiento de hitos**, **contribución de la operación** y **margen sobre costo desembarcado** indicando numerador, denominador, ventana, fuente y uso permitido.
 5. **Resolver** el caso con al menos dos opciones defendibles y un criterio explícito de detención.
 6. **Contrastar** dos obras de la lectura comparada y señalar dónde entregan recomendaciones distintas.
 
@@ -54,6 +54,10 @@ Al terminar esta clase serás capaz de:
 | **complejidad regulatoria** | requisitos legales, tributarios y de datos aplicables en el destino | Construye un caso límite donde el concepto se confunde con el anterior. |
 | **costo de coordinación** | esfuerzo de gestionar operaciones en husos, idiomas y culturas distintas | Indica qué dato tendrías que ver para afirmarlo en una reunión de comité. |
 | **criterio de continuidad** | condición que determina si se sostiene o se abandona la operación | Traduce el concepto en una pregunta que puedas hacerle a un cliente real. |
+| **costo desembarcado** | costo total de dejar un producto en el mercado de destino: precio, flete, seguro, gastos de internación y gravámenes | Da un hecho compatible con la definición y otro que la refute. |
+| **Incoterm** | término comercial internacional que reparte costos, riesgos y entrega entre vendedor y comprador | Explica qué decisión cambiaría si el concepto estuviera ausente. |
+| **representación de proveedor extranjero** | actividad de promover y vender en un mercado local los productos de un fabricante de otro país | Construye un caso límite donde el concepto se confunde con el anterior. |
+| **riesgo cambiario** | variación del resultado por movimientos del tipo de cambio entre costo y venta | Indica qué dato tendrías que ver para afirmarlo en una reunión de comité. |
 
 Una definición que no produce predicciones observables sigue siendo demasiado vaga para dirigir. Si dos personas del equipo aplican la misma definición a un caso y clasifican distinto, la definición todavía no es operacional.
 
@@ -113,7 +117,7 @@ Ficha de medición obligatoria para **costo acumulado de la operación internaci
 
 Entrar a varios países simultáneamente reparte el riesgo y multiplica la complejidad de coordinación más allá de lo que la mayoría de las organizaciones medianas puede sostener. La secuencia —consolidar uno, usar el aprendizaje— es más lenta y tiene una tasa de éxito sustancialmente mayor.
 
-**Lo que aporta la fuente.** ISO — *ISO 31000: Gestión del riesgo* (2018) aporta el criterio para pesar el intercambio: el proceso de gestión del riesgo: identificar, analizar, evaluar y tratar (la cláusula sobre el proceso). Úsalo para construir una matriz `beneficio esperado / costo / reversibilidad / afectado / señal temprana`. La evidencia **contribución de la operación** ayuda a detectar si el intercambio está ocurriendo como se esperaba, pero no elimina la obligación de observar efectos laterales fuera del indicador principal.
+**Lo que aporta la fuente.** ISO — *ISO 31000: Gestión del riesgo* (2018) aporta el criterio para pesar el intercambio: el proceso de gestión del riesgo: identificar, analizar, evaluar y tratar (la cláusula sobre el proceso). Úsalo para construir una matriz `beneficio esperado / costo / reversibilidad / afectado / señal temprana`. La evidencia **margen sobre costo desembarcado** ayuda a detectar si el intercambio está ocurriendo como se esperaba, pero no elimina la obligación de observar efectos laterales fuera del indicador principal.
 
 Haz un *pre-mortem*: supón que la opción recomendada fracasó a los seis meses y enumera tres mecanismos que lo expliquen. Al menos uno debe provenir de un efecto de segundo orden asociado a **criterio de continuidad** y otro de un supuesto del caso que nunca fue validado.
 
@@ -133,6 +137,70 @@ Sintetizar internacionalización no consiste en sumar definiciones. Empieza por 
 
 Esa disciplina permite que una revisión posterior distinga una mala decisión de un mal resultado. Sin ella, el equipo reescribe la historia después de conocer el desenlace y no aprende nada transferible. Una síntesis correcta indica qué evidencia falta y qué decisión se posterga hasta obtenerla.
 
+## 🧠 Ampliación integral
+
+Esta subsección profundiza una brecha transversal sin crear una clase nueva ni repetir el desarrollo completo en otras partes. Sus referencias cruzadas indican dónde se reutiliza.
+
+### Eje AA — Representación y distribución en el exterior: riesgo, costo desembarcado y contrato
+
+La clase 12 trata la expansión internacional; la ampliación se concentra en quien representa o distribuye productos de otro país. El cálculo central es el costo desembarcado, porque el precio de compra no es el costo real: se suman flete, seguro, gastos de internación y gravámenes, y se expresa todo en la moneda de venta. Un margen aparente de 40 % puede reducirse a la mitad al incorporar esos costos y el riesgo cambiario.
+
+El Incoterm es un lenguaje de reparto de riesgo y costos, no un contrato completo. FOB y CIF, por ejemplo, ubican de forma distinta el punto de traspaso de riesgo y quién contrata flete y seguro. El representante debe saber qué término rige para saber quién responde por daño en tránsito y quién paga qué. El contrato de compraventa internacional, las normas de comercio exterior y los requisitos aduaneros se tratan en programas hermanos y en la fuente oficial vigente de cada país.
+
+La relación con el proveedor extranjero también necesita reglas de exclusividad territorial, comisión, inventario, garantía, soporte y término. La especialización de intermediación incluye un proyecto de representación internacional con selección de proveedor, costo desembarcado, margen y plan de entrada. Las cifras aquí son sintéticas y el cálculo debe repetirse con tarifas y requisitos reales antes de decidir.
+
+#### Marco de decisión
+
+| Dimensión | Definición aplicada | Decisión o prueba |
+|---|---|---|
+| **Costo desembarcado** | precio, flete, seguro, internación y gravámenes | calcular en la moneda de venta |
+| **Incoterm** | reparto de riesgo y costos | confirmar qué cubre y quién responde |
+| **Riesgo cambiario** | variación del tipo de cambio | simular escenarios y decidir cobertura |
+| **Exclusividad y territorio** | alcance de la representación | pactar con mínimos de actividad |
+| **Cumplimiento aduanero** | requisitos y tributos del país | contrastar con fuente oficial y especialista |
+
+#### Actividad aplicada y solución razonada
+
+**Consigna.** Ruta Andina evalúa distribuir un lector de códigos fabricado en el exterior. Precio FOB USD 800 por unidad, flete y seguro USD 60, gastos de internación USD 40 y gravámenes asumidos en cero para el ejercicio. Tipo de cambio sintético CLP 950 por USD. Precio de venta local CLP 1.150.000. La comisión pactada con el fabricante, si se actúa como representante, es de 5 % del FOB. Calcula el margen como distribuidor y como representante, y el efecto de un tipo de cambio de CLP 1.000.
+
+**Secuencia.** calcular el costo desembarcado en USD y CLP → calcular el margen como distribuidor → calcular la comisión como representante → repetir con el otro tipo de cambio y comparar el riesgo.
+
+**Solución orientadora.** Costo desembarcado: 800 + 60 + 40 = USD 900, es decir CLP 855.000 a 950. Margen como distribuidor: 1.150.000 − 855.000 = CLP 295.000 (25,7 %). Con tipo de cambio 1.000 el costo sube a CLP 900.000 y el margen baja a CLP 250.000 (21,7 %), una pérdida de CLP 45.000 por unidad. Como representante la comisión es 5 % × USD 800 = USD 40, es decir CLP 38.000 a 950, sin inventario ni riesgo cambiario sobre el producto. El distribuidor gana más por unidad pero asume cambio, inventario y crédito; el representante gana menos y casi no arriesga. La decisión depende de la capacidad de capital y de la tolerancia al riesgo, y debe repetirse con gravámenes reales.
+
+**Evidencia de aprendizaje.** tabla de costo desembarcado, comparación de márgenes con dos tipos de cambio y recomendación con condiciones.
+
+**Rúbrica.** 30 % cálculo; 30 % lectura del riesgo; 25 % elección del rol; 15 % verificación con fuente oficial.
+
+#### Fichas de medición
+
+**margen sobre costo desembarcado**
+
+| Numerador | Denominador | Ventana | Fuente | Responsable |
+|---|---|---|---|---|
+| precio de venta menos costo desembarcado | precio de venta | por embarque y trimestre | facturas, documentos de internación y contabilidad | Comercio exterior |
+
+- **Lectura permitida:** mide rentabilidad real de la línea importada.
+- **Limitación:** no incluye el costo de capital inmovilizado ni el efecto de coberturas.
+
+#### IA como apoyo, con control humano
+
+- **Objetivo:** organizar la lista de requisitos y simular escenarios de tipo de cambio.
+- **Datos necesarios:** tarifas públicas, costos sintéticos y términos del Incoterm.
+- **Prompt reproducible:** `Con estos costos y estos tres tipos de cambio calcula el margen por unidad. Lista los requisitos que debo verificar en fuente oficial. No afirmes aranceles ni requisitos como definitivos.`
+- **Resultado esperado:** tabla de escenarios y lista de verificaciones.
+- **Validación humana:** un especialista de comercio exterior valida cada requisito en la fuente oficial.
+- **Riesgos:** requisitos desactualizados y cifras no verificadas.
+- **Límites:** La salida es una hipótesis de trabajo; no constituye investigación, predicción ni decisión validada por sí sola.
+- **Alternativa sin IA:** cálculo en hoja y consulta con agente de aduanas.
+
+#### Transferencia y continuidad
+
+**Contextos de transferencia:** representación de fabricante extranjero; distribución de insumos importados; agente de compras en origen; exportación de servicios con socio local.
+
+**Conocimientos previos y referencias cruzadas:** [22.01 · Qué es una estrategia go-to-market](../part-22-go-to-market-canales-y-expansion/class-01-que-es-una-estrategia-gtm.md) · [22.07 · Canales directos e indirectos](../part-22-go-to-market-canales-y-expansion/class-07-canales-directos-e-indirectos.md) · [10.12 · Negociación intercultural](../part-10-negociacion-comercial/class-12-negociacion-intercultural.md) · [07.04 · Pricing basado en valor](../part-07-pricing-y-monetizacion/class-04-value-based-pricing.md).
+
+**Especialización que desarrolla este eje:** [Intermediación comercial, representación, distribución y venta especializada](../specializations/intermediacion-comercial-y-venta-especializada/README.md).
+
 ## 📚 Lectura comparada
 
 No se pide leer las obras completas. Para cada una se indica **qué idea concreta** sostiene esta clase, **dónde buscarla** y **qué pregunta** esa idea le hace a tu propio diagnóstico. La lectura termina cuando puedes responder esa pregunta con evidencia del caso.
@@ -143,6 +211,7 @@ No se pide leer las obras completas. Para cada una se indica **qué idea concret
 | Geoffrey A. Moore — *Crossing the Chasm* (2014, 3.ª ed.) | El producto completo: lo que el pragmático necesita además del producto central | El capítulo sobre el producto completo | ¿Qué debería observarse en **complejidad regulatoria** si aquí opera «el producto completo: lo que el pragmático necesita además del producto central»? ¿Y qué observación lo desmentiría en este caso? |
 | Richard Rumelt — *Good Strategy / Bad Strategy* (2011) | La concentración de recursos en un punto donde produzcan efecto desproporcionado | Los capítulos sobre foco y palanca | ¿Qué debería observarse en **costo de coordinación** si aquí opera «la concentración de recursos en un punto donde produzcan efecto desproporcionado»? ¿Y qué observación lo desmentiría en este caso? |
 | ISO — *ISO 31000: Gestión del riesgo* (2018) | El proceso de gestión del riesgo: identificar, analizar, evaluar y tratar | La cláusula sobre el proceso | ¿Qué debería observarse en **criterio de continuidad** si aquí opera «el proceso de gestión del riesgo: identificar, analizar, evaluar y tratar»? ¿Y qué observación lo desmentiría en este caso? |
+| Cámara de Comercio Internacional (ICC) — *Incoterms 2020: reglas para el uso de términos comerciales internacionales* (2020) | Las reglas Incoterms 2020 reparten entre vendedor y comprador tareas, costos y riesgos de la entrega, pero no fijan el precio, el pago ni el momento en que se transfiere la propiedad | La página oficial de las reglas Incoterms 2020 y la descripción de lo que cubren y no cubren | ¿Qué debería observarse en **costo desembarcado** si aquí opera «las reglas Incoterms 2020 reparten entre vendedor y comprador tareas, costos y riesgos de la entrega, pero no fijan el precio, el pago ni el momento en que se transfiere la propiedad»? ¿Y qué observación lo desmentiría en este caso? |
 
 **Después de leer, escribe una discrepancia real.** Al menos dos de estas obras entregan recomendaciones que no coinciden cuando se aplican al mismo caso; identifica cuáles y qué condición del caso decide a favor de una. Si no encuentras la discrepancia, es señal de que leíste buscando confirmación.
 
@@ -158,9 +227,9 @@ La lectura se evalúa por **uso**, no por cantidad de páginas. La nota de lectu
 
 **Paso 3 — Estimar el costo de coordinación real.** El riesgo de este paso es cerrar demasiado rápido alrededor de **costo de coordinación**. Antes de concluir, el equipo enumera dos explicaciones alternativas del mismo patrón y revisa si **contribución de la operación** logra distinguirlas. Si no lo logra, hace falta otra evidencia y así debe quedar registrado.
 
-**Paso 4 — Definir hitos y criterio de continuidad.** Con **criterio de continuidad** ya delimitado, la pregunta pasa a ser de consecuencia: qué cambia en la operación, en la caja y en la carga del equipo. **costo acumulado de la operación internacional** entrega la lectura cuantitativa; el juicio sobre el costo de oportunidad sigue siendo humano y debe quedar firmado.
+**Paso 4 — Definir hitos y criterio de continuidad.** Con **criterio de continuidad** ya delimitado, la pregunta pasa a ser de consecuencia: qué cambia en la operación, en la caja y en la carga del equipo. **margen sobre costo desembarcado** entrega la lectura cuantitativa; el juicio sobre el costo de oportunidad sigue siendo humano y debe quedar firmado.
 
-**Paso 5 — Revisar la decisión en cada hito con datos.** El cierre exige compromiso: responsable, fecha, umbral de éxito y condición de detención asociados a **modo de entrada**. **cumplimiento de hitos** se convierte en la señal de seguimiento y se acuerda con qué frecuencia se revisa y quién puede declarar el fracaso sin costo político.
+**Paso 5 — Revisar la decisión en cada hito con datos.** El cierre exige compromiso: responsable, fecha, umbral de éxito y condición de detención asociados a **costo desembarcado**. **costo acumulado de la operación internacional** se convierte en la señal de seguimiento y se acuerda con qué frecuencia se revisa y quién puede declarar el fracaso sin costo político.
 
 **Síntesis.** La recomendación termina con responsable, fecha, evidencia de éxito y señal de detención. Omitir cualquiera de esas cuatro piezas convierte el análisis en opinión difícil de auditar.
 
@@ -214,7 +283,7 @@ Cada paso indica qué hacer, con qué material y cómo saber que está terminado
 |---|---|---|
 | Usar **modo de entrada** y **complejidad regulatoria** como sinónimos | Se perdió la distinción entre «forma jurídica y operativa de operar en el mercado extranjero» y «requisitos legales, tributarios y de datos aplicables en el destino» | Vuelve a los observables y exige una señal distinta para cada concepto. |
 | Empezar por «revisar la decisión en cada hito con datos» | Se saltó «evaluar los modos de entrada y su perfil de riesgo»: la solución llegó antes que el diagnóstico | Reconstruye la cadena completa y marca el primer supuesto no demostrado. |
-| Optimizar sólo **costo acumulado de la operación internacional** | La métrica local reemplazó al resultado del sistema | Contrástala con **contribución de la operación** y explicita el costo de oportunidad. |
+| Optimizar sólo **costo acumulado de la operación internacional** | La métrica local reemplazó al resultado del sistema | Contrástala con **margen sobre costo desembarcado** y explicita el costo de oportunidad. |
 | Internacionalizar sin definir hitos ni criterio de continuidad | Error específico de esta clase | Establece hitos verificables y la condición que gatillaría el abandono antes de invertir. |
 | No fijar revisión | La decisión se vuelve permanente por inercia | Define responsable, fecha, señal de éxito y condición de detención. |
 
@@ -237,7 +306,7 @@ No encontrarás aquí las respuestas: encontrarás **qué tiene que contener** u
 | 2 | Dos observaciones concretas: una que confirmaría **costo de coordinación** y otra que te obligaría a abandonarlo. Una respuesta sin condición de refutación no es suficiente. |
 | 3 | El dato faltante debe ser nombrable y obtenible: qué se mide, quién lo tiene y en cuánto tiempo. «Faltan datos» no cuenta como respuesta. |
 | 4 | Debes distinguir asociación de causa y proponer al menos una explicación alternativa del mismo movimiento de **costo acumulado de la operación internacional**. |
-| 5 | Identifica la condición del caso que decide entre ambas obras. Basta con que sea una: la respuesta correcta no es «depende», sino «depende de esto, y aquí ocurre así». Ancla el contraste en *Competitive Strategy* y *ISO 31000: Gestión del riesgo*. |
+| 5 | Identifica la condición del caso que decide entre ambas obras. Basta con que sea una: la respuesta correcta no es «depende», sino «depende de esto, y aquí ocurre así». Ancla el contraste en *Competitive Strategy* y *Incoterms 2020: reglas para el uso de términos comerciales internacionales*. |
 | 6 | Describe la decisión equivocada concreta —qué se haría de más o de menos— y quién pagaría el costo. Un límite que no produce una decisión distinta no está operando como límite. |
 
 Si tres o más respuestas no alcanzan el criterio, no sigas a la clase siguiente: repite el desarrollo con el caso en la mano. Avanzar con la definición floja es lo que produce, más adelante, decisiones que nadie puede auditar.
@@ -259,7 +328,7 @@ La regla del programa es simple: **la fuente oficial manda sobre el material ped
 Guarda en `evidence/P22-C12-internacionalizacion/`:
 
 - `decision-brief.md` — problema, evidencia, alternativas, recomendación y gobierno.
-- `ficha-metricas.md` — definición operacional de **costo acumulado de la operación internacional**, **cumplimiento de hitos** y **contribución de la operación** con fuente, ventana y lectura prohibida.
+- `ficha-metricas.md` — definición operacional de **costo acumulado de la operación internacional**, **cumplimiento de hitos**, **contribución de la operación** y **margen sobre costo desembarcado** con fuente, ventana y lectura prohibida.
 - `nota-de-lectura.md` — dos fuentes contrastadas con edición y páginas consultadas.
 - `red-team.md` — la objeción más fuerte a tu recomendación y el dato que la invalidaría.
 
@@ -288,6 +357,7 @@ Aquí conviene separar dos cosas que suelen ir juntas y no son lo mismo.
 - Geoffrey A. Moore — [*Crossing the Chasm*](https://openlibrary.org/isbn/9780062293008) (2014, 3.ª ed.) · ISBN 9780062293008 — **aporta a esta clase:** el producto completo: lo que el pragmático necesita además del producto central. **Dónde buscarlo:** el capítulo sobre el producto completo. **Acceso:** comprar o biblioteca. Registra edición y páginas consultadas en tu nota de lectura.
 - Richard Rumelt — [*Good Strategy / Bad Strategy*](https://openlibrary.org/isbn/9781846684807) (2011) · ISBN 9781846684807 — **aporta a esta clase:** la concentración de recursos en un punto donde produzcan efecto desproporcionado. **Dónde buscarlo:** los capítulos sobre foco y palanca. **Acceso:** comprar o biblioteca. Registra edición y páginas consultadas en tu nota de lectura.
 - ISO — *ISO 31000: Gestión del riesgo* (2018) · fuente primaria — **aporta a esta clase:** el proceso de gestión del riesgo: identificar, analizar, evaluar y tratar. **Dónde buscarlo:** la cláusula sobre el proceso. **Acceso:** de pago. Registra edición y páginas consultadas en tu nota de lectura.
+- Cámara de Comercio Internacional (ICC) — [*Incoterms 2020: reglas para el uso de términos comerciales internacionales*](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) (2020) · fuente primaria — **aporta a esta clase:** las reglas Incoterms 2020 reparten entre vendedor y comprador tareas, costos y riesgos de la entrega, pero no fijan el precio, el pago ni el momento en que se transfiere la propiedad. **Dónde buscarlo:** la página oficial de las reglas Incoterms 2020 y la descripción de lo que cubren y no cubren. **Acceso:** de pago. Registra edición y páginas consultadas en tu nota de lectura.
 
 **Estándar pedagógico del programa:** Susan A. Ambrose et al. — [*How Learning Works*](https://openlibrary.org/isbn/9780470484104) (2010); Peter C. Brown, Henry L. Roediger III y Mark A. McDaniel — [*Make It Stick*](https://openlibrary.org/isbn/9780674419377) (2014); Grant Wiggins y Jay McTighe — [*Understanding by Design*](https://openlibrary.org/isbn/9781416600350) (2005, 2.ª ed.); Anders Ericsson y Robert Pool — [*Peak*](https://openlibrary.org/isbn/9781473513143) (2016); William Ellet — [*The Case Study Handbook*](https://openlibrary.org/isbn/9781633696150) (2018, ed. revisada).
 

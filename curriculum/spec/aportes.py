@@ -1036,6 +1036,44 @@ APORTES = {
                         "la sección sobre la tipología de atributos y clases de partes interesadas"),
     },
 
+    # ---- Intermediación comercial, representación y venta especializada ----
+    "jensen-meckling": {
+        "costos-de-agencia": ("quien delega en un agente asume costos de agencia —vigilancia del principal, garantías del agente y pérdida residual— porque los intereses de ambos no coinciden",
+                              "las secciones donde el artículo define la relación de agencia y descompone sus costos"),
+    },
+    "eisenhardt-agency": {
+        "contrato-comportamiento-resultado": ("el contrato entre principal y agente se elige entre pagar por comportamiento supervisado o por resultado, según la información disponible, el riesgo del agente y la incertidumbre del resultado",
+                                              "el apartado de propuestas sobre contratos basados en comportamiento y en resultados"),
+    },
+    "williamson": {
+        "costos-de-transaccion": ("la forma de organizar un intercambio —mercado, contrato relacional o integración— se explica por sus costos de transacción: especificidad de activos, incertidumbre y frecuencia",
+                                  "los capítulos sobre economía de costos de transacción y estructuras de gobierno"),
+    },
+    "coughlan-channels": {
+        "flujos-de-canal": ("un canal de marketing es un conjunto de flujos —posesión física, propiedad, promoción, negociación, financiamiento, riesgo y pago— que se reparten entre fabricante, intermediarios y cliente",
+                            "los capítulos sobre diseño de canales, flujos de servicio, poder y conflicto entre miembros del canal"),
+    },
+    "ec-agentes-86-653": {
+        "indemnizacion-clientela": ("la directiva armoniza la relación entre agente comercial independiente y mandante, incluida la indemnización o reparación al terminar el contrato cuando el agente aportó clientela",
+                                    "el artículo de definición del agente y los artículos sobre extinción del contrato e indemnización"),
+    },
+    "icc-incoterms": {
+        "reparto-de-riesgos": ("las reglas Incoterms 2020 reparten entre vendedor y comprador tareas, costos y riesgos de la entrega, pero no fijan el precio, el pago ni el momento en que se transfiere la propiedad",
+                               "la página oficial de las reglas Incoterms 2020 y la descripción de lo que cubren y no cubren"),
+    },
+    "uncitral-cisg": {
+        "contrato-compraventa-internacional": ("la Convención de Viena establece un régimen uniforme para los contratos de compraventa internacional de mercaderías entre partes con establecimientos en Estados contratantes",
+                                               "la ficha oficial de la convención, con su propósito, fecha de adopción y entrada en vigor"),
+    },
+    "oecd-fcp": {
+        "principios-proteccion-consumidor-financiero": ("los proveedores financieros y sus intermediarios deben informar beneficios, riesgos y conflictos de interés, y responder por los actos de sus intermediarios y por incentivos de remuneración que perjudiquen al consumidor",
+                                                        "los principios sobre divulgación y transparencia, conducta empresarial responsable y remuneración"),
+    },
+    "cfpb-wells-2016": {
+        "incentivos-y-cuentas-no-autorizadas": ("metas de venta e incentivos de compensación mal supervisados llevaron a empleados a abrir cuentas que los clientes podían no haber autorizado, con multa y restitución",
+                                                "la ficha de la acción de cumplimiento contra Wells Fargo y las declaraciones del director de la CFPB"),
+    },
+
     # ================================================================ PEDAGOGÍA
     "ambrose": {
         "conocimiento-previo": ("el conocimiento previo como facilitador o como obstáculo del aprendizaje nuevo",
